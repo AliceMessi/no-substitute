@@ -1,0 +1,3942 @@
+group,substance,atc,reference
+002,Ossigeno,,
+005,Ossigeno,,
+009,Ossigeno,,
+010,Ossigeno,,
+011,Ossigeno,,
+012,Ossigeno,,
+013,Ossigeno,,
+014,Ossigeno,,
+015,Ossigeno,,
+016,Ossigeno,,
+017,Ossigeno,,
+018,Ossigeno,,
+019,Ossigeno,,
+01A,Acido ursodesossicolico,A05AA02,20 UNITA' 300 MG - USO ORALE
+01B,Acido ursodesossicolico,A05AA02,20 UNITA' 450 MG - USO ORALE
+01C,Acido ursodesossicolico,A05AA02,20 UNITA' 150 MG - USO ORALE
+01D,Acido ursodesossicolico,A05AA02,20 UNITA' 225 MG - USO ORALE
+01E,Acido ursodesossicolico,A05AA02,
+020,Ossigeno,,
+021,Ossigeno,,
+022,Ossigeno,,
+023,Ossigeno,,
+024,Ossigeno,,
+025,Ossigeno,,
+026,Ossigeno,,
+028,Ossigeno,,
+029,Ossigeno,,
+02A,Mesalazina,A07EC02,24 UNITA' 800 MG - USO ORALE
+02B,Mesalazina,A07EC02,50 UNITA' 400 MG - USO ORALE
+02D,Mesalazina,A07EC02,20 UNITA' 500 MG - USO RETTALE
+02E,Mesalazina,A07EC02,7 UNITA' 2000 MG - USO RETTALE
+02F,Mesalazina,A07EC02,7 UNITA' 4000 MG - USO RETTALE
+02G,Mesalazina,A07EC02,50 UNITA' 500 MG - USO ORALE
+02H,Mesalazina,A07EC02,60 UNITA' 800 MG - USO ORALE
+02I,Mesalazina,A07EC02,28 UNITA' 1 G - USO RETTALE
+02J,Mesalazina,A07EC02,
+02L,Mesalazina,A07EC02,60 UNITA' 400 MG - USO ORALE
+02M,Mesalazina,A07EC02,
+02N,Mesalazina,A07EC02,
+02P,Mesalazina,A07EC02,
+02Q,Mesalazina,A07EC02,
+02R,Mesalazina,A07EC02,
+02S,Mesalazina,A07EC02,60 UNITA' 1200 MG - USO ORALE
+02U,Mesalazina,A07EC02,120 UNITA' 1200 MG - USO ORALE
+030,Ossigeno,,
+031,Ossigeno,,
+032,Ossigeno,,
+033,Ossigeno,,
+034,Ossigeno,,
+035,Ossigeno,,
+036,Ossigeno,,
+037,Ossigeno,,
+03A,Calcio carbonato,A12AA04,30 UNITA' 1.000 MG - USO ORALE
+040,Ossigeno,,
+041,Ossigeno,,
+042,Ossigeno,,
+043,Ossigeno,,
+044,Ossigeno,,
+045,Ossigeno,,
+046,Ossigeno,,
+047,Ossigeno,,
+048,Ossigeno,,
+04A,Ticlopidina,B01AC05,30 UNITA' 250 MG - USO ORALE
+050,Ossigeno,,
+051,Ossigeno,,
+052,Ossigeno,,
+053,Ossigeno,,
+055,Ossigeno,,
+057,Ossigeno,,
+058,Ossigeno,,
+059,Ossigeno,,
+05A,Isosorbide mononitrato,C01DA14,30 UNITA' 50 MG - USO ORALE (RILASCIO PROLUNGATO)
+05C,Isosorbide mononitrato,C01DA14,50 UNITA' 20 MG - USO ORALE
+05D,Isosorbide mononitrato,C01DA14,30 UNITA' 40 MG - USO ORALE
+05E,Isosorbide mononitrato,C01DA14,30 UNITA' 60 MG - USO ORALE
+05H,Isosorbide mononitrato,C01DA14,
+060,Ossigeno,,
+061,Ossigeno,,
+062,Ossigeno,,
+063,Ossigeno,,
+064,Ossigeno,,
+065,Ossigeno,,
+067,Ossigeno,,
+068,Ossigeno,,
+069,Ossigeno,,
+06A,Indapamide,C03BA11,"50 UNITA' 2,5 MG - USO ORALE"
+06B,Indapamide,C03BA11,"30 UNITA' 2,5 MG - USO ORALE"
+06C,Indapamide,C03BA11,"30 UNITA' 1,5 MG - USO ORALE"
+070,Ossigeno,,
+072,Ossigeno,,
+073,Ossigeno,,
+078,Ossigeno,,
+079,Ossigeno,,
+07A,Sotalolo,C07AA07,40 UNITA' 80 MG - USO ORALE
+07C,Sotalolo,C07AA07,50 UNITA' 80 MG - USO ORALE
+07D,Sotalolo,C07AA07,
+080,Ossigeno,,
+08A,Metoprololo,C07AB02,30 UNITA' 100 MG - USO ORALE
+08C,Metoprololo,C07AB02,50 UNITA' 100 MG - USO ORALE
+08D,Metoprololo,C07AB02,100 UNITA' 100 MG - USO ORALE
+08E,Metoprololo,C07AB02,28 UNITA' 200 MG - USO ORALE
+08G,Metoprololo,C07AB02,
+099,Ossigeno,,
+09A,Atenololo,C07AB03,14 UNITA' 100 MG - USO ORALE
+09B,Atenololo,C07AB03,50 UNITA' 100 MG - USO ORALE
+09C,Atenololo,C07AB03,50 UNITA' 50 MG - USO ORALE
+09D,Atenololo,C07AB03,42 UNITA' 100 MG - USO ORALE
+100,Ossigeno,,
+106,Ossigeno,,
+10A,Atenololo + Clortalidone,C07CB03,28 UNITA' (100+25) MG - USO ORALE
+10B,Atenololo + Clortalidone,C07CB03,"28 UNITA' (50+12,5) MG - USO ORALE"
+10C,Atenololo/clortalidone,,
+10D,Atenololo + Clortalidone,C07CB03,30 UNITA' (100 + 25) MG - USO ORALE
+11A,Nicardipina,,
+12A,Nifedipina,C08CA05,14 UNITA' 30 MG - USO ORALE
+12B,Nifedipina,C08CA05,14 UNITA' 60 MG - USO ORALE
+12D,Nifedipina,C08CA05,50 UNITA' 20 MG - USO ORALE (RILASCIO PROLUNGATO)
+12G,Nifedipina,C08CA05,30 ML 20MG/ML - USO ORALE
+12X,Nifedipina,C08CA05,14 UNITA' 30 MG - USO ORALE
+12Y,Nifedipina,C08CA05,14 UNITA' 60 MG - USO ORALE
+13A,Verapamil,C08DA01,30 UNITA' 120 MG - USO ORALE
+13B,Verapamil,C08DA01,30 UNITA' 240 MG - USO ORALE
+13C,Verapamil,C08DA01,30 UNITA' 80 MG - USO ORALE
+13D,Verapamil,C08DA01,
+13E,Verapamil,C08DA01,
+13F,Verapamil,C08DA01,
+14A,Diltiazem,C08DB01,28 UNITA' 120 MG - USO ORALE
+14B,Diltiazem,C08DB01,50 UNITA' 60 MG - USO ORALE
+14C,Diltiazem,C08DB01,24 UNITA' 120 MG - USO ORALE
+14E,Diltiazem,C08DB01,
+14G,Diltiazem,C08DB01,14 UNITA' 300 MG - USO ORALE
+14I,Diltiazem,C08DB01,36 UNITA' 200 MG - USO ORALE
+156,Ossigeno,,
+157,Ossigeno,,
+15A,Gemfibrozil,C10AB04,20 UNITA' 900 MG - USO ORALE
+15B,Gemfibrozil,C10AB04,30 UNITA' 600 MG - USO ORALE
+16A,Fluocinolone acetonide,D07AC04,
+17A,Bromocriptina,G02CB01,"30 UNITA' 2,5 MG - USO ORALE"
+17B,Bromocriptina,,
+17D,Bromocriptina,,
+18A,Amoxicillina,J01CA04,100 ML 5% - USO ORALE
+18B,Amoxicillina,J01CA04,12 UNITA' 1000 MG - USO ORALE
+18K,Amoxicillina,J01CA04,12 UNITA' 500 MG - USO ORALE
+18M,Amoxicillina,J01CA04,
+19A,Piperacillina,J01CA12,1 UNITA' 1000 MG - USO PARENTERALE
+19B,Piperacillina,J01CA12,1 UNITA' 2000 MG - USO PARENTERALE
+20A,Cefazolina,J01DB04,1 UNITA' 1000 MG - USO PARENTERALE
+21A,Cefaclor,J01DC04,100 ML 5% - USO ORALE
+21C,Cefaclor,J01DC04,8 UNITA' 500 MG - USO ORALE
+21D,Cefaclor,J01DC04,6 UNITA' 750 MG - USO ORALE
+26A,Aciclovir,J05AB01,100 ML 8% - USO ORALE
+26B,Aciclovir,J05AB01,25 UNITA' 200 MG - USO ORALE
+26C,Aciclovir,J05AB01,25 UNITA' 400 MG - USO ORALE
+26E,Aciclovir,J05AB01,35 UNITA' 800 MG - USO ORALE
+27B,Flutamide,L02BB01,
+28A,Diclofenac,M01AB05,20 UNITA' 100 MG - USO ORALE
+28B,Diclofenac,M01AB05,21 UNITA' 100 MG - USO ORALE
+28C,Diclofenac,M01AB05,30 UNITA' 50 MG - USO ORALE
+28D,Diclofenac,M01AB05,30 UNITA' 75 MG - USO ORALE
+28E,Diclofenac,M01AB05,5 UNITA' 75 MG - USO PARENTERALE
+28F,Diclofenac,M01AB05,6 UNITA' 75 MG - USO PARENTERALE
+28G,Diclofenac,M01AB05,
+28H,Diclofenac,M01AB05,20 UNITA' 75 MG - USO ORALE
+28I,Diclofenac,M01AB05,
+29A,Piroxicam,M01AC01,30 UNITA' 20 MG - USO ORALE
+29B,Piroxicam,M01AC01,6 UNITA' 20 MG - USO PARENTERALE
+29E,Piroxicam,M01AC01,
+30A,Naprossene,M01AE02,30 UNITA' 500 MG - USO ORALE
+30C,Naprossene,M01AE02,20 UNITA' 750 MG - USO ORALE (RILASCIO MODIFICATO)
+31A,Ketoprofene,M01AE03,30 UNITA' 50 MG - USO ORALE
+31B,Ketoprofene,M01AE03,6 UNITA' 100 MG - USO PARENTERALE
+31C,Ketoprofene,M01AE03,
+31D,Ketoprofene,M01AE03,28 UNITA' 200 MG - USO ORALE
+31E,Ketoprofene,M01AE03,30 UNITA' 200 MG - USO ORALE
+31F,Ketoprofene,M01AE03,30 UNITA' 80 MG - USO ORALE
+31G,Ketoprofene,M01AE03,
+31H,Ketoprofene,M01AE03,
+31Z,Ketoprofene,M01AE03,
+32A,Nimesulide,M01AX17,30 UNITA' 100 MG - USO ORALE
+32Z,Nimesulide betaciclodestrina,,
+33A,Allopurinolo,M04AA01,30 UNITA' 300 MG - USO ORALE
+33B,Allopurinolo,M04AA01,50 UNITA' 100 MG - USO ORALE
+34A,Levodopa/carbidopa,,
+34B,Levodopa + Carbidopa,N04BA02,50 UNITA' (100+25) MG - USO ORALE
+34C,Levodopa + Carbidopa,N04BA02,30 UNITA' (200+50) MG - USO ORALE
+34D,Levodopa/carbidopa,,
+35A,Fluoxetina,N06AB03,12 UNITA' 20 MG - USO ORALE
+35B,Fluoxetina,N06AB03,"60 ML 0,4% - USO ORALE"
+35D,Fluoxetina,N06AB03,28 UNITA' 20 MG - USO ORALE
+36C,Pilocarpina,S01EB01,
+36E,Pilocarpina,,
+37A,Timololo,S01ED01,"5 ML 0,25% - USO OFTALMICO SOLUZIONE"
+37B,Timololo,S01ED01,"5 ML 0,5% - USO OFTALMICO SOLUZIONE"
+37C,Timololo,S01ED01,"5 ML 0,25% - USO OFTALMICO SENZA CONSERVANTI"
+37D,Timololo,S01ED01,"5 ML 0,5% - USO OFTALMICO SENZA CONSERVANTI"
+37E,Timololo,S01ED01,
+37F,Timololo,S01ED01,"30 UNITA' 0,4G 1MG/G - USO OFTALMICO GEL MONODOSE"
+38A,Acido clodronico,M05BA02,6 UNITA' 300 MG - USO PARENTERALE
+38B,Acido clodronico,M05BA02,10 UNITA' 400 MG - USO ORALE
+39A,Acido valproico (sale di sodio),N03AG01,40 ML 20% - USO ORALE
+39B,Sodio valproato,N03AG01,
+39C,Sodio valproato,N03AG01,
+40A,Acqua per preparazioni iniettabili,V07AB,1 UNITA' 2 ML - USO PARENTERALE
+40B,Acqua per preparazioni iniettabili,V07AB,
+40C,Acqua per preparazioni iniettabili,V07AB,1 UNITA' 10 ML - USO PARENTERALE
+41A,Adrenalina,C01CA24,"5 UNITA' 0,5 MG - USO PARENTERALE"
+41B,Adrenalina,C01CA24,5 UNITA' 1 MG - USO PARENTERALE
+42C,Amikacina,J01GB06,1 UNITA' 500 MG - USO PARENTERALE
+42D,Amikacina,J01GB06,1 UNITA' 1000 MG - USO PARENTERALE
+44A,Amiodarone,C01BD01,
+44B,Amiodarone,C01BD01,20 UNITA' 200 MG - USO ORALE
+47A,Atropina,A03BA01,"5 UNITA' 0,5 MG - USO PARENTERALE"
+48A,Azatioprina,L04AX01,50 UNITA' 50 MG - USO ORALE
+49A,Bacampicillina,J01CA06,12 UNITA' 1200 MG - USO ORALE
+50A,Beclometasone,R03BA01,200 DOSI 50 MCG - USO RESPIRATORIO
+50B,Beclometasone,R03BA01,200 DOSI 250 MCG - USO RESPIRATORIO
+50D,Beclometasone,R03BA01,200 DOSI 100 MCG - USO RESPIRATORIO AEROSOL EXTRAFINE
+50G,Beclometasone,R03BA01,20 UNITA' 800 MCG - USO RESPIRATORIO
+50H,Beclometasone,R03BA01,
+50I,Beclometasone,R03BA01,
+50J,Beclometasone,A07EA07,10 UNITA' 3 MG/60 ML - USO RETTALE
+50K,Beclometasone,R03BA01,
+50L,Beclometasone,R03BA01,
+52B,Benzilpenicillina benzatinica,J01CE08,
+53A,Betametasone,H02AB01,3 UNITA' 4 MG - USO PARENTERALE
+53B,Betametasone,H02AB01,"10 UNITA' 0,5 MG - USO ORALE"
+53C,Betametasone,H02AB01,10 UNITA' 1 MG - USO ORALE
+53D,Betametasone,H02AB01,"6 UNITA' 1,5 MG - USO PARENTERALE"
+53H,Betametasone,,
+57A,Captopril,C09AA01,50 UNITA' 25 MG - USO ORALE
+57B,Captopril,C09AA01,24 UNITA' 50 MG - USO ORALE
+58A,Carbamazepina,N03AF01,
+58B,Carbamazepina,N03AF01,30 UNITA' 200 MG - USO ORALE (RP)
+58C,Carbamazepina,N03AF01,50 UNITA' 200 MG - USO ORALE
+58D,Carbamazepina,N03AF01,30 UNITA' 400 MG - USO ORALE
+58E,Carbamazepina,N03AF01,30 UNITA' 400 MG - USO ORALE (RILASCIO PROLUNGATO)
+59A,Cefalexina,,
+59D,Cefalexina,,
+59E,Cefalexina,,
+63B,Cefuroxima,J01DC02,1 UNITA' 1000 MG - USO PARENTERALE
+63C,Cefuroxima,J01DC02,12 UNITA' 250 MG - USO ORALE
+63D,Cefuroxima,J01DC02,6 UNITA' 500 MG - USO ORALE
+63F,Cefuroxima,J01DC02,
+63H,Cefuroxima,J01DC02,
+65A,Ciproterone,G03HA01,
+65C,Ciproterone,G03HA01,
+66A,Ciproterone + Etinilestradiolo,G03HB01,"21 UNITA (2 + 0,035) MG - USO ORALE"
+67A,Clindamicina,J01FF01,1 UNITA' 600 MG - USO PARENTERALE
+67B,Clindamicina,,
+67C,Clindamicina,,
+68A,Clomipramina,,
+68B,Clomipramina,N06AA04,
+68C,Clomipramina,N06AA04,
+68D,Clomipramina,N06AA04,
+69A,Cloramfenicolo,J01BA01,
+72A,Colchicina,,
+73A,Deferoxamina,V03AC01,10 UNITA' 500 MG - USO PARENTERALE
+73B,Deferoxamina,V03AC01,
+76D,Doxiciclina,J01AA02,10 UNITA' 100 MG - USO ORALE
+77A,Eparina calcica,B01AB01,
+77B,Eparina calcica,B01AB01,10 UNITA' 12500 UI - USO PARENTERALE
+78A,Eparina sodica,B01AB01,10 UNITA' 5000 UI - USO PARENTERALE
+78B,Eparina sodica,B01AB01,
+78C,Eparina sodica,B01AB01,
+79A,Epirubicina,L01DB03,
+80A,Eritromicina,J01FA01,
+81D,Estradiolo,G03CA03,4 UNITA' 50 MCG/DIE - CEROTTI TRANSDERMICI
+81F,Estradiolo,G03CA03,8 UNITA' 25 MCG/DIE - CEROTTI TRANSDERMICI
+81H,Estradiolo,G03CA03,
+81I,Estradiolo,,
+82C,Etambutolo,J04AK02,
+86B,Flucloxacillina,J01CF05,12 UNITA' 1 G - USO ORALE
+87B,Flunisolide,R03BA03,"30 ML 0,1% - USO RESPIRATORIO"
+87C,Flunisolide,R03BA03,"15 UNITA' 2 ML 0,05% - USO RESPIRATORIO"
+87D,Flunisolide,R03BA03,"15 UNITA' 2 ML 0,1% - USO RESPIRATORIO"
+87E,Flunisolide,R03BA03,
+87F,Flunisolide,R03BA03,
+88B,Flurbiprofene,A01AD11,
+88C,Flurbiprofene,A01AD11,
+89A,Furosemide,C03CA01,5 UNITA' 20 MG - USO PARENTERALE
+89B,Furosemide,C03CA01,5 UNITA' 250 MG - USO PARENTERALE
+89C,Furosemide,C03CA01,20 UNITA' 500 MG - USO ORALE
+89D,Furosemide,C03CA01,30 UNITA' 25 MG - USO ORALE
+89E,Furosemide,C03CA01,
+8A1,Estradiolo,G03CA03,
+92A,Gliclazide,A10BB09,40 UNITA' 80 MG - USO ORALE
+92B,Gliclazide,A10BB09,60 UNITA' 30 MG - USO ORALE (RILASCIO MODIFICATO)
+92C,Gliclazide,A10BB09,30 UNITA' 60 MG - USO ORALE (RILASCIO MODIFICATO)
+93A,Glucosio,B05BA03,10 ML 5% - USO PARENTERALE
+93D,Glucosio,B05BA03,250 ML 5% - USO PARENTERALE
+93E,Glucosio,B05BA03,500 ML 5% - USO PARENTERALE
+93F,Glucosio,B05BA03,10 ML 10% - USO PARENTERALE
+93H,Glucosio,B05BA03,250 ML 10% - USO PARENTERALE
+93I,Glucosio,B05BA03,500 ML 10% - USO PARENTERALE
+93J,Glucosio,B05BA03,10 ML 20% - USO PARENTERALE
+93L,Glucosio,B05BA03,10 ML 33% - USO PARENTERALE
+94A,Griseofulvina,D01BA01,20 UNITA' 125 MG - USO ORALE
+94C,Griseofulvina,D01BA01,
+95A,Ibuprofene,M01AE01,30 UNITA' 400 MG - USO ORALE
+95B,Ibuprofene,M01AE01,30 UNITA' 600 MG - USO ORALE
+95C,Ibuprofene,M01AE01,20 UNITA' 800 MG - USO ORALE (RP)
+95D,Ibuprofene,M01AE01,
+95E,Ibuprofene,M01AE01,
+96A,Idroclorotiazide,C03AA03,20 UNITA' 25 MG - USO ORALE
+98B,Isoniazide,J04AC01,
+98C,Isoniazide,J04AC01,
+99A,Litio carbonato,,
+99B,Litio carbonato,,
+A1A,Metformina,A10BA02,30 UNITA' 500 MG - USO ORALE
+A1B,Metformina,A10BA02,40 UNITA' 850 MG - USO ORALE
+A1C,Metformina,A10BA02,60 UNITA' 1000 MG - USO ORALE
+A1D,Metformina,A10BA02,50 UNITA' 500 MG - USO ORALE
+A1E,Metformina,A10BA02,30 UNITA' 850 MG - USO ORALE
+A2A,Metilergometrina,G02AB01,
+A2D,Metilergometrina,G02AB01,
+A3A,Metoclopramide,A03FA01,5 UNITA' 10 MG - USO PARENTERALE
+A4B,Metotrexato,L04AX03;L01BA01,
+A4E,Metotrexato,L01BA01;L04AX03,
+A4F,Metotrexato,L01BA01;L04AX03,
+A4G,Metotrexato,L04AX03,
+A4H,Metotrexato,L04AX03,
+A4I,Metotrexato,L04AX03,
+A4J,Metotrexato,L04AX03,
+A4K,Metotrexato,L04AX03,
+A4L,Metotrexato,L04AX03,4 UNITA' 25 MG USO PARENTERALE
+A5A,Metronidazolo,G01AF01,
+A5B,Metronidazolo,P01AB01,20 UNITA' 250 MG - USO ORALE
+A7B,Nitrofurantoina,J01XE01,20 UNITA' 50 MG - USO ORALE
+A8A,Nitroglicerina,C01DA02,15 UNITA' 5 MG/DIE - CEROTTI TRANSDERMICI
+A8B,Nitroglicerina,C01DA02,15 UNITA' 10 MG/DIE - CEROTTI TRANSDERMICI
+A8C,Nitroglicerina,C01DA02,15 UNITA' 15 MG/DIE - CEROTTI TRANSDERMICI
+A9B,Norfloxacina,J01MA06,14 UNITA' 400 MG - USO ORALE
+AAB,Abacavir,,
+AAC,Abacavir,,
+AAD,Abacavir/lamivudina,J05AR02,
+AAE,Abacavir/lamivudina/zidovudina,J05AR04,
+AAF,Abatacept,L04AA24,
+AAH,Abiraterone,L02BX03,
+AAM,Abatacept,L04AA24,
+ABA,Propafenone,C01BC03,30 UNITA' 150 MG - USO ORALE
+ABB,Propafenone,C01BC03,30 UNITA' 300 MG - USO ORALE
+ABC,Propafenone,C01BC03,
+ABD,Propafenone,C01BC03,
+ABM,Acido levofolinico,V03AF10,
+ABN,Acido levofolinico,,
+ABY,Sodio valproato,N03AG01,
+ACD,Acido zoledronico,M05BA08,
+ACE,Acido zoledronico,M05BA08,
+ACF,Bcg-Bacillo di Calmette e Guerin,L03AX03,
+ACG,Adalimumab,L04AB04,
+ACH,Adalimumab,L04AB04,
+ACI,Adrenalina,C01CA24,
+ACL,Adrenalina,C01CA24,
+ACO,Agalsidasi Alfa,,
+ACP,Agalsidasi Beta,,
+ACT,Aldesleuchina,,
+ACW,Alfa 1 Antitripsina Umana,,
+ACX,Alglucosidasi Alfa,,
+ACY,Alitretinoina,,
+ACZ,Alitretinoina,,
+ADA,Rifampicina,J04AB02,
+ADC,Rifampicina,J04AB02,
+ADD,Rifampicina,J04AB02,
+ADF,Rifampicina,J04AB02,
+ADH,Alprostadil,,
+ADI,Alprostadil,G04BE01,
+ADJ,Alprostadil,,
+ADK,Alteplasi,B01AD02,
+ADL,Alteplasi,B01AD02,
+ADO,Amikacina,J01GB06,
+ADP,Amikacina,J01GB06,
+ADS,Amiodarone,C01BD01,
+ADV,Amoxicillina/acido clavulanico,J01CR02,
+ADW,Amoxicillina/acido clavulanico,J01CR02,
+ADX,Amoxicillina/acido clavulanico,J01CR02,
+AEB,Salbutamolo,R03AC02,200 DOSI 100 MCG - USO RESPIRATORIO
+AED,Salbutamolo,,
+AEI,Anakinra,,
+AEJ,Anidulafungina,J02AX06,
+AEK,Antitrombina III Umana,B01AB02,
+AEN,Antitrombina III Umana,B01AB02,
+AEO,Apomorfina,,
+AEP,Aprepitant,A04AD12,
+AEQ,Argatroban,,
+AER,Aripiprazolo,N05AX12,
+AET,Atazanavir,,
+AEU,Atazanavir,,
+AEV,Atosiban,G02CX01,
+AEW,Atosiban,G02CX01,
+AEX,Atovaquone,,
+AFA,Sodio cloruro,V07AB,"2 ML 0,9% - USO PARENTERALE"
+AFB,Sodio cloruro,V07AB,"5 ML 0,9% - USO PARENTERALE"
+AFC,Sodio cloruro,V07AB,"10 ML 0,9% - USO PARENTERALE"
+AFE,Sodio cloruro,B05BB01,"250 ML 0,9% - USO PARENTERALE"
+AFF,Sodio cloruro,B05BB01,"500 ML 0,9% - USO PARENTERALE"
+AFG,Azacitidina,L01BC07,
+AFH,Azitromicina,J01FA10,
+AFJ,Baclofene,M03BX01,
+AFR,Basiliximab,L04AC02,
+AFT,Belimumab,,
+AFU,Belimumab,,
+AFV,Bendamustina,L01AA09,
+AFX,Bendamustina,L01AA09,
+AGD,Besilesomab,V09HA03,
+AGE,Besilesomab,V09HA03,
+AGF,Bevacizumab,L01FG01,
+AGG,Bevacizumab,L01FG01,
+AGH,Bivalirudina,B01AE06,
+AGI,Bleomicina,L01DC01,
+AGJ,Bortezomib,L01XG01,
+AGK,Bosentan,C02KX01,
+AGL,Buprenorfina,N02AE01,
+AGM,Buprenorfina,N02AE01,
+AGN,Busulfano,L01AB01,
+AGO,Cabazitaxel,L01CD04,
+AGP,Calcio levofolinato,V03AF10,
+AGQ,Calcio levofolinato,V03AF10,
+AGS,Canakinumab,L04AC08,
+AGT,Capsaicina,,
+AGU,Carboplatino,L01XA02,
+AGV,Carboplatino,L01XA02,
+AGW,Carboplatino,L01XA02,
+AGY,Carboplatino,L01XA02,
+AGZ,Carmustina,L01AD01,
+AHB,Sucralfato,A02BX02,40 UNITA' 1000 MG - USO ORALE
+AHC,Sucralfato,A02BX02,30 UNITA' 2000 MG - USO ORALE
+AHD,Sucralfato,A02BX02,
+AHE,Caspofungin,J02AX04,
+AHF,Caspofungin,J02AX04,
+AHM,Cefotaxima,J01DD01,
+AHN,Cefoxitina,J01DC01,
+AHP,Ceftazidima,J01DD02,
+AHQ,Ceftazidima,J01DD02,
+AHR,Ceftazidima,J01DD02,
+AHU,Ceftriaxone,J01DD04,
+AHV,Ceftriaxone,J01DD04,
+AHW,Ceftriaxone,J01DD04,
+AHX,Certolizumab pegol,,
+AHY,Cetuximab,,
+AHZ,Cfu di Tice BCG,,
+AIC,Chinina,,
+AID,Ciclofosfamide,L01AA01,
+AIE,Ciclofosfamide,L01AA01,
+AIH,Ciprofloxacina,J01MA02,
+AII,Ciprofloxacina,J01MA02,
+AIJ,Ciprofloxacina,J01MA02,
+AIM,Ciprofloxacina,J01MA02,
+AIO,Ciprofloxacina,J01MA02,
+AIP,Cisplatino,L01XA01,
+AIR,Cisplatino,L01XA01,
+AIW,Cisplatino,L01XA01,
+AIX,Citalopram,N06AB04,
+AIY,Citarabina,L01BC01,
+AIZ,Citarabina,L01BC01,
+AJA,Tamoxifene,L02BA01,30 UNITA' 10 MG - USO ORALE
+AJB,Tamoxifene,L02BA01,20 UNITA' 20 MG - USO ORALE
+AJC,Tamoxifene,L02BA01,
+AJE,Citarabina,L01BC01,
+AJF,Citarabina,L01BC01,
+AJG,Citarabina,L01BC01,
+AJH,Cladribina,,
+AJI,Claritromicina,J01FA09,
+AJJ,Clindamicina,,
+AJK,Clofarabina,L01BB06,
+AJL,Clonidina,,
+AJM,Clopidogrel,B01AC04,
+AJV,Dactinomicina,,
+AJX,Daptomicina,J01XX09,
+AJY,Daptomicina,J01XX09,
+AKD,Darunavir,J05AE10,
+AKE,Dasatinib,L01EA02,
+AKF,Dasatinib,L01EA02,
+AKJ,Dasatinib,L01EA02,
+AKM,Dasatinib,L01EA02,
+AKN,Daunorubicina,L01DB02,
+AKO,Denosumab,,
+AKP,Dermatan,B01AX04,
+AKQ,Dermatan,B01AX04,
+AKR,Desametasone,H02AB02,
+AKT,Desflurano,N01AB07,
+AKU,Dexrazoxano,V03AF02,
+ALD,Dinoprostone,G02AD02,
+ALF,Dinoprostone,G02AD02,
+ALG,Dinoprostone,G02AD02,
+ALH,Dobutamina,C01CA07,
+ALI,Docetaxel,L01CD02,
+ALK,Docetaxel,L01CD02,
+ALM,Docetaxel,L01CD02,
+ALR,Docetaxel,L01CD02,
+ALU,Dopamina,,
+ALV,Doxorubicina,L01DB01,
+ALW,Doxorubicina,L01DB01,
+ALY,Doxorubicina,L01DB01,
+ALZ,Doxorubicina,L01DB01,
+AMD,Doxorubicina,L01DB01,
+AME,Doxorubicina,L01DB01,
+AMF,Doxorubicina,L01DB01,
+AMG,Eculizumab,,
+AMM,Efavirenz/emtricitabina/tenofovir disoproxil,J05AR06,
+AMN,Sodio Cloruro/Potassio Acetato/Potassio Fosfato Bibasico/Magnesio Solfato Eptaidrato/Calcio Gluconato Monoidrato/Glucosio Monoidrato,,
+AMO,Eltrombopag,,
+AMP,Eltrombopag,,
+AMQ,Emina,,
+AMR,Emtricitabina,,
+AMS,Emtricitabina,,
+AMT,Emtricitabina/rilpivirina/tenofovir disoproxil,,
+AMU,Emtricitabina/Tenofovir disoproxil,J05AR03,
+AMW,Enfuvirtide,,
+AMY,Enoximone,,
+AMZ,Eparina sodica,B01AB01,
+ANA,Tobramicina,J01GB01,1 UNITA' 100 MG - USO PARENTERALE
+ANB,Tobramicina,J01GB01,1 UNITA' 150 MG - USO PARENTERALE
+ANC,Tobramicina,J01GB01,
+AND,Tobramicina,J01GB01,
+ANE,Eparina sodica,B01AB01,
+ANF,Eparina sodica,B01AB01,
+ANH,Eparina sodica,B01AB01,
+ANJ,Epirubicina,L01DB03,
+ANL,Epirubicina,L01DB03,
+ANM,Epirubicina,L01DB03,
+ANN,Epoetina alfa,B03XA01,
+ANO,Epoetina alfa,B03XA01,
+ANP,Epoetina alfa,B03XA01,
+ANQ,Epoetina alfa,B03XA01,
+ANR,Epoetina alfa,B03XA01,
+ANS,Epoetina alfa,B03XA01,
+ANU,Epoetina alfa,B03XA01,
+ANV,Epoetina alfa,B03XA01,
+ANW,Epoetina Teta,B03XA01,
+ANX,Epoetina Teta,B03XA01,
+ANY,Epoetina Teta,B03XA01,
+ANZ,Epoetina Teta,B03XA01,
+AOB,Epoetina Teta,B03XA01,
+AOD,Epoetina zeta,B03XA01,
+AOE,Epoetina zeta,B03XA01,
+AOF,Epoetina zeta,B03XA01,
+AOG,Epoetina zeta,B03XA01,
+AOI,Epoetina zeta,B03XA01,
+AOK,Epoprostenolo,,
+AOL,Epoprostenolo,,
+AOM,"Eptacog alfa (fattore VII di coagulazione, ricombinante)",B02BD08,
+AON,"Eptacog alfa (fattore VII di coagulazione, ricombinante)",B02BD08,
+AOO,"Eptacog alfa (fattore VII di coagulazione, ricombinante)",B02BD08,
+AOS,Eribulina,,
+AOT,Erlotinib,L01EB02,
+AOU,Erlotinib,L01EB02,
+AOV,Ertapenem,,
+AOY,Esmololo,C07AB09,
+AOZ,Esmololo,C07AB09,
+APF,Esomeprazolo,A02BC05,
+APG,Etravirina,,
+API,Etanercept,L04AB01,
+APJ,Etanercept,L04AB01,
+APK,Etanercept,L04AB01,
+APM,Etoposide,L01CB01,
+APN,Etoposide,L01CB01,
+APO,Etoposide,L01CB01,
+APP,Etoposide,L01CB01,
+APQ,Everolimus,L01EG02,
+APR,Everolimus,L01EG02,
+APS,Fattore II/Fattore VII/Fattore IX/Fattore X della coagulazione/Proteina C/Proteina S,,
+APX,Fenitoina,,
+APY,Fenitoina,,
+APZ,Fenoldopam,C01CA19,
+AQA,Calcio carbonato + Colecalciferolo,A12AX,30 UNITA' 1000 MG + 880 UI - USO ORALE
+AQC,Calcio carbonato + Colecalciferolo,A12AX,60 UNITA' 500 MG + 400 UI - USO ORALE
+AQD,Calcio carbonato + Colecalciferolo,A12AX,60 UNITA' 600 MG + 400 UI - USO ORALE
+AQE,Fentanil,N01AH01,
+AQF,Fentanil,N01AH01,
+AQH,Fibrinogeno/Aprotinina/Trombina Umana/Calcio Cloruro/Fattore XIII,,
+AQI,Fibrinogeno/Aprotinina/Trombina Umana/Calcio Cloruro/Fattore XIII,,
+AQJ,Fibrinogeno/Aprotinina/Trombina Umana/Calcio Cloruro/Fattore XIII,,
+AQK,Flecainide,C01BC04,
+AQN,Fluconazolo,J02AC01,
+AQO,Fluconazolo,J02AC01,
+AQS,Fluconazolo,J02AC01,
+AQT,Fluconazolo,J02AC01,
+AQV,Fluconazolo,J02AC01,
+AQW,Fluconazolo,J02AC01,
+AQX,Fludarabina,L01BB05,
+AQZ,Calcio fosfato + Colecalciferolo,A12AX,30 UNITA' 1200 MG + 800 UI - USO ORALE
+ARA,Ferroso gluconato,B03AA03,30 UNITA' 80 MG - USO ORALE
+ARB,Ferroso gluconato,B03AA03,
+ARC,Fludarabina,L01BB05,
+ARD,Flumazenil,V03AB25,
+ARE,Flumazenil,V03AB25,
+ARF,Flumazenil,V03AB25,
+ARG,Flumazenil,V03AB25,
+ARI,Eplerenone,C03DA04,30 UNITA' 50 MG - USO ORALE
+ARJ,Fluoresceina,V04CX,
+ARL,Fluoro 18F desossiglucosio,,
+ARM,Fluoro 18F desossiglucosio,,
+ARN,Fluoro 18F desossiglucosio,,
+ARO,Fluoro 18F desossiglucosio,,
+ARP,Fluorouracile,L01BC02,
+ARR,Fluorouracile,L01BC02,
+ARS,Fluorouracile,L01BC02,
+ARW,Foscarnet sodico,,
+ARY,Frazione fosfolipidica da polmone di suino,,
+ARZ,Frazione fosfolipidica da polmone di suino,,
+ASA,Cefotaxima,J01DD01,1 UNITA' 1000 MG - USO PARENTERALE
+ASC,Cefotaxima,J01DD01,
+ASD,Fulvestrant,L02BA03,
+ASE,Fulvestrant,L02BA03,
+ASF,Furosemide,C03CA01,
+ASG,Gabesato,B02AB,
+ASV,Galsulfase,,
+ASW,Ganciclovir,J05AB06,
+ASX,Gefitinib,L01EB01,
+ASY,Gemcitabina,L01BC05,
+ATB,Gemcitabina,L01BC05,
+ATC,Gemcitabina,L01BC05,
+ATD,Gemcitabina,L01BC05,
+ATF,Gemcitabina,L01BC05,
+ATG,Gemcitabina,L01BC05,
+ATM,Gemcitabina,L01BC05,
+ATN,Gentamicina,J01GB03,
+ATQ,Golimumab,L04AB06,
+ATR,Granisetrone,A04AA02,
+ATS,Ibritumomab tiuxetano,V10XX02,
+ATT,Icatibant,B06AC02,
+ATU,Idarubicina,L01DB06,
+ATV,Idarubicina,L01DB06,
+ATW,Idarubicina,L01DB06,
+ATX,Idursulfasi,,
+ATY,Ifosfamide,L01AA06,
+AUA,Ketotifene,R06AX17,15 UNITA' 2 MG - USO ORALE (RILASCIO PROLUNGATO)
+AUB,Ketotifene,R06AX17,
+AUC,Ketotifene,R06AX17,
+AUE,Imiglucerasi,,
+AUG,Imipenem/cilastatina,,
+AUJ,Imipenem/cilastatina,J01DH51,
+AUK,Immunoglobulina di coniglio antitimociti umani,,
+AUL,Immunoglobulina Umana Antiepatite B,J06BB04,
+AUM,Immunoglobulina Umana Antiepatite B,J06BB04,
+AUN,Immunoglobulina Umana Antiepatite B,J06BB04,
+AUO,Immunoglobulina Umana Antiepatite B,J06BB04,
+AUP,Immunoglobulina Umana Antiepatite B,J06BB04,
+AUQ,Immunoglobulina Umana Antiepatite B,J06BB04,
+AUR,Immunoglobulina Umana Antiepatite B,J06BB04,
+AUS,Immunoglobulina Umana Antiepatite B,J06BB04,
+AUY,Immunoglobulina Umana Normale,J06BA02,
+AUZ,Immunoglobulina Umana Normale,J06BA02,
+AVA,Calcitriolo,A11CC04,"30 UNITA' 0,25 MCG - USO ORALE"
+AVB,Calcitriolo,A11CC04,"30 UNITA' 0,50 MCG - USO ORALE"
+AVC,Immunoglobulina Umana Normale,J06BA02,
+AVD,Calcitriolo,A11CC04,
+AVF,Immunoglobulina Umana Normale,J06BA02,
+AVG,Immunoglobulina Umana Normale,J06BA02,
+AVI,Immunoglobulina Umana Normale,J06BA01,
+AVJ,Immunoglobulina Umana Normale,J06BA02,
+AVK,Immunoglobulina Umana Normale,J06BA02,
+AVL,Immunoglobulina Umana Normale,J06BA02,
+AVM,Immunoglobulina Umana Normale,J06BA01,
+AVN,Immunoglobulina Umana Normale,J06BA02,
+AVO,Immunoglobulina Umana Normale,J06BA02,
+AVQ,Immunoglobulina Umana Normale,J06BA01,
+AVR,Immunoglobulina Umana Normale,J06BA02,
+AVS,Immunoglobulina Umana Normale,J06BA02,
+AVT,Immunoglobulina Umana Normale,J06BA02,
+AVZ,Interferone Gamma 1B,L03AB03,
+AWA,Spiramicina,J01FA02,12 UNITA' 3.000.000 UI - USO ORALE
+AXA,Paroxetina,N06AB05,
+AXB,Paroxetina,N06AB05,28 UNITA' 20 MG - USO ORALE
+AXD,Paroxetina,N06AB05,10 MG/ML 60 ML - USO ORALE
+AXE,Paroxetina,N06AB05,"33,1 MG/ML 18,5 ML - USO ORALE"
+AYA,Terazosina,G04CA03,10 UNITA' 2 MG - USO ORALE
+AYB,Terazosina,G04CA03,14 UNITA' 5 MG - USO ORALE
+AYC,Terazosina,G04CA03,30 UNITA' 2 MG - USO ORALE
+AYD,Terazosina,G04CA03,28 UNITA' 5 MG - USO ORALE
+AZA,Clozapina,N05AH02,28 UNITA' 100 MG - USO ORALE
+AZB,Clozapina,N05AH02,28 UNITA' 25 MG - USO ORALE
+B0A,Potassio canrenoato,C03DA02,20 UNITA' 100 MG - USO ORALE
+B0B,Potassio canrenoato,C03DA02,
+B4A,Acebutololo,,
+B5A,Aceclofenac,M01AB16,30 UNITA' 100 MG - USO ORALE
+B5B,Aceclofenac,M01AB16,40 UNITA' 100 MG - USO ORALE
+B6A,Cianocobalamina,B03BA01,
+B6B,Cianocobalamina,B03BA01,
+B7A,Citalopram,N06AB04,15 ML 4% - USO ORALE
+B7C,Citalopram,N06AB04,14 UNITA' 40 MG - USO ORALE
+B7D,Citalopram,N06AB04,28 UNITA' 20 MG - USO ORALE
+B8A,Clorpromazina,N05AA01,
+B8C,Clorpromazina,N05AA01,
+B8D,Clorpromazina,N05AA01,
+BAA,Enalapril,C09AA02,14 UNITA' 20 MG - USO ORALE
+BAB,Enalapril,C09AA02,28 UNITA' 5 MG - USO ORALE
+BBM,Ipilimumab,,
+BBN,Ipilimumab,,
+BBO,Irinotecan,L01CE02,
+BBP,Irinotecan,L01CE02,
+BBQ,Irinotecan,L01CE02,
+BBR,Irinotecan,L01CE02,
+BBS,Irinotecan,L01CE02,
+BBT,Isoflurano,,
+BBV,Isoflurano,,
+BBW,Isosorbide dinitrato,C01DA08,
+BBZ,Ketamina,,
+BCB,Estriolo,G03CA04,
+BCD,Ketoprofene,M01AE03,
+BCF,Lamivudina,J05AF05,
+BCG,Lamivudina,J05AF05,
+BCH,Lamivudina,J05AF05,
+BCI,Lamivudina/zidovudina,,
+BCJ,Lapatinib,L01EH01,
+BCK,Lapatinib,L01EH01,
+BCL,Laronidasi,,
+BCM,Lattulosio,A06AD11,
+BCN,Lenalidomide,L04AX04,
+BCO,Lenalidomide,L04AX04,
+BCP,Lenalidomide,L04AX04,
+BCQ,Lenalidomide,L04AX04,
+BCS,Levodopa/carbidopa,,
+BCW,Levofloxacina,J01MA12,
+BCY,Lidocaina,N01BB02,
+BCZ,Linezolid,J01XX08,
+BDA,Fenofibrato,C10AB05,20 UNITA' 200 MG - USO ORALE
+BDB,Fenofibrato,C10AB05,30 UNITA' 145 MG - USO ORALE
+BDC,Fenofibrato,C10AB05,
+BDE,Lopinavir/ritonavir,,
+BDF,Lopinavir/ritonavir,,
+BDG,Lopinavir/ritonavir,J05AR10,
+BDK,Manganese cloruro tetraidrato/potassio ioduro/rame cloruro diidrato/sodio fluoruro/sodio selenito/zinco cloruro,,
+BDL,Maraviroc,J05AX09,
+BDM,Maraviroc,J05AX09,
+BDN,Mecasermina,,
+BDO,Melfalan,L01AA03,
+BDP,Meropenem,J01DH02,
+BDQ,Meropenem,J01DH02,
+BDR,Metadone,,
+BDT,Metadone,,
+BDV,Metadone,N07BC02,
+BDW,Metilaminolevulinato,,
+BDX,Metoprololo,C07AB02,
+BDY,Metotrexato,L01BA01,
+BDZ,Metronidazolo,G01AF01,
+BEA,Finasteride,G04CB01,15 UNITA' 5 MG - USO ORALE
+BEB,Metronidazolo,G01AF01,
+BED,Micafungin,J02AX05,
+BEE,Micafungin,J02AX05,
+BEF,Midazolam,N05CD08,
+BEH,Midazolam,N05CD08,
+BEI,Midazolam,N05CD08,
+BEK,Midazolam,N05CD08,
+BEL,Mifamurtide,,
+BEO,Mitomicina,L01DC03,
+BEP,Mitomicina,L01DC03,
+BEQ,Mitoxantrone,L01DB07,
+BER,Mivacurio,M03AC10,
+BES,Mitoxantrone,L01DB07,
+BET,Mivacurio,M03AC10,
+BEU,Moxifloxacina,J01MA14,
+BEV,Naloxone,V03AB15,
+BEW,Natalizumab,L04AG03,
+BEX,Nelarabina,L01BB07,
+BFA,Fluvoxamina,N06AB08,30 UNITA' 100 MG - USO ORALE
+BFB,Fluvoxamina,N06AB08,30 UNITA' 50 MG - USO ORALE
+BFE,Nevirapina,J05AG01,
+BFF,Nevirapina,J05AG01,
+BFG,Nevirapina,J05AG01,
+BFH,Nilotinib,L01EA03,
+BFI,Nilotinib,L01EA03,
+BFJ,Nimodipina,C08CA06,
+BFM,Nitroglicerina,C01DA02,
+BFN,Nitroglicerina,C01DA02,
+BFO,Nitroglicerina,C01DA02,
+BFR,Noradrenalina,,
+BFT,Perflutreno,,
+BFY,Olanzapina,N05AH03,
+BFZ,Olanzapina,N05AH03,
+BGD,Olanzapina,N05AH03,
+BGE,Omalizumab,R03DX05,
+BGG,Omalizumab,R03DX05,
+BGJ,Omeprazolo,A02BC01,
+BGL,Ondansetrone,A04AA01,
+BGM,Ondansetrone,A04AA01,
+BGN,Ondansetrone,A04AA01,
+BGO,Ondansetrone,A04AA01,
+BGP,Oxaliplatino,L01XA03,
+BGQ,Oxaliplatino,L01XA03,
+BGR,Oxaliplatino,L01XA03,
+BGS,Oxaliplatino,L01XA03,
+BGT,Ossitocina,,
+BGU,Paclitaxel,L01CD01,
+BGV,Paclitaxel,L01CD01,
+BGW,Paclitaxel,L01CD01,
+BGX,Paclitaxel,L01CD01,
+BGY,Paclitaxel,L01CD01,
+BGZ,Paclitaxel,L01CD01,
+BHA,Ketorolac,M01AB15,3 UNITA' 30 MG - USO PARENTERALE
+BHC,Paliperidone,N05AX13,
+BHD,Paliperidone,N05AX13,
+BHE,Paliperidone,N05AX13,
+BHF,Paliperidone,N05AX13,
+BHG,Palivizumab,,
+BHH,Palivizumab,,
+BHI,Palonosetron,,
+BHK,Panitumumab,,
+BHL,Panitumumab,,
+BHM,Pantoprazolo,A02BC02,
+BHN,Pazopanib,L01EX03,
+BHO,Pazopanib,L01EX03,
+BHR,Pemetrexed,L01BA04,
+BHS,Pemetrexed,L01BA04,
+BHT,Pentetreotide,V09IB01,
+BHU,Pentostatina,,
+BHV,Pimecrolimus,D11AH02,
+BHW,Piperacillina,J01CA12,
+BHX,Piperacillina,J01CA12,
+BHY,Piperacillina,J01CA12,
+BHZ,Piperacillina/tazobactam,J01CR05,
+BIA,Lattulosio,A06AD11,
+BIB,Lattulosio,A06AD11,
+BIF,Piperacillina/tazobactam,,
+BIG,Piperacillina/tazobactam,,
+BIH,Plerixafor,L03AX16,
+BIJ,Potassio canrenoato,C03DA02,
+BIK,Pralidoxima,V03AB04,
+BIL,Propofol,N01AX10,
+BIM,Propofol,N01AX10,
+BIN,Propofol,N01AX10,
+BIO,Propofol,N01AX10,
+BIP,Propofol,N01AX10,
+BIQ,Propofol,N01AX10,
+BIR,Propofol,N01AX10,
+BIS,Proteina C Umana,,
+BIT,Proteina C Umana,,
+BIX,Proteine Plasmatiche Umane,,
+BIY,Raltegravir,J05AJ01,
+BIZ,Raltitrexed,,
+BJA,Levocarnitina,A16AA01,10 UNITA' 2.000 MG - USO ORALE
+BJB,Ranibizumab,S01LA04,
+BJC,Retinolo Palmitato/Ergocalciferolo/Tocoferolo Alfa/Fitomenadione,,
+BJD,Retinolo Palmitato/Ergocalciferolo/Tocoferolo Alfa/Fitomenadione,,
+BJE,Rilpivirina,,
+BJF,Risperidone,N05AX08,
+BJG,Risperidone,N05AX08,
+BJH,Risperidone,N05AX08,
+BJI,Ritonavir,J05AE03,
+BJL,Rituximab,L01FA01,
+BJM,Rituximab,L01FA01,
+BJN,Rocuronio,M03AC09,
+BJO,Rocuronio,M03AC09,
+BJQ,Romiplostim,,
+BJT,Romiplostim,,
+BJU,Samario 153Sm Lexidronam Pentasodico,,
+BJW,Sevoflurano,N01AB08,
+BJX,Sevoflurano,N01AB08,
+BJY,Sildenafil,G04BE03,
+BKA,Levotiroxina,H03AA01,50 UNITA' 100 MCG - USO ORALE
+BKB,Levotiroxina,H03AA01,50 UNITA' 25 MCG - USO ORALE
+BKC,Levotiroxina,H03AA01,50 UNITA' 50 MCG - USO ORALE
+BKD,Levotiroxina,H03AA01,50 UNITA' 75 MCG - USO ORALE
+BKE,Levotiroxina,H03AA01,50 UNITA' 125 MCG - USO ORALE
+BKF,Levotiroxina,H03AA01,50 UNITA' 150 MCG - USO ORALE
+BKG,Levotiroxina,H03AA01,50 UNITA' 175 MCG - USO ORALE
+BKH,Levotiroxina,H03AA01,50 UNITA' 200 MCG - USO ORALE
+BKI,Levotiroxina,H03AA01,
+BKJ,Levotiroxina,H03AA01,
+BKK,Levotiroxina,H03AA01,
+BKL,Levotiroxina,H03AA01,
+BKN,Sodio ferrigluconato,B03AB,
+BKO,Sodio fosfato monobasico/sodio fosfato bibasico,,
+BKP,Sodio ibandronato,M05BA06,
+BKQ,Sodio ibandronato,M05BA06,
+BKR,Acido neridronico,,
+BKS,Sodio oxibato,N07XX04,
+BKT,Sodio oxibato,N07XX04,
+BKV,Somatostatina,H01CB01,
+BLA,Somatostatina,H01CB01,
+BLB,Sorafenib,L01EX02,
+BLI,Sufentanil,N01AH03,
+BLJ,Sufentanil,N01AH03,
+BLK,Sugammadex,V03AB35,
+BLL,Sugammadex,V03AB35,
+BLP,Sulprostone,G02AD05,
+BLQ,Sunitinib,L01EX01,
+BLR,Sunitinib,L01EX01,
+BLS,Sunitinib,L01EX01,
+BLU,Talidomide,L04AX02,
+BLV,Tasonermina,,
+BLW,Teicoplanina,J01XA02,
+BLY,Temsirolimus,,
+BLZ,Tenecteplase,B01AD11,
+BMA,Magaldrato,A02AD02,250 ML 80 MG/ML - USO ORALE
+BMB,Magaldrato,A02AD02,40 UNITA' 800 MG - USO ORALE
+BMC,Tenofovir disoproxil,J05AF07,
+BMD,Terlipressina,H01BA04,
+BME,Terlipressina,H01BA04,
+BMG,Tetrakis Cu tetrafluoroborato,,
+BMJ,Tiamina mononitrato/riboflavina sodio fosfato/nicotinamide/piridossina cloridrato/acido pantotenico/acido ascorbico/biotina/acido folico/cianocobalamina,B05XC,
+BMK,Tigeciclina,,
+BMO,Tirofiban,,
+BMP,Tirotropina,,
+BMQ,Tocilizumab,L04AC07,
+BMS,Tocilizumab,L04AC07,
+BMU,Tocilizumab,L04AC07,
+BMW,Tocoferolo D-Alfa,,
+BMX,Tocoferolo D-Alfa,,
+BMZ,Topotecan,L01CE01,
+BNA,Metadone,,
+BNB,Metadone,,
+BND,Metadone,,
+BNE,Metadone,,
+BNF,Metadone,,
+BNH,Metadone,,
+BNI,Metadone,,
+BNJ,Metadone,,
+BNK,Topotecan,L01CE01,
+BNL,Torasemide,C03CA04,
+BNM,Tossina botulinica di clostridium botulinum Tipo A,M03AX01,
+BNN,Tossina botulinica di clostridium botulinum Tipo A,M03AX01,
+BNO,Tossina botulinica di clostridium botulinum Tipo A,M03AX01,
+BNR,Trabectedina,L01CX01,
+BNS,Trabectedina,L01CX01,
+BNT,Trastuzumab,L01FD01,
+BNU,Treprostinil,B01AC21,
+BNV,Treprostinil,B01AC21,
+BNW,Treprostinil,B01AC21,
+BNX,Treprostinil,B01AC21,
+BOH,Trometamolo,B05BB03,
+BOI,Urapidil,,
+BOJ,C-13 Urea,,
+BOK,C-13 Urea,,
+BOL,C-13 Urea,,
+BOM,C-13 Urea,,
+BON,C-13 Urea,,
+BOO,Urochinasi,B01AD04,
+BOP,Urochinasi,B01AD04,
+BOQ,Urochinasi,B01AD04,
+BOR,Urochinasi,B01AD04,
+BOS,Ustekinumab,L04AC05,
+BOT,Ustekinumab,L04AC05,
+BPA,Morfina cloridrato,N02AA01,
+BPB,Morfina cloridrato,N02AA01,
+BPC,Morfina cloridrato,N02AA01,
+BPD,Morfina cloridrato,N02AA01,
+BPE,Morfina cloridrato,N02AA01,
+BPI,Vancomicina,,
+BPK,Vancomicina,J01XA01,
+BPM,Velaglucerasi Alfa,,
+BPN,Verteporfina,S01LA01,
+BPO,Vinblastina,,
+BPQ,Vincristina,L01CA02,
+BPR,Vindesina,L01CA03,
+BPS,Vinflunina,L01CA05,
+BPT,Vinflunina,L01CA05,
+BPU,Vinorelbina,L01CA04,
+BPX,Vinorelbina,L01CA04,
+BQB,Voriconazolo,J02AC03,
+BQC,Ziconotide,,
+BQD,Ziconotide,,
+BQE,Zidovudina,,
+BQF,Zidovudina,,
+BQI,Zolfo esafluoruro,,
+BQJ,Sildenafil,G04BE03,
+BQL,Pegvisomant,,
+BQM,Pegvisomant,,
+BQN,Pegvisomant,,
+BQP,Immunoglobulina Umana Normale,J06BA02,
+BQQ,Gemcitabina,L01BC05,
+BQR,Gemcitabina,L01BC05,
+BQS,Vemurafenib,L01EC01,
+BQV,Sildenafil,G04BE03,8 UNITA' 25 MG - USO ORALE
+BQW,Fluticasone/formoterolo,R03AK11,
+BQX,Fluticasone/formoterolo,,
+BQY,Fluticasone/formoterolo,R03AK11,
+BRC,Midazolam,N05CD08,"4 UNITA' 2,5 MG 0,5 ML - USO ORALE"
+BRD,Midazolam,N05CD08,4 UNITA' 5 MG 1 ML - USO ORALE
+BRE,Midazolam,N05CD08,"4 UNITA' 7,5 MG 1,5 ML - USO ORALE"
+BRF,Midazolam,N05CD08,4 UNITA' 10 MG 2 ML - USO ORALE
+BRH,Anagrelide,L01XX35,"100 UNITA' 0,5 MG - USO ORALE"
+BRI,Capecitabina,L01BC06,120 UNITA' 500 MG - USO ORALE
+BRJ,Capecitabina,L01BC06,60 UNITA' 150 MG - USO ORALE
+BRK,Betaina,A16AA06,1 UNITA' 180 G - USO ORALE
+BRP,Acido carglumico,A16AA05,60 UNITA' 200 MG - USO ORALE
+BRQ,Acido carglumico,A16AA05,5 UNITA' 200 MG - USO ORALE
+BRR,Desossiribonucleasi,R05CB13,
+BRS,Entecavir,J05AF10,"30 UNITA' 0,5 MG - USO ORALE"
+BRT,Entecavir,J05AF10,30 UNITA' 1 MG - USO ORALE
+BRU,Fingolimod,L04AE01,"28 UNITA' 0,5 MG - USO ORALE"
+BRV,Iloprost,B01AC11,
+BRZ,Imatinib,L01EA01,120 UNITA' 100 MG - USO ORALE
+BSC,Linezolid,J01XX08,
+BSD,Linezolid,J01XX08,10 UNITA' 600 MG - USO ORALE
+BSE,Mercaptamina,,
+BSF,Mercaptamina,,
+BSH,Mitotano,,
+BSI,Posaconazolo,J02AC04,105 ML 40 MG/ML - USO ORALE
+BSJ,Procarbazina,,
+BSK,Sildenafil,G04BE03,90 UNITA' 20 MG - USO ORALE
+BSN,Sodio ibandronato,M05BA06,
+BSQ,Topotecan,L01CE01;L01XX17,
+BSR,Vinorelbina,L01CA04,1 UNITA' 20 MG - USO ORALE
+BSS,Vinorelbina,L01CA04,1 UNITA' 30 MG - USO ORALE
+BST,Voriconazolo,J02AC03,28 UNITA' 50 MG - USO ORALE
+BSU,Voriconazolo,J02AC03,28 UNITA' 200 MG - USO ORALE
+BSV,Voriconazolo,J02AC03,
+BSX,Zinco acetato,,
+BSY,Zinco acetato,,
+BTE,Follitropina alfa da DNA ricombinante,,
+BTG,Sodio fenilbutirrato,A16AX03,
+BUW,Arsenico triossido,L01XX27,
+BVA,Sumatriptan,N02CC01,2 UNITA' 6 MG - USO PARENTERALE
+BVB,Sumatriptan,N02CC01,4 UNITA' 100 MG - USO ORALE
+BVC,Sumatriptan,N02CC01,4 UNITA' 50 MG - USO ORALE
+BVD,Sumatriptan,N02CC01,
+BVG,Adalimumab,L04AB04,
+BWV,Dulaglutide,A10BJ05,
+BYA,Triptorelina,L02AE04,
+BYB,Triptorelina,L02AE04,
+BYO,Dulaglutide,A10BJ05,
+BYW,Darunavir,J05AE10,
+BYX,Fosaprepitant,A04AD12,
+BZA,Tramadolo cloridrato,N02AX02,20 UNITA' 50 MG - USO ORALE
+BZC,Tramadolo,N02AX02,
+BZD,Tramadolo cloridrato,N02AX02,10 ML 100 MG/ML - USO ORALE
+BZE,Tramadolo cloridrato,N02AX02,20 UNITA' 100 MG - USO ORALE RILASCIO PROLUNGATO
+BZF,Tramadolo cloridrato,N02AX02,10 UNITA' 150 MG - USO ORALE RILASCIO PROLUNGATO
+BZG,Tramadolo,N02AX02,
+BZH,Tramadolo cloridrato,N02AX02,10 UNITA' 200 MG - USO ORALE RILASCIO PROLUNGATO
+BZI,Tramadolo,N02AX02,
+BZJ,Tramadolo,N02AX02,
+BZK,Tramadolo,,
+BZL,Tramadolo,,
+BZM,Tramadolo cloridrato,N02AX02,30 UNITA' 200 MG -  USO ORALE RILASCIO PROLUNGATO
+BZX,Granisetrone,A04AA02,
+C0A,Ceftriaxone,J01DD04,
+C0B,Ceftriaxone,J01DD04,1 UNITA' 500 MG - USO PARENTERALE
+C0C,Ceftriaxone,J01DD04,1 UNITA' 1000 MG - USO PARENTERALE
+C1A,Gabapentin,N02BF01,30 UNITA' 400 MG - USO ORALE
+C1B,Gabapentin,N02BF01,50 UNITA' 100 MG - USO ORALE
+C1C,Gabapentin,N02BF01,50 UNITA' 300 MG - USO ORALE
+C2A,Carvedilolo,C07AG02,"28 UNITA' 6,25 MG - USO ORALE"
+C2B,Carvedilolo,C07AG02,30 UNITA' 25 MG - USO ORALE
+C2C,Carvedilolo,C07AG02,
+C3A,Isotretinoina,D10BA01,30 UNITA' 10 MG - USO ORALE
+C3B,Isotretinoina,D10BA01,30 UNITA' 20 MG - USO ORALE
+C4A,Budesonide,R03BA02,100 UNITA' 200 MCG - USO RESPIRATORIO
+C4B,Budesonide,R03BA02,"20 UNITA' 2 ML 0,25 MG/ML - USO RESPIRATORIO"
+C4C,Budesonide,R03BA02,"20 UNITA' 2 ML 0,5 MG/ML - USO RESPIRATORIO"
+C4D,Budesonide,R03BA02,50 UNITA' 400 MCG - USO RESPIRATORIO
+C4E,Budesonide,R03BA02,
+C4F,Budesonide,R03BA02,
+C4G,Budesonide,R03BA02,
+C4I,Budesonide,R03BA02,
+C4K,Budesonide,R03BA02,
+C4L,Budesonide,R03BA02,
+C4M,Budesonide,A07EA06,50 UNITA' 3 MG - USO ORALE
+C5A,Megestrolo,L02AB01,30 UNITA' 160 MG - USO ORALE
+C6A,Torasemide,C03CA04,14 UNITA' 10 MG - USO ORALE
+C6B,Torasemide,,
+C7A,Ceftazidima,J01DD02,1 UNITA' 1000 MG - USO PARENTERALE
+C7B,Ceftazidima,J01DD02,1 UNITA' 500 MG - USO PARENTERALE
+C7C,Ceftazidima,J01DD02,
+C8A,Mirtazapina,N06AX11,
+C8B,Mirtazapina,N06AX11,30 UNITA' 30 MG - USO ORALE
+C9A,Ossibutinina cloridrato,G04BD04,30 UNITA' 5 MG - USO ORALE
+CAB,Acido tranexamico,B02AA02,
+CAC,Acido tranexamico,B02AA02,
+CAD,Acido tranexamico,B02AA02,
+CAE,Acido tranexamico,B02AA02,6 UNITA' 500 MG - USO PARENTERALE E ORALE
+CAF,Ceftarolina fosamil,,
+CAK,Catridecacog,,
+CAW,Acido zoledronico,M05BA08,
+CBA,Itraconazolo,J02AC02,8 UNITA' 100 MG - USO ORALE
+CBB,Itraconazolo,J02AC02,
+CCM,Netupitant/Palonosetron,,
+CCS,Alfa 1 Antitripsina Umana,,
+CDA,Lansoprazolo,A02BC03,14 UNITA' 15 MG - USO ORALE
+CDB,Lansoprazolo,A02BC03,14 UNITA' 30 MG - USO ORALE
+CDY,Aflibercept,S01LA05,
+CEA,Terbinafina,D01BA02,8 UNITA' 250 MG - USO ORALE
+CFA,Triamcinolone,H02AB08,
+CFM,Brentuximab vedotin,,
+CGA,Sertralina,N06AB06,30 UNITA' 50 MG - USO ORALE
+CGB,Sertralina,N06AB06,30 UNITA' 100 MG - USO ORALE
+CGC,Sertralina,N06AB06,15 UNITA' 50 MG - USO ORALE
+CGD,Sertralina,N06AB06,15 UNITA' 100 MG - USO ORALE
+CGE,Sertralina,N06AB06,
+CGU,Amfotericina B,,
+CGW,Vismodegib,L01XJ01,
+CGX,Lipegfilgrastim,,
+CHA,Tenoxicam,,
+CHH,Nivolumab,,
+CHI,Nivolumab,,
+CI0,Fentanil,N02AB03,10 UNITA' 600 MCG - USO ORALE
+CI1,Fentanil,N02AB03,4 UNITA' 600 MCG - USO ORALE
+CI2,Fentanil,N02AB03,15 UNITA' 600 MCG - USO ORALE
+CI4,Fentanil,N02AB03,10 UNITA' 800 MCG - USO ORALE
+CI5,Fentanil,N02AB03,4 UNITA' 800 MCG - USO ORALE
+CI6,Fentanil,N02AB03,15 UNITA' 800 MCG - USO ORALE
+CIA,Fentanil,N02AB03,3 UNITA' 25 MCG/ORA - CEROTTI TRANSDERMICI
+CIB,Fentanil,N02AB03,3 UNITA' 50 MCG/ORA - CEROTTI TRANSDERMICI
+CIC,Fentanil,N02AB03,3 UNITA' 75 MCG/ORA - CEROTTI TRANSDERMICI
+CID,Fentanil,N02AB03,3 UNITA' 100 MCG/ORA - CEROTTI TRANSDERMICI
+CIE,Fentanil,N02AB03,3 UNITA' 12 MCG/ORA - CEROTTI TRANSDERMICI
+CIF,Fentanil,N02AB03,10 UNITA' 100 MCG - USO ORALE
+CII,Fentanil,N02AB03,4 UNITA' 100 MCG - USO ORALE
+CIJ,Fentanil,N02AB03,
+CIK,Fentanil,N02AB03,15 UNITA' 1200 MCG - USO ORALE
+CIM,Fentanil,N02AB03,10 UNITA' 300 MCG - USO ORALE
+CIN,Fentanil,N02AB03,15 UNITA' 1600 MCG - USO ORALE
+CIQ,Fentanil,N02AB03,10 UNITA' 200 MCG - USO ORALE
+CIR,Fentanil,N02AB03,15 UNITA' 200 MCG - USO ORALE
+CIU,Fentanil,N02AB03,4 UNITA' 200 MCG - USO ORALE
+CIV,Fentanil,N02AB03,10 UNITA' 400 MCG - USO ORALE
+CIW,Fentanil,N02AB03,4 UNITA' 400 MCG - USO ORALE
+CIX,Fentanil,N02AB03,
+CIY,Fentanil,N02AB03,15 UNITA' 400 MCG - USO ORALE
+CJA,Amoxicillina + Acido clavulanico,J01CR02,12 UNITA' (875+125) MG - USO ORALE
+CJB,Amoxicillina + Acido clavulanico,J01CR02,"35 ML (80+11,4) MG/ML - USO ORALE"
+CJC,Amoxicillina + Acido clavulanico,J01CR02,"70 ML (80+11,4) MG/ML - USO ORALE"
+CJD,Amoxicillina + Acido clavulanico,J01CR02,"140 ML (80+11,4) MG/ML - USO ORALE"
+CJE,Amoxicillina/acido clavulanico,J01CR02,
+CKA,Ampicillina/sulbactam,J01CR01,
+CKB,Ampicillina/sulbactam,J01CR01,
+CKO,Isoflurano,,
+CKY,Alemtuzumab,,
+CLA,Lamotrigina,N03AX09,28 UNITA' 25 MG - USO ORALE
+CLB,Lamotrigina,N03AX09,56 UNITA' 50 MG - USO ORALE
+CLC,Lamotrigina,N03AX09,56 UNITA' 100 MG - USO ORALE
+CLD,Lamotrigina,N03AX09,56 UNITA' 200 MG - USO ORALE
+CLF,Tiotepa,L01AC01,
+CLG,Tiotepa,L01AC01,
+CLO,Fentanil,N02AB03,
+CLP,Fentanil,N02AB03,
+CLW,Fidaxomicina,,
+CLY,Carbossimaltosio ferrico,B03AC,
+CLZ,Carbossimaltosio ferrico,B03AC,
+CMA,Glimepiride,A10BB12,30 UNITA' 2 MG - USO ORALE
+CMB,Glimepiride,A10BB12,30 UNITA' 3 MG - USO ORALE
+CMC,Glimepiride,A10BB12,30 UNITA' 4 MG - USO ORALE
+CNA,Tamsulosina,G04CA02,"20 UNITA' 0,4 MG - USO ORALE"
+COA,Famotidina,A02BA03,10 UNITA' 40 MG - USO ORALE
+COO,Isoflurano,,
+CPA,Captopril + Idroclorotiazide,C09BA01,12 UNITA' (50+25) MG - USO ORALE
+CPB,Captopril/idroclorotiazide,,
+CPV,Golimumab,L04AB06,
+CQA,Acido alendronico,M05BA04,4 UNITA' 70 MG - USO ORALE
+CQB,Acido alendronico,M05BA04,
+CQC,Acido alendronico,M05BA04,
+CQD,Acido alendronico,M05BA04,12 UNITA' 70 MG - USO ORALE
+CR8,Formoterolo,R03AC13,100 DOSI 12 MCG - USO RESPIRATORIO SOLUZIONE
+CR9,Formoterolo,R03AC13,100 UNITA' 12 MCG - USO RESPIRATORIO POLVERE
+CRA,Formoterolo,R03AC13,60 UNITA' 12 MCG - USO RESPIRATORIO
+CRC,Formoterolo,R03AC13,
+CSA,Omeprazolo,A02BC01,14 UNITA' 10 MG - USO ORALE
+CSB,Omeprazolo,A02BC01,14 UNITA' 20 MG - USO ORALE
+CSR,Baclofene,M03BX01,
+CSV,Baclofene,M03BX01,
+CSW,Baclofene,M03BX01,
+CSX,Baclofene,M03BX01,
+CTA,Pantoprazolo,A02BC02,14 UNITA' 20 MG - USO ORALE
+CTB,Pantoprazolo,A02BC02,14 UNITA' 40 MG - USO ORALE
+CUA,Rabeprazolo,A02BC04,14 UNITA' 10 MG - USO ORALE
+CUB,Rabeprazolo,A02BC04,14 UNITA' 20 MG - USO ORALE
+CVA,Esomeprazolo,A02BC05,14 UNITA' 20 MG - USO ORALE
+CVB,Esomeprazolo,A02BC05,14 UNITA' 40 MG - USO ORALE
+CVC,Esomeprazolo,A02BC05,
+CWA,Meloxicam,M01AC06,30 UNITA' 15 MG - USO ORALE
+CWB,Meloxicam,M01AC06,"30 UNITA' 7,5 MG - USO ORALE"
+CWC,Meloxicam,M01AC06,
+CXA,Atenololo/indapamide,,
+CXB,Dolutegravir/Abacavir/Lamivudina,,
+CYA,Bisoprololo,C07AB07,28 UNITA' 10 MG - USO ORALE
+CYB,Bisoprololo,C07AB07,28 UNITA' 5 MG - USO ORALE
+CYC,Bisoprololo,C07AB07,"28 UNITA' 1,25 MG - USO ORALE"
+CYD,Bisoprololo,C07AB07,"28 UNITA' 2,5 MG - USO ORALE"
+CYE,Bisoprololo,C07AB07,"28 UNITA' 3,75 MG - USO ORALE"
+CYF,Bisoprololo,C07AB07,"28 UNITA' 7,5 MG - USO ORALE"
+CYK,Dexmedetomidina,N05CM18,
+CYL,Pertuzumab,,
+CYO,Ceftobiprolo medocaril,,
+CZA,Cabergolina,G02CB03,"8 UNITA' 0,5 MG - USO ORALE"
+CZB,Cabergolina,G02CB03,"2 UNITA' 0,5 MG - USO ORALE"
+CZI,Empagliflozin,,
+CZZ,Empagliflozin,,
+D1A,Fenobarbital,N03AA02,
+D1B,Fenobarbital,,
+D1C,Fenobarbital,N03AA02,
+D2A,Nabumetone,M01AX01,
+D3A,Nadroparina,,
+D3B,Nadroparina,B01AB06,
+D3C,Nadroparina,,
+D3D,Nadroparina,,
+D3E,Nadroparina,,
+D3F,Nadroparina,,
+D3G,Nadroparina,,
+D4A,Paromomicina,A07AA06,16 UNITA' 250 MG - USO ORALE
+D5A,Progesterone,G03DA04,15 UNITA' 200 MG - USO ORALE O VAGINALE
+D5B,Progesterone,G03DA04,30 UNITA' 100 MG - USO ORALE O VAGINALE
+D5C,Progesterone,G03DA04,
+D5F,Progesterone,G03DA04,
+D6A,Salmeterolo,R03AC12,60 DOSI 50 MCG - USO RESPIRATORIO
+D6B,Salmeterolo,R03AC12,
+D8A,Ciprofloxacina,J01MA02,10 UNITA' 250 MG - USO ORALE
+D8B,Ciprofloxacina,J01MA02,6 UNITA' 500 MG - USO ORALE
+D8C,Ciprofloxacina,J01MA02,12 UNITA' 750 MG - USO ORALE
+D8F,Ciprofloxacina,J01MA02,
+DAA,Simvastatina,C10AA01,10 UNITA' 20 MG - USO ORALE
+DAB,Simvastatina,C10AA01,10 UNITA' 40 MG - USO ORALE
+DAC,Simvastatina,C10AA01,28 UNITA' 20 MG - USO ORALE
+DAD,Simvastatina,C10AA01,28 UNITA' 40 MG - USO ORALE
+DAE,Simvastatina,C10AA01,20 UNITA' 10 MG - USO ORALE
+DBA,Doxazosin,C02CA04,30 UNITA' 2 MG - USO ORALE
+DBB,Doxazosin,C02CA04,20 UNITA' 4 MG - USO ORALE
+DCA,Fluconazolo,J02AC01,10 UNITA' 100 MG - USO ORALE
+DCB,Fluconazolo,J02AC01,2 UNITA' 150 MG - USO ORALE
+DCC,Fluconazolo,J02AC01,7 UNITA' 200 MG - USO ORALE
+DCD,Fluconazolo,J02AC01,
+DCE,Alirocumab,,
+DCH,Alirocumab,,
+DDA,Quinapril,C09AA06,28 UNITA' 5 MG - USO ORALE
+DDB,Quinapril,C09AA06,14 UNITA' 20 MG - USO ORALE
+DEA,Quinapril + Idroclorotiazide,C09BA06,"14 UNITA' (20+12,5) MG - USO ORALE"
+DEW,Carboplatino,L01XA02,
+DFA,Cetirizina,R06AE07,20 UNITA' 10 MG - USO ORALE
+DFB,Cetirizina,R06AE07,20 ML 1% - USO ORALE
+DFR,Cefazolina,J01DB04,
+DGA,Calcipotriolo,D05AX02,"30 G 0,005% - USO DERMATOLOGICO"
+DGD,Ceftriaxone,J01DD04,
+DGQ,Cefuroxima,J01DC02,
+DGW,Ciclosporina,S01XA18,
+DHA,Flecainide,C01BC04,20 UNITA' 100 MG - USO ORALE
+DIA,Lisinopril,C09AA03,14 UNITA' 5 MG - USO ORALE
+DIB,Lisinopril,C09AA03,14 UNITA' 20 MG - USO ORALE
+DIQ,Cidofovir,J05AB12,
+DKA,Eplerenone,C03DA04,30 UNITA' 25 MG - USO ORALE
+DKL,Citarabina,L01BC01,
+DKW,Esaminolevulinato,,
+DLA,Loratadina,R06AX13,20 UNITA' 10 MG - USO ORALE
+DLL,Alogliptin,,
+DMA,Enalapril + Idroclorotiazide,C09BA02,"14 UNITA' (20+12,5) MG - USO ORALE"
+DMB,Enalapril + Idroclorotiazide,C09BA02,14 UNITA' (20+6) MG - USO ORALE
+DNA,Oxcarbazepina,N03AF02,50 UNITA' 300 MG - USO ORALE
+DNB,Oxcarbazepina,N03AF02,50 UNITA' 600 MG - USO ORALE
+DOA,Amlodipina,C08CA01,14 UNITA' 10 MG - USO ORALE
+DOB,Amlodipina,C08CA01,28 UNITA' 5 MG - USO ORALE
+DOL,Cangrelor,,
+DPA,Claritromicina,J01FA09,12 UNITA' 250 MG - USO ORALE
+DPB,Claritromicina,J01FA09,14 UNITA' 500 MG - USO ORALE
+DPC,Claritromicina,J01FA09,
+DPD,Claritromicina,J01FA09,"100 ML 2,5% - USO ORALE"
+DPE,Claritromicina,J01FA09,100 ML 5% - USO ORALE
+DPF,Claritromicina,J01FA09,7 UNITA' 500 MG - USO ORALE (RILASCIO PROLUNGATO)
+DPG,Claritromicina,J01FA09,
+DQA,Pravastatina,C10AA03,10 UNITA' 20 MG - USO ORALE
+DQB,Pravastatina,C10AA03,14 UNITA' 40 MG - USO ORALE
+DQM,Perflutreno,,
+DQY,Teriflunomide,L04AK02,28 UNITA' 14 MG - USO ORALE
+DRA,Ramipril,C09AA05,14 UNITA' 5 MG - USO ORALE
+DRB,Ramipril,C09AA05,"28 UNITA' 2,5 MG - USO ORALE"
+DRC,Ramipril,C09AA05,28 UNITA' 10 MG - USO ORALE
+DSA,Ramipril + Idroclorotiazide,C09BA05,"14 UNITA' (2,5+12,5) MG - USO ORALE"
+DSB,Ramipril + Idroclorotiazide,C09BA05,14 UNITA' (5+25) MG - USO ORALE
+DTA,Risperidone,N05AX08,"100 ML 0,1% - USO ORALE"
+DTB,Risperidone,N05AX08,60 UNITA' 1 MG - USO ORALE
+DTC,Risperidone,N05AX08,60 UNITA' 2 MG - USO ORALE
+DTD,Risperidone,N05AX08,60 UNITA' 3 MG - USO ORALE
+DTE,Risperidone,N05AX08,60 UNITA' 4 MG - USO ORALE
+DTW,Teriflunomide,L04AK02,
+DUA,Cefixima,J01DD08,100 ML 2% - USO ORALE
+DUB,Cefixima,J01DD08,5 UNITA' 400 MG - USO ORALE
+DUM,Axitinib,,
+DUN,Axitinib,,
+DVA,Scopolamina,A03BB01,
+DVS,Dexmedetomidina,N05CM18,
+DWA,Alfuzosina,G04CA01,30 UNITA' 10 MG - USO ORALE (RILASCIO PROLUNGATO)
+DWB,Alfuzosina,G04CA01,
+DWN,Posaconazolo,J02AC04,24 UNITA' 100 MG - USO ORALE
+DXA,Bicalutamide,L02BB03,28 UNITA' 50 MG - USO ORALE
+DXB,Bicalutamide,L02BB03,28 UNITA' 150 MG - USO ORALE
+DXJ,Vedolizumab,L04AG05,
+DXT,Alogliptin,,
+DXY,Olodaterolo,R03AC19,
+DYA,Salbutamolo + Ipratropio bromuro,R03AL02,"15 ML 0,375% + 0,075% - USO RESPIRATORIO"
+DYC,Salbutamolo/ipratropio bromuro,R03AL02,
+DYD,Salbutamolo/ipratropio bromuro,,
+DYU,Dienogest,G03DB08,28 UNITA' 2 MG - USO ORALE
+DZC,Ondansetrone,A04AA01,6 UNITA' 4 MG - USO ORALE
+DZD,Ondansetrone,A04AA01,6 UNITA' 8 MG - USO ORALE
+DZE,Ondansetrone,A04AA01,
+DZU,Evolocumab,,
+E0A,Fosinopril + Idroclorotiazide,C09BA09,"14 UNITA' (20+12,5) MG - USO ORALE"
+E1A,Fexofenadina,R06AX26,20 UNITA' 120 MG - USO ORALE
+E1B,Fexofenadina,R06AX26,20 UNITA' 180 MG - USO ORALE
+E2A,Octreotide,H01CB02,5 UNITA' 100 MCG - USO PARENTERALE
+E2B,Octreotide,H01CB02,5 UNITA' 50 MCG - USO PARENTERALE
+E2C,Octreotide,H01CB02,1 UNITA' 1 MG - USO PARENTERALE
+E2D,Octreotide,H01CB02,5 UNITA' 500 MCG - USO PARENTERALE
+E2F,Octreotide,H01CB02,
+E2G,Octreotide,H01CB02,
+E2H,Octreotide,H01CB02,
+E2I,Octreotide,H01CB02,
+E2J,Octreotide,H01CB02,
+E2K,Octreotide,H01CB02,
+E3A,Venlafaxina,N06AX16,14 UNITA' 75 MG - USO ORALE (RILASCIO PROLUNGATO)
+E3B,Venlafaxina,N06AX16,10 UNITA' 150 MG - USO ORALE (RILASCIO PROLUNGATO)
+E3C,Venlafaxina,N06AX16,"28 UNITA' 37,5 MG - USO ORALE (RILASCIO PROLUNGATO)"
+E3E,Venlafaxina,N06AX16,
+E3F,Venlafaxina,N06AX16,14 UNITA' 225 MG - USO ORALE (RILASCIO PROLUNGATO)
+E3G,Venlafaxina,N06AX16,
+E4A,Trandolapril,C09AA10,14 UNITA' 2 MG - USO ORALE
+E5A,Famciclovir,J05AB09,21 UNITA' 250 MG - USO ORALE
+E5B,Famciclovir,J05AB09,21 UNITA' 500 MG - USO ORALE
+E5C,Famciclovir,J05AB09,
+E6A,Ropinirolo,N04BC04,"21 UNITA' 0,25 MG - USO ORALE"
+E6B,Ropinirolo,N04BC04,"21 UNITA' 0,5 MG - USO ORALE"
+E6C,Ropinirolo,N04BC04,21 UNITA' 1 MG - USO ORALE
+E6D,Ropinirolo,N04BC04,21 UNITA' 2 MG - USO ORALE
+E6E,Ropinirolo,N04BC04,21 UNITA' 5 MG - USO ORALE
+E6F,Ropinirolo,N04BC04,28 UNITA' 2 MG - USO ORALE (RILASCIO PROLUNGATO)
+E6G,Ropinirolo,N04BC04,28 UNITA' 4 MG - USO ORALE (RILASCIO PROLUNGATO)
+E6H,Ropinirolo,N04BC04,28 UNITA' 8 MG - USO ORALE (RILASCIO PROLUNGATO)
+E7A,Piperacillina + Tazobactam,J01CR05,"1 UNITA' (2+0,25) G - USO PARENTERALE"
+E7B,Piperacillina + Tazobactam,J01CR05,"1 UNITA' (2+0,25) G - USO PARENTERALE (EV)"
+E8A,Benazepril,C09AA07,14 UNITA' 10 MG - USO ORALE
+E8B,Benazepril,C09AA07,28 UNITA' 5 MG - USO ORALE
+E9A,Fluvastatina,C10AA04,28 UNITA' 80 MG - USO ORALE (RILASCIO PROLUNGATO)
+EAA,Benazepril + Idroclorotiazide,C09BA07,"14 UNITA' (10+12,5) MG - USO ORALE"
+EBA,Felodipina,C08CA02,14 UNITA' 10 MG - USO ORALE (RILASCIO PROLUNGATO)
+EBB,Felodipina,C08CA02,28 UNITA' 5 MG - USO ORALE (RILASCIO PROLUNGATO)
+EBU,Idelalisib,,
+EBY,Idelalisib,,
+ECA,Brimonidina,S01EA05,"5 ML 0,2% - USO OFTALMICO SOLUZIONE"
+EDA,Lisinopril + Idroclorotiazide,C09BA03,"14 UNITA' (20+12,5) MG - USO ORALE"
+EEA,Fosinopril,C09AA09,14 UNITA' 20 MG - USO ORALE
+EEB,Fosinopril,C09AA09,
+EEH,Empagliflozin/Metformina,,
+EEI,Empagliflozin/Metformina,,
+EEJ,Empagliflozin/Metformina,,
+EEY,Empagliflozin/Metformina,,
+EFA,Granisetrone,A04AA02,10 UNITA' 1 MG - USO ORALE
+EFB,Granisetrone,A04AA02,5 UNITA' 2 MG - USO ORALE
+EFC,Granisetrone,A04AA02,
+EFL,Nintedanib,,
+EFM,Nintedanib,,
+EFT,Insulina aspart,A10AD05,
+EGA,Azitromicina,J01FA10,3 UNITA' 500 MG - USO ORALE
+EGB,Azitromicina,J01FA10,"37,5 ML 4% - USO ORALE"
+EGC,Azitromicina,J01FA10,
+EHA,Perindopril,C09AA04,30 UNITA' 4 MG - USO ORALE
+EHB,Perindopril,C09AA04,30 UNITA' 8 MG - USO ORALE
+EIA,Moxonidina,C02AC05,"28 UNITA' 0,2 MG - USO ORALE"
+EIB,Moxonidina,C02AC05,"28 UNITA' 0,4 MG - USO ORALE"
+EIH,Eslicarbazepina,N03AF04,30 UNITA' 800 MG - USO ORALE
+EIT,Alogliptin,,
+EJA,Desmopressina,H01BA02,
+EJB,Desmopressina,H01BA02,
+EJC,Desmopressina,H01BA02,30 UNITA' 60 MCG - USO ORALE
+EJD,Desmopressina,H01BA02,30 UNITA' 120 MCG - USO ORALE
+EJG,Desmopressina,H01BA02,
+EJH,Desmopressina,H01BA02,
+EJI,Desmopressina,H01BA02,
+EKA,Fosfomicina,J01XX01,2 UNITA' 3000 MG - USO ORALE
+ELA,Perindopril + Indapamide,C09BA04,"30 UNITA' (2+0,625) MG - USO ORALE"
+ELB,Perindopril + Indapamide,C09BA04,"30 UNITA' (4+1,25) MG - USO ORALE"
+ELC,Perindopril + Indapamide,C09BA04,"30 UNITA' (8+2,5) MG - USO ORALE"
+ELP,Esomeprazolo,A02BC05,
+EMA,Bezafibrato,C10AB02,
+EMI,Etanercept,L04AB01,
+ENA,Topiramato,N03AX11,60 UNITA' 25 MG - USO ORALE
+ENB,Topiramato,N03AX11,60 UNITA' 50 MG - USO ORALE
+ENC,Topiramato,N03AX11,60 UNITA' 100 MG - USO ORALE
+END,Topiramato,N03AX11,60 UNITA' 200 MG - USO ORALE
+ENE,Topiramato,N03AX11,
+EOA,Nomegestrolo,G03DB04,
+EPA,Lercanidipina,C08CA13,28 UNITA' 10 MG - USO ORALE
+EPB,Lercanidipina,C08CA13,28 UNITA' 20 MG - USO ORALE
+EPV,Fosfomicina,J01XX01,
+EPW,Fosfomicina,J01XX01,
+EQA,Losartan,C09CA01,"21 UNITA' 12,5 MG - USO ORALE"
+EQB,Losartan,C09CA01,28 UNITA' 50 MG - USO ORALE
+EQC,Losartan,C09CA01,28 UNITA' 100 MG - USO ORALE
+EQT,Fesoterodina,G04BD11,
+EQV,Fesoterodina,G04BD11,
+ERA,Losartan + Idroclorotiazide,C09DA01,28 UNITA' (100+25) MG - USO ORALE
+ERB,Losartan + Idroclorotiazide,C09DA01,"28 UNITA' (50+12,5) MG - USO ORALE"
+ERU,Flucloxacillina,J01CF05,
+ESA,Levocetirizina,R06AE09,20 UNITA' 5 MG - USO ORALE
+ESB,Levocetirizina,R06AE09,
+ETA,Valaciclovir,J05AB11,21 UNITA' 1000 MG - USO ORALE
+ETB,Valaciclovir,J05AB11,42 UNITA' 500 MG - USO ORALE
+ETL,Fluorodopa 18F,,
+EUA,Amisulpride,N05AL05,30 UNITA' 200 MG - USO ORALE
+EUB,Amisulpride,N05AL05,30 UNITA' 400 MG - USO ORALE
+EVA,Clobetasolo,D07AD01,30 GRAMMI 500 MCG/G - USO DERMATOLOGICO UNGUENTO
+EVB,Clobetasolo,D07AD01,
+EVC,Clobetasolo,D07AD01,125 ML 500 MCG/G - USO DERMATOLOGICO SHAMPOO
+EWA,Clopidogrel,B01AC04,28 UNITA' 75 MG - USO ORALE
+EWD,Gemcitabina,L01BC05,
+EWI,Gemcitabina,L01BC05,
+EXA,Latanoprost,S01EE01,"2,5 ML 50 MCG/ML - USO OFTALMICO SOLUZIONE"
+EXB,Latanoprost,S01EE01,"30 UNITA' 0,2 ML 50 MCG/ML - USO OFTALMICO SOLUZIONE"
+EXI,Omega polienoici (esteri etilici di acidi grassi polinsaturi),C10AX06,30 UNITA' 1000 MG - USO ORALE
+EYA,Repaglinide,A10BX02,"90 UNITA' 0,5 MG - USO ORALE"
+EYB,Repaglinide,A10BX02,90 UNITA' 1 MG - USO ORALE
+EYC,Repaglinide,A10BX02,90 UNITA' 2 MG - USO ORALE
+EYV,Clobetasolo,D07AD01,
+EZA,Nebivololo,C07AB12,28 UNITA' 5 MG - USO ORALE
+EZD,Dapagliflozin/Metformina,,
+EZE,Dapagliflozin/Metformina,,
+F0A,Lamivudina,J05AF05,28 UNITA' 100 MG - USO ORALE
+F0B,Lamivudina,J05AF05,
+F1A,Baclofene,M03BX01,50 UNITA' 25 MG - USO ORALE
+F2A,Sodio Risedronato,M05BA07,4 UNITA' 35 MG - USO ORALE
+F2B,Sodio Risedronato,M05BA07,28 UNITA' 5 MG - USO ORALE
+F2C,Sodio Risedronato,M05BA07,2 UNITA' 75 MG - USO ORALE
+F3A,Dorzolamide + Timololo,S01ED51,"5 ML 2% + 0,5% - USO OFTALMICO SOLUZIONE"
+F3B,Dorzolamide/timololo,S01ED51,
+F3C,Dorzolamide + Timololo,S01ED51,"10 ML 2% + 0,5% - USO OFTALMICO SENZA CONSERVANTI"
+F4A,Pramipexolo,N04BC05,"30 UNITA' 0,18 MG - USO ORALE"
+F4B,Pramipexolo,N04BC05,"30 UNITA' 0,7 MG - USO ORALE"
+F4C,Pramipexolo,N04BC05,"10 UNITA' 0,26 MG - USO ORALE (RILASCIO PROLUNGATO)"
+F4D,Pramipexolo,N04BC05,"10 UNITA' 0,52 MG - USO ORALE (RILASCIO PROLUNGATO)"
+F4E,Pramipexolo,N04BC05,"30 UNITA' 1,05 MG - USO ORALE (RILASCIO PROLUNGATO)"
+F4F,Pramipexolo,N04BC05,"30 UNITA' 2,1 MG - USO ORALE (RILASCIO PROLUNGATO)"
+F4G,Pramipexolo,N04BC05,"30 UNITA' 3,15 MG - USO ORALE (RILASCIO PROLUNGATO)"
+F5A,Ribavirina,J05AP01,140 UNITA' 200 MG - USO ORALE
+F6A,Micofenolato mofetile,L04AA06,50 UNITA' 500 MG - USO ORALE
+F6B,Micofenolato mofetile,L04AA06,100 UNITA' 250 MG - USO ORALE
+F6C,Acido Micofenolico,L04AA06,100 UNITA' 180 MG - USO ORALE
+F6D,Acido Micofenolico,L04AA06,50 UNITA' 360 MG - USO ORALE
+F7A,Anastrozolo,L02BG03,28 UNITA' 1 MG - USO ORALE
+F8A,Temozolomide,L01AX03,5 UNITA' 100 MG - USO ORALE
+F8B,Temozolomide,L01AX03,5 UNITA' 140 MG - USO ORALE
+F8C,Temozolomide,L01AX03,5 UNITA' 180 MG - USO ORALE
+F8D,Temozolomide,L01AX03,5 UNITA' 20 MG - USO ORALE
+F8E,Temozolomide,L01AX03,5 UNITA' 250 MG - USO ORALE
+F8F,Temozolomide,L01AX03,5 UNITA' 5 MG - USO ORALE
+F9A,Manidipina,C08CA11,28 UNITA' 20 MG - USO ORALE
+FAA,Lovastatina,C10AA02,30 UNITA' 20 MG - USO ORALE
+FAB,Lovastatina,C10AA02,30 UNITA' 40 MG - USO ORALE
+FAC,Lomitapide,,
+FAI,Lomitapide,,
+FAV,Lomitapide,,
+FBA,Levodopa + Benserazide,N04BA02,50 UNITA' (200+50) MG - USO ORALE
+FBB,Levodopa/benserazide,,
+FBC,Levodopa/benserazide,,
+FCA,Dorzolamide,S01EC03,5 ML 20 MG/ML - USO OFTALMICO SOLUZIONE
+FDA,Rifaximina,A07AA11,
+FDJ,Tacrolimus,L04AD02,
+FEA,Metformina + Glibenclamide,A10BD02,36 UNITA' (500+5) MG - USO ORALE
+FEB,Metformina/glibenclamide,,
+FEC,Metformina/glibenclamide,,
+FFA,Cefpodoxima,J01DD13,"100 ML 0,8% - USO ORALE"
+FFB,Cefpodoxima,J01DD13,12 UNITA' 100 MG - USO ORALE
+FFC,Cefpodoxima,J01DD13,6 UNITA' 200 MG - USO ORALE
+FGA,Levofloxacina,J01MA12,5 UNITA' 250 MG - USO ORALE
+FGB,Levofloxacina,J01MA12,5 UNITA' 500 MG - USO ORALE
+FGE,Glutatione,V03AB32,
+FHA,Tacrolimus,L04AD02,"30 UNITA' 0,5 MG - USO ORALE"
+FHB,Tacrolimus,L04AD02,30 UNITA' 5 MG - USO ORALE
+FHC,Tacrolimus,L04AD02,60 UNITA' 1 MG - USO ORALE
+FHD,Tacrolimus,D11AH01,
+FHE,Tacrolimus,D11AH01,"30 G 0,1% - USO DERMATOLOGICO"
+FHF,Tacrolimus,L04AD02,
+FHG,Tacrolimus,D11AH01,"10 G 0,1% - USO DERMATOLOGICO"
+FHH,Tacrolimus,L04AD02,
+FHI,Tacrolimus,L04AD02,"30 UNITA' 0,5 MG - USO ORALE (RILASCIO PROLUNGATO)"
+FHJ,Tacrolimus,L04AD02,60 UNITA' 1 MG - USO ORALE (RILASCIO PROLUNGATO)
+FHK,Tacrolimus,L04AD02,30 UNITA' 5 MG - USO ORALE (RILASCIO PROLUNGATO)
+FHL,Tacrolimus,L04AD02,30 UNITA' 3 MG - USO ORALE (RILASCIO PROLUNGATO)
+FHW,Obinutuzumab,,
+FIA,Exemestane,L02BG06,30 UNITA' 25 MG - USO ORALE
+FIB,Ibuprofene,M01AE01,
+FIX,Tacrolimus,L04AD02,
+FJA,Zofenopril,C09AA15,28 UNITA' 30 MG - USO ORALE
+FJB,Zofenopril,C09AA15,
+FJM,Tacrolimus,L04AD02,
+FKD,Immunoglobulina Umana Antiepatite B,J06BB04,
+FKJ,Immunoglobulina Umana Normale,J06BA02,
+FKK,Immunoglobulina Umana Normale,J06BA02,
+FKN,Immunoglobulina Umana Normale,J06BA02,
+FLA,Letrozolo,L02BG04,"30 UNITA' 2,5 MG - USO ORALE"
+FMA,Lacidipina,C08CA09,28 UNITA' 4 MG - USO ORALE
+FMB,Lacidipina,C08CA09,14 UNITA' 6 MG - USO ORALE
+FNA,Olanzapina,N05AH03,"28 UNITA' 2,5 MG - USO ORALE"
+FNB,Olanzapina,N05AH03,28 UNITA' 5 MG - USO ORALE
+FNC,Olanzapina,N05AH03,28 UNITA' 10 MG - USO ORALE
+FOA,Naltrexone,N07BB04,14 UNITA' 50 MG - USO ORALE
+FPA,Valsartan,C09CA03,14 UNITA' 40 MG - USO ORALE
+FPB,Valsartan,C09CA03,28 UNITA' 80 MG - USO ORALE
+FPC,Valsartan,C09CA03,28 UNITA' 160 MG - USO ORALE
+FPD,Valsartan,C09CA03,28 UNITA' 320 MG - USO ORALE
+FPQ,Iopamidolo,V08AB04,
+FQA,Valsartan + Idroclorotiazide,C09DA03,"28 UNITA' (80+12,5) MG - USO ORALE"
+FQB,Valsartan + Idroclorotiazide,C09DA03,"28 UNITA' (160+12,5) MG - USO ORALE"
+FQC,Valsartan + Idroclorotiazide,C09DA03,28 UNITA' (160+25) MG - USO ORALE
+FQD,Valsartan + Idroclorotiazide,C09DA03,"28 UNITA' (320+12,5) MG - USO ORALE"
+FQE,Valsartan + Idroclorotiazide,C09DA03,28 UNITA' (320+25) MG - USO ORALE
+FRA,Leflunomide,L04AK01,30 UNITA' 20 MG - USO ORALE
+FRB,Leflunomide,L04AK01,
+FRN,Idebenone,,
+FRZ,Idarucizumab,,
+FSA,Donepezil,N06DA02,28 UNITA' 5 MG - USO ORALE
+FSB,Donepezil,N06DA02,28 UNITA' 10 MG - USO ORALE
+FTA,Atorvastatina,C10AA05,30 UNITA' 10 MG - USO ORALE
+FTB,Atorvastatina,C10AA05,30 UNITA' 20 MG - USO ORALE
+FTC,Atorvastatina,C10AA05,30 UNITA' 40 MG - USO ORALE
+FTD,Atorvastatina,C10AA05,30 UNITA' 80 MG - USO ORALE
+FTE,Atorvastatina,C10AA05,10 UNITA' 10 MG - USO ORALE
+FTF,Atorvastatina,C10AA05,10 UNITA' 20 MG - USO ORALE
+FTQ,Ketoconazolo,D01AC08,
+FUA,Zolmitriptan,N02CC03,"3 UNITA' 2,5 MG - USO ORALE"
+FUB,Zolmitriptan,N02CC03,"6 UNITA' 2,5 MG - USO ORALE"
+FVA,Quetiapina,N05AH04,6 UNITA' 25 MG - USO ORALE
+FVB,Quetiapina,N05AH04,30 UNITA' 25 MG - USO ORALE
+FVC,Quetiapina,N05AH04,60 UNITA' 100 MG - USO ORALE
+FVD,Quetiapina,N05AH04,60 UNITA' 200 MG - USO ORALE
+FVE,Quetiapina,N05AH04,60 UNITA' 300 MG - USO ORALE
+FVF,Quetiapina,N05AH04,60 UNITA' 50 MG - USO ORALE RILASCIO PROLUNGATO
+FVG,Quetiapina,N05AH04,60 UNITA' 200 MG - USO ORALE RILASCIO PROLUNGATO
+FVH,Quetiapina,N05AH04,60 UNITA' 300 MG - USO ORALE RILASCIO PROLUNGATO
+FVI,Quetiapina,N05AH04,60 UNITA' 400 MG - USO ORALE RILASCIO PROLUNGATO
+FVJ,Quetiapina,N05AH04,60 UNITA' 150 MG - USO ORALE RILASCIO PROLUNGATO
+FWA,Candesartan cilexetil,C09CA06,28 UNITA' 8 MG - USO ORALE
+FWB,Candesartan cilexetil,C09CA06,28 UNITA' 16 MG - USO ORALE
+FWC,Candesartan cilexetil,C09CA06,28 UNITA' 32 MG - USO ORALE
+FXA,Candesartan cilexetil + Idroclorotiazide,C09DA06,"28 UNITA' (16+12,5) MG - USO ORALE"
+FXB,Candesartan cilexetil + Idroclorotiazide,C09DA06,"28 UNITA' (32+12,5) MG - USO ORALE"
+FXC,Candesartan cilexetil + Idroclorotiazide,C09DA06,28 UNITA' (32+25) MG - USO ORALE
+FYA,Latanoprost + Timololo,S01ED51,"2,5 ML 50 MCG/ML + 5 MG/ML - USO OFTALMICO SOLUZIONE"
+FZA,Sodio ibandronato,M05BA06,1 UNITA' 150 MG - USO ORALE
+G1A,Galantamina,N06DA04,28 UNITA' 8 MG - USO ORALE (RILASCIO PROLUNGATO)
+G1B,Galantamina,N06DA04,28 UNITA' 16 MG - USO ORALE (RILASCIO PROLUNGATO)
+G1C,Galantamina,N06DA04,28 UNITA' 24 MG - USO ORALE (RILASCIO PROLUNGATO)
+G2A,Desloratadina,R06AX27,20 UNITA' 5 MG - USO ORALE
+G3A,Levetiracetam,N03AX14,30 UNITA' 1000 MG - USO ORALE
+G3B,Levetiracetam,N03AX14,60 UNITA' 500 MG - USO ORALE
+G3C,Levetiracetam,N03AX14,300 ML 100 MG/ML - USO ORALE
+G3D,Levetiracetam,N03AX14,150 ML 100 MG/ML CON SIRINGA 3 ML - USO ORALE
+G3E,Levetiracetam,N03AX14,150 ML 100 MG/ML CON SIRINGA 1 ML - USO ORALE
+G3F,Levetiracetam,N03AX14,
+G4A,Riluzolo,N07XX02,56 UNITA' 50 MG - USO ORALE
+G5A,Buprenorfina/naloxone,N07BC51,
+G5B,Buprenorfina/naloxone,,
+G5C,Riluzolo,N07XX02,
+GAW,Levetiracetam,N03AX14,
+GBF,Umeclidinio,,
+GBI,Darunavir/cobicistat,,
+GBY,Colecalciferolo,A11CC05,4 UNITA' 25.000UI - USO ORALE
+GCC,Alogliptin/Metformina,,
+GCD,Umeclidinio/Vilanterolo,,
+GDZ,Urofollitropina,G03GA04,
+GEB,Metirapone,,
+GEF,Urofollitropina,G03GA04,
+GEL,Urofollitropina,G03GA04,
+GEP,Urofollitropina,G03GA04,
+GET,Urofollitropina,G03GA04,
+GEX,Emtricitabina/tenofovir disoproxil/elvitegravir/cobicistat,,
+GGU,Tenofovir disoproxil,J05AF07,
+GLO,Metformina,A10BA02,60 UNITA' 1.000 MG - USO ORALE (RP)
+GLP,Metformina,A10BA02,60 UNITA' 500 MG - USO ORALE (RP)
+GLQ,Metformina,A10BA02,60 UNITA' 750 MG - USO ORALE (RP)
+GLY,Macitentan,,
+GMG,Metilprednisolone,H02AB04,30 UNITA' 4 MG - USO ORALE
+GOZ,Immunoglobulina Umana Normale,J06BA01,
+GPA,Aflibercept,S01LA05,
+GPB,Aflibercept,S01LA05,
+GPT,Mometasone,R01AD09,
+GPU,Mometasone,R01AD09,
+GSC,Ceftriaxone,J01DD04,
+GSG,Acido folico,B03BB01,120 UNITA' 400 MCG - USO ORALE
+GSS,Rituximab,L01FA01,
+GSW,Tadalafil,G04BE08,12 UNITA' 20 MG - USO ORALE
+GTE,Trastuzumab Emtansine,,
+GTG,Trastuzumab Emtansine,,
+GTH,Bismuto subcitrato potassio/metronidazolo/tetraciclina cloridrato,A02BD08,
+GTW,Ruxolitinib,D11AH09,
+GTX,Dalbavancina,,
+GTZ,Sodio risedronato,M05BA07,12 UNITA' 35 MG - USO ORALE
+GUU,Nitrofurantoina,J01XE01,20 UNITA' 100 MG - USO ORALE
+GUZ,Tacrolimus,L04AD02,
+GVD,Crizotinib,,
+GVE,Crizotinib,,
+GVU,Tacrolimus,L04AD02,
+GWD,Pasireotide,,
+GWG,Immunoglobulina Umana Citomegalovirus,,
+GWH,Immunoglobulina Umana Citomegalovirus,,
+GWK,Safinamide,,
+GWL,Safinamide,,
+GWM,Pasireotide,,
+GWX,Pasireotide,,
+GXS,Atazanavir/Cobicistat,J05AR15,
+GXT,Isavuconazolo,,
+GXU,Saxagliptin/Metformina,,
+GXV,Saxagliptin/Metformina,,
+GXY,Isavuconazolo,,
+GYC,Dapagliflozin,,
+GYF,Indacaterolo/Glicopirronio,,
+GYG,Amoxicillina/acido clavulanico,,
+GYI,Latanoprost + Timololo,S01ED51,"30 UNITA' 0,1ML 50 MCG/ML + 5 MG/ML - USO OFTALMICO SOLUZIONE"
+GYK,Riluzolo,N07XX02,
+GYM,Ruxolitinib,D11AH09,
+GYN,Ruxolitinib,D11AH09,
+GYR,Pasireotide,,
+GYS,Pasireotide,,
+GYT,Pasireotide,,
+GYU,Alogliptin/Pioglitazone,,
+GYV,Alogliptin/Pioglitazone,,
+GZM,Secukinumab,,
+GZT,Axitinib,,
+GZU,Axitinib,,
+GZV,Urofollitropina,G03GA04,
+GZW,Losartan/idroclorotiazide,,
+H0A,Acamprosato,N07BB03,
+H1A,Acarbosio,A10BF01,40 UNITA' 100 MG - USO ORALE
+H1B,Acarbosio,A10BF01,40 UNITA' 50 MG - USO ORALE
+H2A,Acenocumarolo,,
+H2B,Acenocumarolo,,
+H3A,Acetazolamide,,
+H4A,Acido acetilsalicilico,B01AC06,
+H4B,Acido acetilsalicilico,B01AC06,30 UNITA' 100 MG - USO ORALE
+H4C,Acido acetilsalicilico,B01AC06,
+H4D,Acido acetilsalicilico,N02BA01,
+H4E,Acido acetilsalicilico,N02BA01,
+H4F,Acido acetilsalicilico,N02BA01,
+H5A,Acido acetilsalicilico/magnesio idrossido/algeldrato,,
+H6A,Acido alendronico + Colecalciferolo,M05BB03,4 UNITA' 70 MG/2800 UI - USO ORALE
+H6B,Acido alendronico + Colecalciferolo,M05BB03,4 UNITA' 70 MG/5600 UI - USO ORALE
+H7A,Acido folico,B03BB01,28 UNITA' 400 MCG - USO ORALE
+H7B,Acido folico,B03BB01,20 UNITA' 5 MG - USO ORALE
+H7C,Acido folico,B03BB01,28 UNITA' 5 MG - USO ORALE
+H7D,Acido folico,B03BB01,
+H7E,Acido folico,B03BB01,60 UNITA' 5 MG - USO ORALE
+H8B,Acido tauroursodesossicolico,A05AA,
+H9A,Acido tiaprofenico,,
+HAA,Acitretina,D05BB02,30 UNITA' 10 MG - USO ORALE
+HAB,Acitretina,D05BB02,20 UNITA' 25 MG - USO ORALE
+HAD,Regorafenib,,
+HAJ,Bedaquilina,,
+HAQ,Pomalidomide,L04AX06,
+HBA,Albendazolo,P02CA03,
+HCA,Albumina umana,B05AA01,
+HCB,Albumina umana,B05AA01,
+HCC,Albumina umana,B05AA01,
+HCF,Pantoprazolo,A02BC02,28 UNITA' 20 MG - USO ORALE
+HCH,Pantoprazolo,A02BC02,
+HCJ,Pantoprazolo,A02BC02,28 UNITA' 40 MG - USO ORALE
+HDA,Alcinonide,D07AD02,
+HDI,Ibrutinib,L01EL01,
+HDL,Ibrutinib,L01EL01,
+HFA,Alfacalcidolo,A11CC03,
+HFB,Alfacalcidolo,A11CC03,
+HFC,Alfacalcidolo,A11CC03,30 UNITA' 1 MCG - USO ORALE
+HGA,Aliskiren,C09XA02,
+HGB,Aliskiren,C09XA02,
+HGX,Pixantrone,L01DB11,
+HHP,Piperacillina/tazobactam,,
+HIA,Allopurinolo,M04AA01,
+HJA,Almotriptan,N02CC05,"3 UNITA' 12,5 MG - USO ORALE"
+HJB,Almotriptan,N02CC05,"6 UNITA' 12,5 MG - USO ORALE"
+HJF,Pomalidomide,L04AX06,
+HJS,Polline graminacee phleum pratense/Dactylis glomerata/Anthoxanthum odoratum/Lolium perenne/Poa pratensis,,
+HJT,Polline graminacee phleum pratense/Dactylis glomerata/Anthoxanthum odoratum/Lolium perenne/Poa pratensis,,
+HJU,Polline graminacee phleum pratense/Dactylis glomerata/Anthoxanthum odoratum/Lolium perenne/Poa pratensis,,
+HJW,Polline graminacee phleum pratense,,
+HKA,Aloperidolo,N05AD01,
+HKC,Aloperidolo,N05AD01,
+HKD,Aloperidolo,N05AD01,
+HKF,Aloperidolo,N05AD01,30 ML 2 MG/ML - USO ORALE
+HKG,Aloperidolo,N05AD01,
+HKH,Aloperidolo,N05AD01,
+HKI,Aloperidolo,N05AD01,
+HKJ,Aloperidolo,N05AD01,
+HKZ,Metotrexato,L04AX03,"4 UNITA' 12,5 MG USO PARENTERALE"
+HLA,Alprostadil,G04BE01,
+HLW,Pomalidomide,L04AX06,
+HMA,Ambrisentan,C02KX02,30 UNITA' 10 MG - USO ORALE
+HMB,Ambrisentan,C02KX02,30 UNITA' 5 MG - USO ORALE
+HNA,Amiloride + Idroclorotiazide,C03EA01,20 UNITA' (5+50) MG - USO ORALE
+HNB,Pomalidomide,L04AX06,
+HNM,Propofol,N01AX10,
+HNZ,Lenalidomide,L04AX04,
+HOA,Amitriptilina,N06AA09,
+HOB,Amitriptilina,N06AA09,
+HOC,Amitriptilina,N06AA09,
+HOD,Amitriptilina,N06AA09,20 ML 40 MG/ML - USO ORALE
+HOY,Budesonide,R03BA02,
+HPF,Sacubitril/Valsartan,,
+HPG,Sacubitril/Valsartan,,
+HPT,Sacubitril/Valsartan,,
+HPY,Sacubitril/Valsartan,,
+HQA,Apomorfina,N04BC07,
+HQB,Apomorfina,N04BC07,
+HQC,Immunoglobulina umana normale,J06BA01,
+HQG,Immunoglobulina umana normale,J06BA01,
+HQH,Lumacaftor/Ivacaftor,,
+HQJ,Lamotrigina,N03AX09,
+HQQ,Immunoglobulina umana normale,J06BA01,
+HQS,Immunoglobulina umana normale,J06BA01,
+HRA,Apraclonidina,S01EA03,
+HRC,Tirofiban,,
+HRK,Lenalidomide,L04AX04,
+HSA,Aripiprazolo,N05AX12,28 UNITA' 10 MG - USO ORALE
+HSB,Aripiprazolo,N05AX12,28 UNITA' 15 MG - USO ORALE
+HSC,Aripiprazolo,N05AX12,150 ML 1 MG/ML - USO ORALE
+HSD,Aripiprazolo,N05AX12,28 UNITA' 5 MG - USO ORALE
+HSE,Aripiprazolo,N05AX12,
+HSZ,Aclidinio/Formoterolo,,
+HTA,Asenapina,,
+HTB,Asenapina,,
+HUY,Lenalidomide,L04AX04,
+HWI,Riociguat,C02KX05,
+HWR,Lenvatinib,,
+HWU,Lenvatinib,,
+HYA,Balsalazide,A07EC04,
+HZD,Vortioxetina,,
+HZE,Vortioxetina,,
+HZF,Vortioxetina,,
+HZG,Vortioxetina,,
+HZI,Insulina lispro da DNA ricombinante,,
+HZM,Metotrexato,L04AX03,"4 UNITA' 7,5 MG USO PARENTERALE"
+HZP,Metotrexato,L04AX03,4 UNITA' 10 MG USO PARENTERALE
+HZR,Metotrexato,L04AX03,4 UNITA' 15 MG USO PARENTERALE
+HZT,Metotrexato,L04AX03,4 UNITA' 20 MG USO PARENTERALE
+I0A,Barnidipina,C08CA12,28 UNITA' 10 MG - USO ORALE (RILASCIO MODIFICATO)
+I0B,Barnidipina,C08CA12,28 UNITA' 20 MG - USO ORALE (RILASCIO MODIFICATO)
+I1A,Bazedoxifene,,
+I2A,Beclometasone/Formoterolo,R03AK08,120 DOSI (100+6) MCG - USO RESPIRATORIO SOLUZIONE PRESSURIZZATA
+I2B,Beclometasone/Formoterolo,R03AK08,120 DOSI (100+6) MCG - USO RESPIRATORIO POLVERE
+I3B,Beclometasone/salbutamolo,R03AK13,
+I5A,Betaxololo,,
+I5B,Betaxololo,,
+I6A,Bimatoprost,S01EE03,"3 ML 0,1 MG/ML - USO OFTALMICO SOLUZIONE"
+I6C,Bimatoprost,S01EE03,"30 UNITA' 0,4 ML 0,3 MG/ML - USO OFTALMICO SOLUZIONE"
+I7A,Biperidene,,
+I7B,Biperidene,,
+I7C,Biperidene,,
+I9A,Bisoprololo + Idroclorotiazide,C07BB07,"30 UNITA' (10+6,25) MG - USO ORALE"
+I9B,Bisoprololo + Idroclorotiazide,C07BB07,"30 UNITA' (2,5+6,25) MG - USO ORALE"
+I9C,Bisoprololo + Idroclorotiazide,C07BB07,"30 UNITA' (5+6,25) MG - USO ORALE"
+IAA,Bornaprina,N04AA11,
+IAJ,Sodio fluoruro 18F,V09IX06,
+IAP,Beclometasone/salbutamolo,,
+IAV,Riociguat,C02KX05,
+IBA,Bosentan,C02KX01,"56 UNITA' 62,5 MG - USO ORALE"
+IBB,Bosentan,C02KX01,56 UNITA' 125 MG - USO ORALE
+ICV,Solifenacina,G04BD08,20 UNITA' 10 MG - USO ORALE
+ICW,Solifenacina,G04BD08,10 UNITA' 5 MG - USO ORALE
+ICX,Solifenacina,G04BD08,30 UNITA' 5MG - USO ORALE
+IDA,Brinzolamide,S01EC04,5 ML 10 MG/ML - USO OFTALMICO SOLUZIONE
+IDX,Ivacaftor,,
+IEA,Brinzolamide + Timololo,S01ED51,5ML 10MG/ML + 5 MG/ML - USO OFTALMICO SOLUZIONE
+IFA,Brivudina,J05AB15,7 UNITA' 125 MG - USO ORALE
+IFL,Somatropina,H01AC01,
+IGI,Efmoroctocog Alfa,,
+IGN,Riociguat,C02KX05,
+IGO,Riociguat,C02KX05,
+IHF,Sumatriptan,N02CC01,
+IHM,Macroaggregati di albumina umana (macrosalb),,
+IHT,Efmoroctocog Alfa,,
+IIA,Buprenorfina,N07BC01,
+IIB,Buprenorfina,N02AE01,
+IIC,Buprenorfina,N02AE01,3 UNITA' 20 MG 35 MCG/ORA - CEROTTI TRANSDERMICI
+IID,Buprenorfina,N02AE01,"3 UNITA' 30 MG 52,5 MCG/ORA - CEROTTI TRANSDERMICI"
+IIE,Buprenorfina,N02AE01,3 UNITA' 40 MG 70 MCG/ORA - CEROTTI TRANSDERMICI
+IIF,Testosterone,G03BA03,
+IIH,Efmoroctocog Alfa,,
+IIV,Tetrakis Cu tetrafluoroborato,,
+IJA,Buserelin,L02AE01,
+IJB,Buserelin,L02AE01,
+IJC,Buserelin,L02AE01,
+IJD,Buserelin,L02AE01,
+IJF,Efmoroctocog Alfa,,
+IKW,Efmoroctocog Alfa,,
+ILA,Calcifediolo,A11CC06,"10 ML 0,15 MG/ML - USO ORALE"
+ILU,Efmoroctocog Alfa,,
+IMM,Tolterodina,G04BD07,
+IMN,Tolterodina,G04BD07,
+IMZ,Topotecan,L01CE01,
+INA,Calcio acetato/magnesio carbonato,V03AE04,
+INW,Riociguat,C02KX05,
+IOD,Triamcinolone,H02AB08,
+IOR,Tafluprost + Timololo,S01ED51,"30 UNITA' 0,3ML 15MCG/ML + 5MG/ML - USO OFTALMICO SOLUZIONE MONODOSE"
+IPA,Calcio polistirensolfonato,V03AE01,
+IQA,Calcipotriolo + Betametasone,D05AX52,"30 G 0,005% + 0,05% - USO DERMATOLOGICO"
+IQB,Calcipotriolo + Betametasone,D05AX52,"60 G 0,005% + 0,05% - USO DERMATOLOGICO"
+IRA,Canrenone,C03DA03,
+IRB,Canrenone,C03DA03,
+IRJ,Siltuximab,,
+ISB,Carbomer,S01XA20,
+ITA,Carteololo,S01ED05,
+ITB,Carteololo,,
+ITC,Carteololo,S01ED05,
+ITD,Carteololo,S01ED05,
+ITE,Carteololo,S01ED05,
+ITF,Carteololo,S01ED05,
+ITG,Carteololo,S01ED05,
+ITH,Carteololo,S01ED05,
+ITM,Vancomicina,,
+ITN,Vancomicina,,
+ITU,Vareniclina,N07BA03,"11 UNITA’ 0,5 MG + 14 UNITA’ 1 MG - USO ORALE"
+ITW,Vareniclina,N07BA03,56 UNITA’ 1 MG - USO ORALE
+IUA,Cefditoren,,
+IUB,Cefditoren,,
+IVA,Cefepime,J01DE01,
+IVK,Siltuximab,,
+IVN,Radio-223RA-Dicloruro,,
+IWG,Linagliptin,,
+IWH,Raltegravir,J05AJ01,
+IWI,Raltegravir,J05AJ01,
+IWK,Tegafur/gimeracil/oteracil,,
+IWL,Tegafur/gimeracil/oteracil,L01BC53,
+IWP,Darunavir,J05AE10,
+IWQ,Idrocortisone,H02AB09,
+IWR,Idrocortisone,H02AB09,
+IXW,Trastuzumab,L01FD01,
+IXX,Riociguat,C02KX05,
+IXY,Riociguat,C02KX05,
+IXZ,Riociguat,C02KX05,
+IYB,Riociguat,C02KX05,
+IYW,Alogliptin/Metformina,,
+IZA,Cefprozil,,
+IZB,Cefprozil,,
+IZC,Tocilizumab,L04AC07,
+IZD,Dolutegravir,J05AJ03,
+IZE,Claritromicina,J01FA09,
+IZF,Dabrafenib,L01EC02,
+IZG,Dabrafenib,L01EC02,
+IZL,Aminofillina,,
+IZR,Decitabina,,
+IZU,Infliximab,L04AB02,
+IZW,Infliximab,L04AB02,
+IZZ,Enzalutamide,L02BB04,
+J00,Fentanil,N02AB03,
+J01,Fentanil,N02AB03,
+J02,Fentanil,N02AB03,
+J03,Fentanil,N02AB03,30 UNITA' 400 MCG - USO ORALE
+J04,Fentanil,N02AB03,
+J05,Fentanil,N02AB03,30 UNITA' 800 MCG - USO ORALE
+J1A,Celecoxib,M01AH01,20 UNITA' 200 MG - USO ORALE
+J1B,Celecoxib,M01AH01,
+J2A,Celiprololo,C07AB08,
+J3A,Ciclesonide,,
+J3B,Ciclesonide,,
+J4A,Ciclofosfamide,L01AA01,
+J5A,Ciclosporina,L04AD01,30 UNITA' 100 MG - USO ORALE
+J5C,Ciclosporina,L04AD01,50 UNITA' 10 MG - USO ORALE
+J5D,Ciclosporina,L04AD01,50 UNITA' 25 MG - USO ORALE
+J5E,Ciclosporina,L04AD01,50 UNITA' 50 MG - USO ORALE
+J5F,Ciclosporina,L04AD01,
+J6A,Cilazapril,,
+J7A,Cilazapril/idroclorotiazide,,
+J9A,Cinacalcet,H05BX01,28 UNITA' 30 MG - USO ORALE
+J9B,Cinacalcet,H05BX01,28 UNITA' 60 MG - USO ORALE
+J9C,Cinacalcet,H05BX01,28 UNITA' 90 MG - USO ORALE
+JAD,Ramipril/Amlodipina,C09BB07,30 UNITA' 5+5 MG - USO ORALE
+JAE,Ramipril/Amlodipina,C09BB07,30 UNITA' 10+5 MG - USO ORALE
+JAF,Ramipril/Amlodipina,C09BB07,30 UNITA' 5+10 MG - USO ORALE
+JAG,Ramipril/Amlodipina,C09BB07,30 UNITA' 10+10 MG - USO ORALE
+JAH,Tafamidis,,
+JAJ,Bromelina,D03BA03,
+JAK,Afatinib,L01EB03,
+JAL,Afatinib,L01EB03,
+JAM,Afatinib,L01EB03,
+JAO,Dimetilfumarato,L04AX07,14 UNITA' 120 MG - USO ORALE
+JAP,Dimetilfumarato,L04AX07,56 UNITA' 240 MG - USO ORALE
+JAQ,Ossidrossido sucroferrico,,
+JAR,Turoctocog Alfa,B02BD02,
+JAS,Turoctocog Alfa,B02BD02,
+JAT,Turoctocog Alfa,B02BD02,
+JAU,Turoctocog Alfa,B02BD02,
+JAV,Turoctocog Alfa,B02BD02,
+JAW,Turoctocog Alfa,B02BD02,
+JBE,Ponatinib,L01EA05,
+JBG,Fentanil,N02AB03,
+JBH,Fentanil,N02AB03,
+JBI,Fentanil,N02AB03,
+JBX,Acido alendronico,M05BA04,
+JCH,Perampanel,N03AX22,7 UNITA' 2 MG - USO ORALE
+JCI,Perampanel,N03AX22,28 UNITA' 4 MG - USO ORALE
+JCJ,Perampanel,N03AX22,28 UNITA' 6 MG - USO ORALE
+JCK,Perampanel,N03AX22,28 UNITA' 8 MG - USO ORALE
+JCL,Perampanel,N03AX22,28 UNITA' 10 MG - USO ORALE
+JCM,Perampanel,N03AX22,28 UNITA' 12 MG - USO ORALE
+JCN,Canagliflozin/Metformina,A10BD16,
+JCO,Canagliflozin/Metformina,A10BD16,
+JCP,Canagliflozin/Metformina,A10BD16,
+JCQ,Canagliflozin/Metformina,A10BD16,
+JCR,Canagliflozin,,
+JCS,Canagliflozin,,
+JCT,Ramipril/Amlodipina,C09BB07,28 UNITA' 5+5 MG - USO ORALE
+JCU,Ramipril/Amlodipina,C09BB07,28 UNITA' 10+5 MG - USO ORALE
+JCV,Ramipril/Amlodipina,C09BB07,28 UNITA' 5+10 MG - USO ORALE
+JCW,Ramipril/Amlodipina,C09BB07,28 UNITA' 10+10 MG - USO ORALE
+JCX,Ciclosporina,L04AD01,
+JCY,Ciclosporina,L04AD01,
+JCZ,Ciclosporina,L04AD01,
+JDA,Clomifene,G03GB02,
+JDC,Flecainide,C01BC04,30 UNITA' 50 MG - USO ORALE (RILASCIO PROLUNGATO)
+JDD,Flecainide,C01BC04,30 UNITA' 100 MG - USO ORALE (RILASCIO PROLUNGATO)
+JDE,Flecainide,C01BC04,30 UNITA' 150 MG - USO ORALE (RILASCIO PROLUNGATO)
+JDF,Flecainide,C01BC04,30 UNITA' 200 MG - USO ORALE (RILASCIO PROLUNGATO)
+JDG,Ramucirumab,,
+JDH,Ramucirumab,,
+JDK,Immunoglobulina umana normale,J06BA01,
+JDM,Elosulfase Alfa,,
+JDN,Fluoro 18F desossiglucosio,,
+JDP,Esomeprazolo,A02BC05,28 UNITA' 20 MG - USO ORALE
+JDQ,Esomeprazolo,A02BC05,28 UNITA' 40 MG - USO ORALE
+JDS,Edoxaban,B01AF03,
+JDU,Edoxaban,B01AF03,
+JDX,Edoxaban,B01AF03,
+JDZ,Citarabina,L01BC01,
+JEB,Clonazepam,N03AE01,
+JED,Colecalciferolo,A11CC05,"25.000 UNITA'/2,5 ML 10ML - USO ORALE"
+JEE,Mometasone,R01AD09,
+JEF,Apremilast,L04AA32,56 UNITA' 30 MG - USO ORALE
+JEG,Apremilast,L04AA32,4 UNITA’ 10 MG + 4 UNITA’ 20 MG + 19 UNITA’ 30 MG - USO ORALE
+JER,Buprenorfina/naloxone,N07BC51,
+JFB,Clonidina,,
+JFD,Clonidina,,
+JFH,Eftrenonacog Alfa,,
+JFI,Eftrenonacog Alfa,,
+JFJ,Eftrenonacog Alfa,,
+JFK,Eftrenonacog Alfa,,
+JFL,Eftrenonacog Alfa,,
+JFY,Selexipag,,
+JGA,Clopidogrel + Acido acetilsalicilico,B01AC30,28 UNITA' 75 MG + 100 MG- USO ORALE
+JGB,Cabozantinib,,
+JGC,Cabozantinib,,
+JGD,Cabozantinib,,
+JGE,Beclometasone,R03BA01,200 DOSI 100 MCG - USO RESPIRATORIO
+JGW,Ceftolozano/tazobactam,,
+JGX,Metotrexato,L04AX03,"4 UNITA' 17,5 MG USO PARENTERALE"
+JGY,Cobimetinib,L01EE02,
+JHA,Clorambucile,,
+JHF,Mometasone,R01AD09,
+JHG,Avanafil,,
+JHH,Avanafil,,
+JHI,Acido folico,B03BB01,120 UNITA' 5 MG - USO ORALE
+JHJ,Pegvisomant,,
+JHK,Pegvisomant,,
+JHL,Omeprazolo,,
+JHN,Rifaximina,A07AA11,
+JHP,Bendamustina,L01AA09,
+JHQ,Bendamustina,L01AA09,
+JHT,Eliglustat,,
+JIE,Elotuzumab,,
+JIF,Elotuzumab,,
+JJJ,Albutrepenonacog alfa,B02BD04,
+JJK,Albutrepenonacog alfa,B02BD04,
+JJM,Albutrepenonacog alfa,B02BD04,
+JJO,Vaccino Papillomavirus Umano,,
+JJP,Carfilzomib,,
+JJX,Proteina del plasma umano antiangioedema,,
+JJY,Trifluridina/Tipiracil,,
+JJZ,Trifluridina/Tipiracil,,
+JKB,Trifluridina/Tipiracil,,
+JKC,Trifluridina/Tipiracil,,
+JKM,Selexipag,,
+JKN,Selexipag,,
+JKO,Selexipag,,
+JKP,Selexipag,,
+JKQ,Selexipag,,
+JKR,Selexipag,,
+JKS,Selexipag,,
+JKT,Selexipag,,
+JLA,Clortalidone,,
+JLH,Rosuvastatina,C10AA07,60 UNITA' 5 MG - USO ORALE
+JLI,Rosuvastatina,C10AA07,60 UNITA' 10 MG - USO ORALE
+JMA,Clotiapina,,
+JMW,Adalimumab,L04AB04,
+JMX,Adalimumab,L04AB04,
+JNA,Colecalciferolo,A11CC05,10.000 UNITA'/ML 10 ML - USO ORALE
+JNC,Colecalciferolo,A11CC05,"25.000 UNITA'/2,5 ML - USO ORALE"
+JNF,Colecalciferolo,A11CC05,1 UNITA' 50.000UI - USO ORALE
+JNG,Colecalciferolo,A11CC05,2 UNITA' 50.000UI - USO ORALE
+JNH,Colecalciferolo,A11CC05,2 UNITA' 25.000UI - USO ORALE
+JNJ,Imatinib,L01EA01,30 UNITA' 400 MG - USO ORALE
+JNS,Iloprost,B01AC11,30 UNITA' 1ML 20 MCG - USO RESPIRATORIO
+JNT,Fattore II/Fattore VII/Fattore IX/Fattore X della coagulazione/Proteina C/Proteina S,,
+JOA,Colestiramina,C10AC01,
+JOC,Secukinumab,,
+JOJ,Omeprazolo,A02BC01,28 UNITA' 20 MG - USO ORALE
+JPA,Complesso protrombinico antiemofilico umano attivato,,
+JQA,Fattore II/Fattore IX/Fattore X della coagulazione,,
+JQB,Fattore II/Fattore IX/Fattore IX/Fattore X della coagulazione,B02BD,
+JRA,Tobramicina,J01GB01,56 UNITA' 300 MG - USO RESPIRATORIO
+JSA,Coriogonadotropina alfa,G03GA08,
+JSG,Metotrexato,L04AX03,"4 UNITA' 22,5 MG USO PARENTERALE"
+JTA,Cortisone,H02AB10,
+JTD,Imiquimod,D06BB10,
+JTG,Pitolisant,,
+JTH,Pitolisant,,
+JTI,Diclofenac,D11AX18,60 G 3% - USO DERMATOLOGICO
+JTO,Naloxegol,A06AH03,
+JTS,Te' verde foglie estratto,,
+JTT,Menotropina,G03GA02,
+JTU,Menotropina,G03GA02,
+JTV,Menotropina,G03GA02,
+JTW,Menotropina,G03GA02,
+JUH,Fluticasone,D07AC17,
+JUI,Fluticasone,D07AC17,
+JUK,Sodio ibandronato,M05BA06,
+JUL,Trametinib,L01EE01,
+JUM,Trametinib,L01EE01,
+JUN,Elbasvir/Grazoprevir,J05AP54,
+JUO,Fluocinolone Acetonide,S02BA08,
+JUR,Nitisinone,A16AX04,
+JUS,Nitisinone,A16AX04,60 UNITA' 20 MG - USO ORALE
+JUT,Osimertinib,L01EB04,
+JUU,Osimertinib,L01EB04,
+JUX,Travoprost,S01EE04,
+JUY,Immunoglobulina Umana Normale,J06BA02,
+JVA,Danazolo,,
+JVB,Danazolo,,
+JVG,Acido colico,,
+JVI,Acido colico,,
+JVN,Mepolizumab,,
+JVO,Adrenalina,C01CA24,
+JVR,Ciclosporina,L04AD01,
+JVT,Brimonidina,S01EA05,
+JVU,Elvitegravir/Cobicistat/Emtricitabina/Tenofovir Alafenamide,,
+JVX,Emtricitabina/Tenofovir alafenamide,,
+JVZ,Emtricitabina/Tenofovir alafenamide,,
+JWA,Darbepoetina alfa,,
+JWB,Darbepoetina alfa,,
+JWC,Darbepoetina alfa,,
+JWD,Darbepoetina alfa,,
+JWE,Darbepoetina alfa,,
+JWF,Darbepoetina alfa,,
+JWG,Darbepoetina alfa,,
+JWH,Darbepoetina alfa,,
+JWI,Darbepoetina alfa,,
+JWJ,Darbepoetina alfa,,
+JWK,Darbepoetina alfa,,
+JWM,Alirocumab,,
+JWN,Alirocumab,,
+JWR,Migalastat,,
+JWS,Nintedanib,,
+JWT,Blinatumomab,,
+JWZ,Gemcitabina,L01BC05,
+JXA,Deferiprone,V03AC02,50 UNITA' 1000 MG - USO ORALE
+JXB,Deferiprone,V03AC02,
+JXC,Deferiprone,V03AC02,100 UNITA' 500 MG - USO ORALE
+JXD,Gemcitabina,L01BC05,
+JXE,Gemcitabina,L01BC05,
+JXF,Gemcitabina,L01BC05,
+JXG,Gemcitabina,L01BC05,
+JXI,Deferasirox,V03AC03,30 UNITA' 90 MG - USO RALE
+JXJ,Deferasirox,V03AC03,30 UNITA' 180 MG - USO RALE
+JXK,Deferasirox,V03AC03,30 UNITA' 360 MG - USO RALE
+JXL,Aciclovir,J05AB01,
+JXS,Susoctocog Alfa,,
+JXT,Susoctocog Alfa,,
+JXU,Susoctocog Alfa,,
+JXX,Tedizolid,,
+JXY,Tedizolid,,
+JXZ,Cellule epiteliali corneali umane autologhe vitali,,
+JYA,Degarelix,,
+JYB,Degarelix,,
+JYC,Metilprednisolone,H02AB04,
+JYD,Sofosbuvir/Velpatasvir,,
+JYK,Mometasone,R01AD09,
+JYL,Paliperidone,N05AX13,
+JYM,Paliperidone,N05AX13,
+JYN,Paliperidone,N05AX13,
+JYO,Paliperidone,N05AX13,
+JYP,Travoprost,S01EE04,"30 UNITA' 0,1ML 40MCG/ML - USO OFTALMICO SOLUZIONE MONODOSE"
+JYS,Palbociclib,L01EF01,
+JYT,Palbociclib,L01EF01,
+JYU,Palbociclib,L01EF01,
+JYV,Beclometasone/Formoterolo,R03AK08,120 DOSI (200+6) MCG - USO RESPIRATORIO POLVERE
+JYW,Beclometasone/Formoterolo,R03AK08,120 DOSI (200+6) MCG - USO RESPIRATORIO SOLUZIONE PRESSURIZZATA
+JYX,Emtricitabina/Rilpivirina/Tenofovir alafenamide,,
+JYZ,Fattore VIII umano di coagulazione/fattore di Von Willebrand,,
+JZD,Omeprazolo,A02BC01,28 UNITA' 10 MG - USO ORALE
+JZE,Frazione cellulare arricchita di cellule autologhe CD34+ codificante per adenosina deaminasi umana,,
+JZF,Mifepristone,G03XB01,
+JZG,Epoetina beta,B03XA01,
+JZH,Epoetina beta,B03XA01,
+JZI,Epoetina beta,B03XA01,
+JZK,Epoetina beta,B03XA01,
+JZL,Epoetina beta,B03XA01,
+JZM,Delamanid,,
+JZP,Leuprorelina,,
+JZR,Terlipressina,H01BA04,
+JZS,Pembrolizumab,L01FF02,
+JZU,Ixekizumab,L04AC13,
+JZX,Atosiban,,
+JZY,Tenofovir alafenamide,,
+K0A,Delapril/indapamide,,
+K1A,Delapril/Manidipina,,
+K2A,Denosumab,,
+K3B,Desametasone,H02AB02,10 ML 2MG/ML - USO ORALE
+K3D,Desametasone,H02AB02,
+K3E,Desametasone,H02AB02,
+K6A,Desmopressina,H01BA02,
+K8A,Dexibuprofene,M01AE14,
+K8B,Dexibuprofene,M01AE14,
+K9A,Diazossido,,
+K9B,Diazossido,,
+KAA,Diclofenac/misoprostolo,,
+KAB,Diclofenac/misoprostolo,M01AB55,
+KAC,Daratumumab,,
+KAD,Daratumumab,,
+KAE,Fitomenadione,B02BA01,
+KAF,Lenalidomide,L04AX04,
+KAK,Calcipotriolo/betametasone,,
+KAL,Follitropina alfa da DNA ricombinante,,
+KAM,Follitropina alfa da DNA ricombinante,,
+KAN,Follitropina alfa da DNA ricombinante,,
+KAO,Follitropina alfa da DNA ricombinante,,
+KAP,Enalapril + Lercanidipina,C09BB02,28 UNITA' (20+20) MG - USO ORALE
+KAQ,Follitropina alfa da DNA ricombinante,,
+KAR,Venetoclax,,
+KAS,Venetoclax,,
+KAT,Venetoclax,,
+KAU,Venetoclax,,
+KAV,Venetoclax,,
+KBA,Didrogesterone,,
+KBD,Etelcalcetide,,
+KBF,Etelcalcetide,,
+KBG,Lonoctocog Alfa,,
+KBH,Lonoctocog Alfa,,
+KBI,Lonoctocog Alfa,,
+KBL,Lonoctocog Alfa,,
+KBM,Lonoctocog Alfa,,
+KBN,Edotreotide,,
+KBQ,Vardenafil,G04BE09,12 UNITA' 20 MG - USO ORALE
+KBR,Buprenorfina,N02AE01,4 UNITA' 10 MCG/ORA - CEROTTI TRANSDERMICI
+KBS,Buprenorfina,N02AE01,4 UNITA' 5 MCG/ORA - CEROTTI TRANSDERMICI
+KBT,Lansoprazolo,A02BC03,28 UNITA' 15 MG - USO ORALE
+KBU,Lansoprazolo,A02BC03,28 UNITA' 30 MG - USO ORALE
+KBV,Bisoprololo/perindopril,,
+KBW,Bisoprololo/perindopril,,
+KBX,Bisoprololo/perindopril,,
+KBY,Bisoprololo/perindopril,,
+KBZ,Etelcalcetide,,
+KCB,Diflucortolone,D07AC06,
+KCC,Diflucortolone,D07AC06,
+KCF,Budesonide/formoterolo,,
+KCO,Buprenorfina,N02AE01,4 UNITA' 20 MCG/ORA - CEROTTI TRANSDERMICI
+KCQ,Doxorubicina,L01DB01,
+KCT,Glecaprevir/Pibrentasvir,,
+KCU,Nusinersen,,
+KCV,Acido aminolevulinico,,
+KDA,Digossina,C01AA05,
+KDB,Digossina,C01AA05,
+KDC,Digossina,C01AA05,
+KDE,Digossina,C01AA05,
+KDG,Digossina,C01AA05,
+KDH,Baricitinib,L04AF02,
+KDJ,Baricitinib,L04AF02,
+KDL,Cabozantinib,,
+KDM,Cabozantinib,,
+KDN,Dexmedetomidina,N05CM18,
+KDR,Fattore II/Fattore VII/Fattore IX/Fattore X della coagulazione/Proteina C,,
+KDS,Tofacitinib,,
+KDX,Insulina degludec/Liraglutide,,
+KEA,Diidrochinidina,C01BA13,
+KEG,"Nonacog gamma (fattore IX di coagulazione, ricombinante)",B02BD04,
+KEH,"Nonacog gamma (fattore IX di coagulazione, ricombinante)",B02BD04,
+KEI,"Nonacog gamma (fattore IX di coagulazione, ricombinante)",B02BD04,
+KEJ,"Nonacog gamma (fattore IX di coagulazione, ricombinante)",,
+KEK,"Nonacog gamma (fattore IX di coagulazione, ricombinante)",,
+KEM,Ruxolitinib,D11AH09,
+KEP,"Eptacog alfa (fattore VII di coagulazione, ricombinante)",B02BD08,
+KEQ,Tolvaptan,C03XA01,
+KER,Tolvaptan,C03XA01,
+KES,Tolvaptan,C03XA01,28 UNITA' 15 MG + 28 UNITA' 45 MG - USO ORALE
+KET,Tolvaptan,C03XA01,28 UNITA' 30 MG + 28 UNITA' 60 MG - USO ORALE
+KEU,Tolvaptan,C03XA01,28 UNITA' 30 MG + 28 UNITA' 90 MG - USO ORALE
+KEV,Tafluprost/Timololo,,
+KFA,Diidrocodeina,,
+KFB,Claritromicina,J01FA09,
+KFC,Esmololo,C07AB09,
+KFM,Lurasidone,N05AE05,"28 UNITA' 18,5 MG - USO ORALE"
+KFN,Lurasidone,N05AE05,28 UNITA' 37 MG - USO ORALE
+KFO,Lurasidone,N05AE05,28 UNITA' 74 MG - USO ORALE
+KFQ,Acido chenodesossicolico,,
+KFT,Evolocumab,,
+KFV,Enoxaparina sodica,B01AB05,
+KFZ,Pegaspargasi,,
+KGA,Diidrocodeina/acido benzoico,,
+KGC,Adalimumab,L04AB04,
+KGD,Ribociclib,L01EF02,
+KGE,Ribociclib,L01EF02,
+KGF,Diclofenac,D11AX18,90 G 3% - USO DERMATOLOGICO
+KGG,Amlodipina + Valsartan,C09DB01,28 UNITA' (5+80) MG - USO ORALE
+KGH,Amlodipina + Valsartan,C09DB01,28 UNITA' (5+160) MG - USO ORALE
+KGI,Amlodipina + Valsartan,C09DB01,28 UNITA' (10+160) MG - USO ORALE
+KGP,Ceftazidima/Avibactam,,
+KGQ,Ezetimibe + Atorvastatina,C10BA05,30 UNITA' (10+40) MG - USO ORALE
+KGR,Olmesartan medoximil + Amlodipina + Idroclorotiazide,C09DX03,"28 UNITA' (20+5+12,5) MG - USO ORALE"
+KGZ,Calcifediolo,A11CC06,
+KHB,Calcifediolo,A11CC06,
+KHC,Ossicodone,,
+KHD,Ossicodone,,
+KHE,Ossicodone,,
+KHF,Ossicodone,,
+KHG,Ossicodone,,
+KHJ,Darunavir/cobicistat/emtricitabina/tenofovir alafenamide,,
+KHL,Sebelipasi Alfa,,
+KHO,Carfilzomib,,
+KHP,Carfilzomib,,
+KHQ,Budesonide,R03BA02,
+KHR,Enoxaparina sodica,B01AB05,
+KHS,Asparaginasi,,
+KHT,Raltegravir,J05AJ01,
+KHU,Alectinib,,
+KHV,Amoxicillina/acido clavulanico,J01CR02,
+KHW,Rivaroxaban,B01AF01,"56 UNITA' 2,5 MG - USO ORALE"
+KHY,Insulina glargine/lixisenatide,,
+KHZ,Insulina glargine/lixisenatide,,
+KIB,Atezolizumab,L01FF05,
+KII,Abiraterone,L02BX03,
+KIJ,Cladribina,,
+KIL,Desametasone,H02AB02,
+KIP,Ivabradina,C01EB17,
+KIQ,Amlodipina,C08CA01,30 UNITA' 10 MG - USO ORALE
+KIS,Ivacaftor,,
+KIT,Ivacaftor,,
+KJA,Disopiramide,C01BA03,
+KJB,Disopiramide,C01BA03,
+KJE,Sofosbuvir/Velpatasvir/Voxilaprevir,,
+KJF,Brivaracetam,N03AX23,14 UNITA' 10 MG - USO ORALE
+KJG,Brivaracetam,N03AX23,56 UNITA' 100 MG - USO ORALE
+KJH,Brivaracetam,N03AX23,56 UNITA' 25 MG - USO ORALE
+KJI,Brivaracetam,N03AX23,56 UNITA' 50 MG - USO ORALE
+KJJ,Brivaracetam,N03AX23,56 UNITA' 75 MG - USO ORALE
+KJL,Sarilumab,,
+KJM,Sarilumab,,
+KJN,Metotrexato,L04AX03,
+KJO,Metotrexato,L04AX03,
+KJR,Ocrelizumab,,
+KJS,Brodalumab,,
+KJU,Ibuprofene/codeina,,
+KJW,Ramipril,C09AA05,28 UNITA' 5 MG - USO ORALE
+KJX,Ramipril + Idroclorotiazide,C09BA05,28 UNITA' (5+25) MG - USO ORALE
+KJY,Ramipril + Idroclorotiazide,C09BA05,"28 UNITA' (2,5+12,5) MG - USO ORALE"
+KJZ,Saxagliptin/dapagliflozin propanediolo,,
+KKA,Disulfiram,,
+KKC,Daptomicina,J01XX09,
+KKD,Daptomicina,J01XX09,
+KKE,Bezlotoxumab,J06BC03,
+KKH,Acido Carglumico,A16AA05,
+KKK,Ixazomib,,
+KKL,Ixazomib,,
+KKM,Ixazomib,,
+KKQ,Enoxaparina sodica,B01AB05,
+KKR,Glicerolo fenilbutirrato,,
+KKV,Mercaptopurina,L01BB02,
+KKX,Benralizumab,,
+KKY,Lumacaftor/Ivacaftor,,
+KKZ,Inotuzumab ozogamicin,,
+KLA,Doxofillina,R03DA11,
+KLB,Doxofillina,R03DA11,
+KLC,Doxofillina,R03DA11,
+KLD,Emicizumab,B02BX06,
+KLE,Emicizumab,B02BX06,
+KLF,Emicizumab,B02BX06,
+KLG,Emicizumab,B02BX06,
+KLH,Noradrenalina,,
+KLI,Immunoglobulina Umana Normale,J06BA01,
+KLK,Ponatinib,L01EA05,
+KLL,Teduglutide,,
+KLM,Insulina aspart,A10AD05,
+KLO,Brivaracetam,N03AX23,
+KLU,Lenalidomide,L04AX04,
+KLV,Lenalidomide,L04AX04,
+KLW,Opicapone,,
+KLY,Dinutuximab beta,,
+KMA,Dronedarone,C01BD07,60 UNITA' 400 MG - USO ORALE
+KMB,Ponatinib,L01EA05,
+KMG,Cariprazina,,
+KMH,Cariprazina,,
+KMI,Cariprazina,,
+KMJ,Cariprazina,,
+KMM,Mercaptamina,,
+KMN,Mercaptamina,,
+KMP,Atorvastatina,C10AA05,30 UNITA' 30 MG - USO ORALE
+KMQ,Atorvastatina,C10AA05,30 UNITA' 60 MG - USO ORALE
+KNA,Duloxetina,N06AX21,28 UNITA' 30 MG - USO ORALE
+KNB,Duloxetina,N06AX21,7 UNITA' 30 MG - USO ORALE
+KNC,Duloxetina,N06AX21,28 UNITA' 60 MG - USO ORALE
+KND,Cabozantinib,,
+KNE,Tofacitinib,,
+KNF,Midostaurina,,
+KNG,Glicopirronio,A03AB02,
+KNH,Insulina lispro da DNA ricombinante,,
+KNI,Follitropina delta,,
+KNJ,Follitropina delta,,
+KNK,Follitropina delta,,
+KNM,Dupilumab,D11AH05,
+KNN,Letermovir,,
+KNO,Letermovir,,
+KNP,Letermovir,,
+KNQ,Letermovir,,
+KNR,Enalapril,C09AA02,28 UNITA' 20 MG - USO ORALE
+KNS,Beclometasone/formoterolo/glicopirronio,,
+KNT,Candesartan cilexetil + Amlodipina,C09DB07,28 UNITA' (8+5) MG - USO ORALE
+KNU,Candesartan cilexetil + Amlodipina,C09DB07,28 UNITA' (16+5) MG - USO ORALE
+KNV,Candesartan cilexetil + Amlodipina,C09DB07,28 UNITA' (8+10) MG - USO ORALE
+KNW,Candesartan cilexetil + Amlodipina,C09DB07,28 UNITA' (16+10) MG - USO ORALE
+KNX,Avelumab,,
+KNZ,Fluorouracile/acido salicilico,,
+KOA,Dutasteride,G04CB02,"30 UNITA' 0,5 MG - USO ORALE"
+KOB,Dutasteride,G04CB02,"90 UNITA' 0,5 MG - USO ORALE"
+KOC,Trastuzumab,L01FD01,
+KOD,Ustekinumab,L04AC05,
+KOE,Olaparib,L01XK01,
+KOF,Olaparib,L01XK01,
+KOG,Nivolumab,,
+KOH,Triptorelina,L02AE04,
+KOI,Niraparib,L01XK02,
+KOJ,Follitropina alfa da DNA ricombinante,,
+KOK,Follitropina alfa da DNA ricombinante,,
+KOM,Asfotase alfa,,
+KON,Asfotase alfa,,
+KOO,Asfotase alfa,,
+KOP,Asfotase alfa,,
+KOQ,Isotretinoina,D10BA01,
+KOS,Guselkumab,,
+KOT,Padeliporfina,L01XD07,
+KOU,Enalapril + Idroclorotiazide,C09BA02,"28 UNITA' (20+12,5) MG - USO ORALE"
+KOV,Lisinopril,C09AA03,28 UNITA' 5 MG - USO ORALE
+KOW,Lisinopril,C09AA03,28 UNITA' 20 MG - USO ORALE
+KOX,Rabeprazolo,A02BC04,28 UNITA' 10 MG - USO ORALE
+KOY,Rabeprazolo,A02BC04,28 UNITA' 20 MG - USO ORALE
+KOZ,Dolutegravir,J05AJ03,
+KPA,Ebastina,R06AX22,30 UNITA' 10 MG - USO ORALE
+KPE,Maraviroc,J05AX09,
+KPF,Belimumab,,
+KPG,Adalimumab,L04AB04,
+KPH,Velmanase Alfa,A16AB15,
+KPI,Treosulfan,,
+KPM,Vilanterolo/umeclidinio/fluticasone,,
+KPN,Testosterone,G03BA03,
+KPT,Ciproterone,G03HA01,
+KPU,Adalimumab,L04AB04,
+KPV,Itraconazolo,J02AC02,
+KPW,Niraparib,L01XK02,
+KPX,Dimetilfumarato,L04AX07,
+KPY,Dimetilfumarato,L04AX07,
+KPZ,Erenumab,,
+KQA,Eletriptan,N02CC06,3 UNITA' 20 MG - USO ORALE
+KQB,Eletriptan,N02CC06,3 UNITA' 40 MG - USO ORALE
+KQC,Eletriptan,N02CC06,6 UNITA' 40 MG - USO ORALE
+KQH,Ramipril/idroclorotiazide,,
+KQI,Ramipril/idroclorotiazide,,
+KQO,Doxazosin,C02CA04,30 UNITA' 4 MG - USO ORALE
+KQP,Tamsulosina,G04CA02,"30 UNITA' 0,4 MG - USO ORALE"
+KQS,Venlafaxina,N06AX16,28 UNITA' 75 MG - USO ORALE (RILASCIO PROLUNGATO)
+KQT,Venlafaxina,N06AX16,28 UNITA' 150 MG - USO ORALE (RILASCIO PROLUNGATO)
+KQU,Padeliporfina,L01XD07,
+KQZ,Durvalumab,,
+KRA,Enalapril + Lercanidipina,C09BB02,28 UNITA' (20+10) MG - USO ORALE
+KRB,Durvalumab,,
+KRH,Cladribina,,
+KRI,Cladribina,,
+KRJ,Trimetoprim/sulfametoxazolo,J01EE01,
+KRK,Abemaciclib,L01EF03,
+KRL,Abemaciclib,L01EF03,
+KRM,Abemaciclib,L01EF03,
+KRN,Enalapril/idroclorotiazide,C09BA02,
+KRO,Ivacaftor/Tezacaftor,,
+KRP,Ivacaftor,,
+KRQ,Clevidipina,,
+KRR,Atorvastatina/perindopril/amlodipina,,
+KRT,Trientina,A16AX12,
+KRU,Fentanil,N02AB03,
+KRX,Lutezio,,
+KSA,Enoxaparina sodica,B01AB05,
+KSB,Enoxaparina sodica,B01AB05,
+KSC,Enoxaparina sodica,B01AB05,
+KSD,Enoxaparina sodica,B01AB05,
+KSE,Enoxaparina sodica,B01AB05,
+KSF,Enoxaparina sodica,B01AB05,
+KSG,Enoxaparina sodica,B01AB05,
+KSH,Enoxaparina sodica,B01AB05,
+KSR,Mercaptamina,,
+KSV,Pravastatina,C10AA03,28 UNITA' 20 MG - USO ORALE
+KSW,Pravastatina,C10AA03,28 UNITA' 40 MG - USO ORALE
+KSX,Rosuvastatina + Ezetimibe,C10BA06,30 UNITA' 10+10 MG - USO ORALE
+KSY,Rosuvastatina + Ezetimibe,C10BA06,30 UNITA' 20+10 MG - USO ORALE
+KSZ,Rosuvastatina + Ezetimibe,C10BA06,30 UNITA' 5+10 MG - USO ORALE
+KTA,Entacapone,N04BX02,
+KTB,Semaglutide,A10BJ06,
+KTC,Semaglutide,A10BJ06,
+KTD,Semaglutide,A10BJ06,
+KTE,Dapagliflozin,,
+KTG,Doravirina,,
+KTH,Doravirina/lamivudina/tenofovir disoproxil,,
+KTI,Sonidegib,,
+KUA,Epoetina alfa,B03XA01,
+KUB,Epoetina alfa,B03XA01,
+KUC,Epoetina alfa,B03XA01,
+KUD,Epoetina alfa,B03XA01,
+KUE,Epoetina alfa,B03XA01,
+KUF,Epoetina alfa,B03XA01,
+KUG,Epoetina alfa,B03XA01,
+KUH,Epoetina alfa,B03XA01,
+KUI,Epoetina alfa,B03XA01,
+KUJ,Epoetina alfa,B03XA01,
+KUK,Epoetina alfa,B03XA01,
+KUW,Budesonide/formoterolo,,
+KVA,Epoetina beta,B03XA01,
+KVC,Epoetina beta,B03XA01,
+KVK,Galcanezumab,,
+KVL,Finasteride,G04CB01,30 UNITA' 5 MG - USO ORALE
+KVS,Iloprost,B01AC11,
+KVU,Clormetina,,
+KWA,Epoetina teta,B03XA01,
+KWB,Epoetina teta,B03XA01,
+KWC,Epoetina teta,B03XA01,
+KWD,Tisagenlecleucel,,
+KWJ,Venlafaxina,N06AX16,30 UNITA' 150 MG - USO ORALE (RILASCIO PROLUNGATO)
+KWK,Lisinopril + Idroclorotiazide,C09BA03,"28 UNITA' (20+12,5) MG - USO ORALE"
+KWL,Vareniclina,N07BA03,"11 UNITA’ 0,5 MG + 42 UNITA’ 1 MG - USO ORALE"
+KWU,Buprenorfina/naloxone,,
+KWV,Dolutegravir/rilpivirina,,
+KWW,Levotiroxina,H03AA01,
+KXA,Epoetina zeta,B03XA01,
+KXB,Epoetina zeta,B03XA01,
+KXC,Epoetina zeta,B03XA01,
+KXD,Epoetina zeta,B03XA01,
+KXE,Epoetina zeta,B03XA01,
+KXF,Epoetina zeta,B03XA01,
+KXG,Epoetina zeta,B03XA01,
+KXH,Epoetina zeta,B03XA01,
+KXI,Epoetina zeta,B03XA01,
+KXJ,Epoetina zeta,B03XA01,
+KXK,Epoetina zeta,B03XA01,
+KXL,Simvastatina,C10AA01,28 UNITA' 10 MG - USO ORALE
+KXT,Etosuccimide,N03AD01,
+KXU,Metformina/ertugliflozin,A10BD23,
+KXV,Metformina/ertugliflozin,A10BD23,
+KXW,Ertugliflozin,,
+KXX,Ertugliflozin,,
+KXY,Atorvastatina/perindopril/amlodipina,,
+KXZ,Atorvastatina/perindopril/amlodipina,,
+KYB,Rucaparib,,
+KYC,Rucaparib,,
+KYD,Rucaparib,,
+KYE,Axicabtagene ciloleucel,,
+KYF,Treosulfan,,
+KYH,Mesalazina,A07EC02,
+KYI,Apalutamide,,
+KYL,Rosuvastatina + Ezetimibe,C10BA06,28 UNITA' 10+10 MG - USO ORALE
+KYP,Erenumab,,
+KYR,Atezolizumab,L01FF05,
+KYS,Dienogest,G03DB08,84 UNITA' 2 MG - USO ORALE
+KYT,Rosuvastatina + Ezetimibe,C10BA06,28 UNITA' 20+10 MG - USO ORALE
+KYU,Rosuvastatina + Ezetimibe,C10BA06,28 UNITA' 5+10 MG - USO ORALE
+KYV,Lumacaftor/Ivacaftor,,
+KYW,Lumacaftor/Ivacaftor,,
+KYY,Atorvastatina/perindopril/amlodipina,,
+KYZ,Atorvastatina/perindopril/amlodipina,,
+KZB,Levofloxacina,J01MA12,7 UNITA' 500 MG - USO ORALE
+KZI,Dienogest,G03DB08,
+KZJ,Caplacizumab,,
+KZK,Rurioctocog alfa pegol,,
+KZL,Rurioctocog alfa pegol,,
+KZM,Rurioctocog alfa pegol,,
+KZN,Rurioctocog alfa pegol,,
+KZP,Perampanel,N03AX22,
+KZQ,Idrocortisone,H02AB09,
+KZR,Idrocortisone,H02AB09,
+KZS,Idrocortisone,H02AB09,
+KZT,Damoctocog alfa pegol,,
+KZU,Damoctocog alfa pegol,,
+KZV,Damoctocog alfa pegol,,
+KZW,Damoctocog alfa pegol,,
+KZX,Pregabalin,N03AX16,
+KZZ,Patisiran,,
+L2A,Escitalopram,N06AB10,28 UNITA' 20 MG - USO ORALE
+L2B,Escitalopram,N06AB10,15 ML 20 MG/ML - USO ORALE
+L2C,Escitalopram,N06AB10,28 UNITA' 10 MG - USO ORALE
+L4A,Estradiolo/didrogesterone,G03FA14,
+L4B,Estradiolo/didrogesterone,,
+L4C,Estradiolo/didrogesterone,,
+L5A,Estradiolo + Drospirenone,G03FA17,28 UNITA' (1+2) MG - USO ORALE
+L6B,Estradiolo/levonorgestrel,,
+L7A,Estradiolo/nomegestrolo,,
+L8A,Estradiolo/noretisterone,,
+LAA,Empagliflozin/linagliptin,,
+LAB,Empagliflozin/linagliptin,,
+LAC,Burosumab,,
+LAD,Burosumab,,
+LAE,Burosumab,,
+LAG,Tildrakizumab,,
+LAH,Desametasone,H02AB02,
+LAI,Desametasone,H02AB02,
+LAK,Lamotrigina,N03AX09,
+LAO,Gilteritinib,,
+LAV,Encorafenib,,
+LAW,Encorafenib,,
+LAX,Binimetinib,,
+LAY,Metreleptina,,
+LAZ,Metreleptina,,
+LBB,Naldemedina,,
+LBC,Desametasone,H02AB02,
+LBD,Desametasone,H02AB02,
+LBE,Desametasone,H02AB02,
+LBF,Metreleptina,,
+LBH,Gemcitabina,L01BC05,
+LBI,Dolutegravir/Lamivudina,,
+LBJ,Cemiplimab,,
+LBK,Cefazolina,J01DB04,
+LBM,Acido ursodesossicolico,A05AA02,
+LBN,Acido ursodesossicolico,A05AA02,30 UNITA' 500 MG - USO ORALE
+LBO,Progesterone,G03DA04,
+LBP,Pancrelipasi,A09AA02,
+LBQ,Upadacitinib,,
+LBS,Furosemide,C03CA01,60 UNITA' 25 MG - USO ORALE
+LBT,Levetiracetam,N03AX14,
+LBU,Fremanezumab,,
+LBW,Colecalciferolo,A11CC05,12 UNITA' 7.000UI - USO ORALE
+LBX,Colecalciferolo,A11CC05,4 UNITA' 30.000UI - USO ORALE
+LCB,Turoctocog Alfa Pegilato,,
+LCC,Turoctocog Alfa Pegilato,,
+LCD,Turoctocog Alfa Pegilato,,
+LCE,Turoctocog Alfa Pegilato,,
+LCF,Turoctocog Alfa Pegilato,,
+LCL,Bortezomib,L01XG01,
+LCM,Doxazosin,C02CA04,60 UNITA' 4 MG - USO ORALE
+LCN,Eltrombopag,,
+LCO,Acido Carglumico,A16AA05,
+LCP,Fingolimod,L04AE01,
+LCR,Ciclosporina,L04AD01,
+LCS,Metadone,,
+LCU,Ezetimibe,C10AX09,50 UNITA' 10 MG - USO ORALE
+LCX,Esketamina,,
+LCY,Ceritinib,,
+LDA,Etoposide,L01CB01,
+LDB,Etoposide,L01CB01,
+LDC,Adalimumab,L04AB04,
+LDD,Carmustina,L01AD01,
+LDE,Metotrexato,L04AX03,
+LDF,Inotersen,,
+LDI,Midazolam,N05CD08,
+LDJ,Osilodrostat,,
+LDK,Osilodrostat,,
+LDL,Osilodrostat,,
+LDM,Glucagone,H04AA01,
+LDN,Infliximab,L04AB02,
+LDO,Desametasone,H02AB02,
+LDP,Desametasone,H02AB02,
+LDR,Lanadelumab,B06AC05,
+LDS,Follitropina alfa/lutropina alfa,,
+LDT,Follitropina alfa/lutropina alfa,G03GA30,
+LDU,Follitropina alfa/lutropina alfa,,
+LDW,Fremanezumab,,
+LDZ,Brexpiprazolo,,
+LEA,Etosuccimide,N03AD01,
+LEB,Brexpiprazolo,,
+LEC,Brolucizumab,,
+LED,Pegvaliase,,
+LEE,Pegvaliase,,
+LEF,Pegvaliase,,
+LEH,Brexpiprazolo,,
+LEJ,Brexpiprazolo,,
+LEK,Brexpiprazolo,,
+LEM,Pomalidomide,L04AX06,
+LEN,Pomalidomide,L04AX06,
+LEO,Pomalidomide,L04AX06,
+LEP,Pomalidomide,L04AX06,
+LEW,Fibrinogeno Umano,B02BB01,
+LFA,Everolimus,L01EG02,
+LFB,Everolimus,L04AH02,
+LFC,Everolimus,L01EG02,
+LFD,Everolimus,L01EG02,
+LFE,Cerliponase Alfa,,
+LFF,Brigatinib,,
+LFG,Brigatinib,,
+LFH,Brigatinib,,
+LFI,Brigatinib,,
+LFM,Dupilumab,D11AH05,
+LFN,Dupilumab,D11AH05,
+LFO,Dupilumab,D11AH05,
+LFP,Mogamulizumab,,
+LFQ,Flecainide,C01BC04,30 UNITA' 100 MG - USO ORALE
+LFS,Avatrombopag,,
+LFT,Avatrombopag,,
+LFU,Quetiapina,N05AH04,60 UNITA' 50 MG - USO ORALE
+LFW,Adrenalina,C01CA24,
+LFX,Filgotinib,,
+LFY,Filgotinib,,
+LFZ,Fibrinogeno Umano,B02BB01,
+LGF,Ceftazidima,J01DD02,
+LGG,Givosiran,,
+LGH,Fentanil,N02AB03,28 UNITA' 100 MCG - USO ORALE
+LGI,Fentanil,N02AB03,28 UNITA' 200 MCG - USO ORALE
+LGJ,Fentanil,N02AB03,28 UNITA' 400 MCG - USO ORALE
+LGK,Fentanil,N02AB03,28 UNITA' 600 MCG - USO ORALE
+LGL,Fentanil,N02AB03,28 UNITA' 800 MCG - USO ORALE
+LGM,Polatuzumab vedotin,,
+LGN,Polatuzumab vedotin,,
+LGO,Perindopril + Indapamide + Amlodipina,C09BX01,"30 UNITA' (4+1,25+10) MG - USO ORALE"
+LGP,Perindopril + Indapamide + Amlodipina,C09BX01,"30 UNITA' (4+1,25+5) MG - USO ORALE"
+LGQ,Perindopril + Indapamide + Amlodipina,C09BX01,"30 UNITA' (8+2,5+10) MG - USO ORALE"
+LGR,Perindopril + Indapamide + Amlodipina,C09BX01,"30 UNITA' (8+2,5+5) MG - USO ORALE"
+LGT,Lenalidomide,L04AX04,
+LGU,Lenalidomide,L04AX04,
+LGW,Sofosbuvir/velpatasvir,,
+LGY,Prednisone,H02AB07,20 UNITA' 20 MG USO - ORALE
+LGZ,Colecalciferolo,A11CC05,2 UNITA' 50.000UI - USO ORALE PREPARAZIONE SOLIDA
+LHA,Ezetimibe,C10AX09,30 UNITA' 10 MG - USO ORALE
+LHD,Volanesorsen,,
+LHF,Elexacaftor/Tezacaftor/Ivacaftor,,
+LHH,Acalabrutinib,,
+LHK,Isatuximab,L01FC02,
+LHL,Isatuximab,L01FC02,
+LHM,Darolutamide,,
+LHN,Meropenem/vaborbactam,,
+LHP,Teduglutide,,
+LHQ,Tinzaparina,B01AB10,
+LHR,Tinzaparina,,
+LHS,Tinzaparina,,
+LHT,Tinzaparina,,
+LHU,Tinzaparina,,
+LHV,Tinzaparina,,
+LHW,Tinzaparina,,
+LHX,Tinzaparina,,
+LHY,Tinzaparina,,
+LHZ,Alpelisib,L01EM03,
+LIA,Ezetimibe + Simvastatina,C10BA02,30 UNITA' 10+10 MG - USO ORALE
+LIB,Ezetimibe + Simvastatina,C10BA02,30 UNITA' 10+20 MG - USO ORALE
+LIC,Ezetimibe + Simvastatina,C10BA02,30 UNITA' 10+40 MG - USO ORALE
+LID,Alpelisib,L01EM03,
+LIE,Alpelisib,L01EM03,
+LIF,Onasemnogene abeparvovec,,
+LIG,Onasemnogene abeparvovec,,
+LIH,Onasemnogene abeparvovec,,
+LII,Onasemnogene abeparvovec,,
+LIJ,Onasemnogene abeparvovec,,
+LIK,Onasemnogene abeparvovec,,
+LIL,Onasemnogene abeparvovec,,
+LIM,Onasemnogene abeparvovec,,
+LIN,Onasemnogene abeparvovec,,
+LIO,Onasemnogene abeparvovec,,
+LIP,Onasemnogene abeparvovec,,
+LIQ,Onasemnogene abeparvovec,,
+LIR,Onasemnogene abeparvovec,,
+LIS,Onasemnogene abeparvovec,,
+LIT,Onasemnogene abeparvovec,,
+LIU,Onasemnogene abeparvovec,,
+LIV,Onasemnogene abeparvovec,,
+LIW,Onasemnogene abeparvovec,,
+LIX,Onasemnogene abeparvovec,,
+LIY,Onasemnogene abeparvovec,,
+LIZ,Onasemnogene abeparvovec,,
+LJB,Fattore IX di coagulazione del sangue umano,B02BD04,
+LJC,Fattore IX di coagulazione del sangue umano liofilizzato,B02BD04,
+LJD,Fattore IX di coagulazione del sangue umano liofilizzato,B02BD04,
+LJF,Fattore IX di coagulazione del sangue umano liofilizzato,B02BD04,
+LJG,Onasemnogene abeparvovec,,
+LJW,Atovaquone,,
+LKA,Fattore VII di coagulazione del sangue umano liofilizzato,,
+LKB,Levotiroxina,H03AA01,
+LKC,Levotiroxina,H03AA01,
+LKD,Levotiroxina,H03AA01,
+LKF,Rituximab,L01FA01,
+LKI,Solriamfetolo,,
+LKJ,Solriamfetolo,,
+LKK,Siponimod,,
+LKL,Siponimod,,
+LKN,Indacaterolo/glicopirronio/mometasone,R03AL12,
+LKO,Buprenorfina/naloxone,N07BC51,
+LKP,Buprenorfina/naloxone,N07BC51,
+LKQ,Ketorolac,M01AB15,
+LKR,Ertapenem,J01DH03,
+LKY,Pemetrexed,L01BA04,
+LLA,Fattore VIII di coagulazione del sangue umano da frazionamento del plasma,B02BD02,
+LLC,Fattore VIII di coagulazione del sangue umano da frazionamento del plasma,,
+LLG,Pemetrexed,L01BA04,
+LLH,Pemetrexed,L01BA04,
+LLJ,Alizapride,,
+LLN,Famotidina,A02BA03,20 UNITA' 40 MG - USO ORALE
+LLT,Vedolizumab,L04AG05,
+LLY,Risdiplam,M09AX10,
+LLZ,Fluorouracile,L01BC02,
+LMA,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",B02BD02,
+LMB,Colecalciferolo,A11CC05,
+LMC,"Moroctocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMD,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LME,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMF,"Moroctocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMG,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMH,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMJ,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMK,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LML,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",B02BD02,
+LMM,"Moroctocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMN,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMO,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMP,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMQ,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",B02BD02,
+LMR,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMS,"Octocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMT,"Moroctocog alfa (Fattore VIII di coagulazione, ricombinante)",,
+LMU,Simoctocog Alfa,,
+LMV,Simoctocog Alfa,,
+LMW,Simoctocog Alfa,,
+LMX,Simoctocog Alfa,,
+LNA,Fattore VIII di coagulazione del sangue umano,B02BD02,
+LNB,Fattore VIII di coagulazione del sangue umano/Fattore di Von Willebrand,B02BD06,
+LNC,Fattore VIII di coagulazione del sangue umano,,
+LNG,Ossicodone (oxicodone) cloridrato/naloxone cloridrato diidrato,N02AA55,28 UNITA' (30+15) MG - USO ORALE RILASCIO PROLUNGATO
+LNH,Avapritinib,,
+LNI,Avapritinib,,
+LNJ,Avapritinib,,
+LNM,Ezetimibe + Atorvastatina,C10BA05,30 UNITA' (10+10) MG - USO ORALE
+LNO,Glicopirronio/formoterolo,,
+LNP,Allergeni estratti da veleno di ape,,
+LNQ,Allergeni estratti da veleno di ape,,
+LNR,Allergeni estratti da veleno di vespa,,
+LNS,Allergeni estratti da veleno di vespa,,
+LNT,Cefiderocol,,
+LNU,Bimatoprost,S01EE03,"30 UNITA' 0,15 ML 0,1 MG/ML - USO OFTALMICO SOLUZIONE"
+LNX,Ezetimibe + Atorvastatina,C10BA05,30 UNITA' (10+20) MG - USO ORALE
+LNY,Pemetrexed,L01BA04,
+LOB,Fattore VIII umano di coagulazione/fattore di Von Willebrand,,
+LOC,Fattore VIII umano di coagulazione/fattore di Von Willebrand,,
+LOD,Fattore VIII umano di coagulazione/fattore di Von Willebrand,,
+LOG,Fattore VIII umano di coagulazione/fattore di Von Willebrand,,
+LOH,Fattore VIII di coagulazione del sangue umano/Fattore di Von Willebrand,,
+LOI,Fattore VIII di coagulazione del sangue umano/Fattore di Von Willebrand,B02BD06,
+LOJ,Colecalciferolo,A11CC05,10 UNITA' 10.000 UI - USO ORALE
+LOK,Colecalciferolo,A11CC05,5 UNITA' 20.000 UI - USO ORALE
+LOL,Bosutinib,L01EA04,
+LOM,Voretigene neparvovec,,
+LOO,Cannabidiolo,,
+LOS,Sodio zirconio ciclosilicato,V03AE10,
+LOT,Sodio zirconio ciclosilicato,,
+LOU,Tafluprost,,
+LOV,Poligelina,B05AA06,
+LPA,Febuxostat,M04AA03,28 UNITA' 120 MG - USO ORALE
+LPB,Febuxostat,M04AA03,28 UNITA' 80 MG - USO ORALE
+LPC,Colecalciferolo,A11CC05,2 UNITA' 25.000UI - USO ORALE PREPARAZIONE SOLIDA
+LPD,Tacrolimus,L04AD02,
+LPE,Semaglutide,A10BJ06,
+LPF,Semaglutide,A10BJ06,
+LPG,Semaglutide,A10BJ06,
+LPH,Levotiroxina,,
+LPI,Levotiroxina,H03AA01,
+LPJ,Levotiroxina,,
+LPK,Levotiroxina,H03AA01,
+LPL,Levotiroxina,H03AA01,
+LPM,Levotiroxina,,
+LPN,Levotiroxina,,
+LPO,Levotiroxina,H03AA01,
+LPP,Ozanimod,,
+LPQ,Ozanimod,,
+LPS,Levotiroxina,H03AA01,
+LPT,Levotiroxina,H03AA01,
+LPU,Levotiroxina,H03AA01,
+LPV,Levotiroxina,,
+LPW,Natalizumab,L04AG03,
+LPX,Carmustina,L01AD01,
+LPY,Patiromer,,
+LPZ,Patiromer,,
+LQB,Felbamato,,
+LQC,Felbamato,,
+LQD,Talazoparib,,
+LQE,Talazoparib,,
+LQG,Ketoprofene,M01AE03,
+LQI,Rosuvastatina,C10AA07,
+LQJ,Rosuvastatina,C10AA07,
+LQK,Cefepime,J01DE01,
+LQM,Entrectinib,L01EX14,
+LQN,Entrectinib,L01EX14,
+LQO,Cefepime,J01DE01,
+LQQ,Colecalciferolo,A11CC05,4 UNITA' 50.000UI - USO ORALE
+LQR,Brexucabtagene autoleucel,,
+LQS,Fostamatinib,B02BX09,
+LQT,Fostamatinib,B02BX09,
+LQW,Tafamidis,,
+LQY,Buprenorfina/naloxone,,
+LQZ,Buprenorfina/naloxone,,
+LRA,Felodipina/ramipril,,
+LRB,Fattore VIII di coagulazione del sangue umano/Fattore di Von Willebrand,B02BD06,
+LRF,Lorlatinib,,
+LRG,Lorlatinib,,
+LRH,Vestronidasi alfa,,
+LRI,Budesonide/formoterolo,,
+LRN,Nelarabina,L01BB07,
+LRS,Pertuzumab/trastuzumab,,
+LRT,Pertuzumab/trastuzumab,,
+LRV,Duloxetina,N06AX21,
+LRW,Duloxetina,N06AX21,
+LRY,Treprostinil,B01AC21,
+LRZ,Treprostinil,B01AC21,
+LSB,Treprostinil,B01AC21,
+LSC,Treprostinil,B01AC21,
+LSD,Larotrectinib,,
+LSE,Larotrectinib,,
+LSF,Larotrectinib,,
+LSG,Tralokinumab,,
+LSH,Ganciclovir,J05AB06,
+LSI,Secukinumab,,
+LSJ,Ezetimibe + Atorvastatina,C10BA05,30 UNITA' (10+80MG) - USO ORALE
+LSK,Daratumumab,,
+LSM,Luspatercept,,
+LSN,Luspatercept,,
+LSO,Inclisiran,C10AX16,
+LSP,Colecalciferolo,A11CC05,
+LSQ,Colecalciferolo,A11CC05,
+LST,Infliximab,L04AB02,
+LSV,Ravulizumab,L04AJ02,
+LSW,Ravulizumab,L04AJ02,
+LSZ,Ofatumumab,,
+LTA,Fenitoina,N03AB02,
+LTB,Betametasone,H02AB01,
+LTC,Betametasone,H02AB01,
+LTF,Formoterolo/glicopirronio/budesonide,,
+LTG,Pretomanid,,
+LTI,Fibrinogeno Umano/Trombina Umana,,
+LTJ,Fibrinogeno Umano/Trombina Umana,,
+LTK,Ramipril + Amlodipina + Idroclorotiazide,C09BX03,"30 UNITA' (5+5+12,5) MG - USO ORALE"
+LTL,Ramipril + Amlodipina + Idroclorotiazide,C09BX03,30 UNITA' (5+5+25) MG - USO ORALE
+LTM,Ramipril + Amlodipina + Idroclorotiazide,C09BX03,30 UNITA' (10+5+25) MG - USO ORALE
+LTN,Ramipril + Amlodipina + Idroclorotiazide,C09BX03,30 UNITA' (10+10+25) MG - USO ORALE
+LTO,Tiotepa,L01AC01,
+LTP,Fibrinogeno Umano/Trombina Umana,,
+LTQ,Tolvaptan,C03XA01,
+LTR,Sunitinib,L01EX01,
+LTU,Rivaroxaban,B01AF01,
+LTV,Rivaroxaban,B01AF01,
+LTW,Upadacitinib,,
+LTX,Budesonide,R03BA02,
+LUB,Irinotecan,L01CE02,
+LUD,Vericiguat,,
+LUE,Vericiguat,,
+LUF,Vericiguat,,
+LUI,Apomorfina,,
+LUO,Irinotecan,L01CE02,
+LUP,Irinotecan,L01CE02,
+LUQ,Irinotecan,L01CE02,
+LUR,Irinotecan,L01CE02,
+LUS,Beclometasone/formoterolo/glicopirronio,,
+LUU,Oritavancina,,
+LUV,Sodio fluoruro 18F,,
+LUW,Arsenico triossido,,
+LUY,Dobutamina,C01CA07,
+LVC,Relugolix/estradiolo/noretisterone,,
+LVH,Mitomicina,L01DC03,
+LVI,Lumasiran,,
+LVM,Ropeginterferone alfa 2b,,
+LVN,Frazione cellulare arricchita di cellule autologhe CD34+ codificante per il gene umano arisulfatasi A,,
+LWA,Travoprost,S01EE04,"2,5 ML 40 MCG/ML - USO OFTALMICO SOLUZIONE MULTIDOSE"
+LWD,Ponesimod,,
+LWF,Tucatinib,,
+LWG,Tucatinib,,
+LWJ,Ferro,,
+LWK,Ferro,,
+LWL,Irbesartan/amlodipina,,
+LWM,Irbesartan/amlodipina,,
+LWN,Irbesartan/amlodipina,,
+LWQ,Irbesartan/amlodipina,,
+LWU,Nirmatrelvir/Ritonavir,J05AE30,
+LWV,Romosozumab,,
+LWW,Immunoglobulina Umana Normale,J06BA02,
+LWX,Immunoglobulina Umana Normale,J06BA02,
+LWY,Immunoglobulina Umana Normale,J06BA02,
+LWZ,Immunoglobulina Umana Normale,J06BA02,
+LXA,Ferroso glicina solfato,,
+LXB,Imipenem/cilastatina/relebactam,,
+LXC,Aminoacidi chetoanaloghi/aminoacidi,,
+LXD,Teriflunomide,L04AK02,
+LXE,Rosuvastatina + Acido Acetilsalicilico,C10BX05,28 UNITA' 10+100 MG - USO ORALE
+LXF,Rosuvastatina + Acido Acetilsalicilico,C10BX05,28 UNITA' 20+100 MG - USO ORALE
+LXG,Rosuvastatina + Acido Acetilsalicilico,C10BX05,28 UNITA' 5+100 MG - USO ORALE
+LXK,Fedratinib,,
+LXL,Ramipril + Amlodipina + Idroclorotiazide,C09BX03,"28 UNITA' (5+5+12,5) MG - USO ORALE"
+LXM,Ramipril + Amlodipina + Idroclorotiazide,C09BX03,28 UNITA' (5+5+25) MG - USO ORALE
+LXO,Ramipril + Amlodipina + Idroclorotiazide,C09BX03,28 UNITA' (10+5+25) MG - USO ORALE
+LXP,Ramipril + Amlodipina + Idroclorotiazide,C09BX03,28 UNITA' (10+10+25) MG - USO ORALE
+LXQ,Amlodipina+ Valsartan + Idroclorotiazide,C09DX01,"28 UNITA' (5+160+12,5) MG - USO ORALE"
+LXR,Olmesartan medoximil + Amlodipina + Idroclorotiazide,C09DX03,"28 UNITA' (40+5+12,5) MG - USO ORALE"
+LXS,Olmesartan medoximil + Amlodipina + Idroclorotiazide,C09DX03,28 UNITA' (40+5+25) MG - USO ORALE
+LXT,Olmesartan medoximil + Amlodipina + Idroclorotiazide,C09DX03,"28 UNITA' (40+10+12,5) MG - USO ORALE"
+LXU,Olmesartan medoximil + Amlodipina + Idroclorotiazide,C09DX03,28 UNITA' (40+10+25) MG - USO ORALE
+LXX,Ponesimod,,
+LXY,Selpercatinib,L01EX22,
+LXZ,Selpercatinib,L01EX22,
+LYA,Ferro polimaltosato,B03AB05,
+LYD,Rosuvastatina/acido acetilsalicilico,,
+LYE,Rosuvastatina/acido acetilsalicilico,,
+LYF,Rosuvastatina/acido acetilsalicilico,,
+LYG,Risankizumab,L04AC18,
+LYH,Selpercatinib,L01EX22,
+LYI,Cabazitaxel,L01CD04,
+LYJ,Pemigatinib,,
+LYK,Pemigatinib,,
+LYL,Pemigatinib,,
+LYN,Fostemsavir,,
+LYO,Secukinumab,,
+LYP,Cenobamato,,
+LYQ,Cenobamato,,
+LYR,Cenobamato,,
+LYS,Cenobamato,,
+LYT,Cenobamato,,
+LYU,Cenobamato,,
+LYV,Cenobamato,,
+LYW,Cenobamato,,
+LYX,Cenobamato,,
+LYY,Ibrutinib,L01EL01,
+LYZ,Ibrutinib,L01EL01,
+LZA,Ferroso solfato,B03AA07,
+LZB,Ferroso solfato,B03AA07,
+LZC,Ibrutinib,L01EL01,
+LZD,Cabotegravir,,
+LZE,Cabotegravir,,
+LZF,Rilpivirina,,
+LZI,Lorazepam,N05BA06,
+LZL,Bimekizumab,,
+LZN,Avatrombopag,,
+LZO,Latanoprost,S01EE01,
+LZP,Sitagliptin/ertugliflozin,,
+LZQ,Sitagliptin/ertugliflozin,,
+M0A,Filgrastim,L03AA02,
+M0B,Filgrastim,L03AA02,
+M0C,Filgrastim,L03AA02,
+M1B,Fitomenadione,B02BA01,
+M6A,Floroglucinolo,,
+M8A,Fluticasone,R03BA05,120 DOSI 125 MCG - USO RESPIRATORIO
+M8B,Fluticasone,D07AC17,
+M8C,Fluticasone,D07AC17,"30 G 0,05% - USO DERMATOLOGICO"
+M8D,Fluticasone,D07AC17,
+M8F,Fluticasone,R03BA05,120 DOSI 250 MCG - USO RESPIRATORIO
+M8G,Fluticasone,D07AC17,
+M8I,Fluticasone,R03BA05,
+M8J,Fluticasone,R03BA05,
+M9A,Follitropina alfa da DNA ricombinante,,
+M9B,Follitropina alfa da DNA ricombinante,,
+M9C,Follitropina alfa da DNA ricombinante,,
+M9F,Follitropina alfa da DNA ricombinante,,
+MAA,Follitropina alfa/lutropina alfa,G03GA30,
+MAB,Follitropina alfa/lutropina alfa,,
+MAC,Follitropina alfa da DNA ricombinante,,
+MAD,Follitropina alfa da DNA ricombinante,,
+MAE,Bictegravir/emtricitabina/tenofovir alafenamide,,
+MAF,C-13 Urea,,
+MAG,C-13 Urea,,
+MAH,Bimatoprost,S01EE03,
+MAI,Dostarlimab,,
+MAK,Adalimumab,L04AB04,
+MAL,Sacituzumab govitecan,,
+MAM,Remdesivir,,
+MAN,Fentanil,N02AB03,
+MAO,Fentanil,N02AB03,
+MAP,Pegcetacoplan,,
+MAQ,Pegcetacoplan,,
+MAV,Tofacitinib,,
+MAW,Tofacitinib,,
+MAX,Daunorubicina/citarabina,,
+MAY,Trientina,A16AX12,100 UNITA' 200 MG - USO ORALE
+MBB,Follitropina beta,G03GA06,
+MBD,Follitropina beta,G03GA06,
+MBE,Follitropina beta,G03GA06,
+MBJ,Glasdegib,,
+MBK,Glasdegib,,
+MBL,Lacosamide,N03AX18,
+MBO,Glucarpidase,,
+MBP,Idrocortisone,H02AB09,
+MBQ,Proteina del plasma umano antiangioedema,,
+MBR,Colecalciferolo,A11CC05,4 UNITA' 25.000UI - USO ORALE PREPARAZIONE SOLIDA
+MBS,Budesonide + Formoterolo,R03AK07,"120 DOSI (160+4,5) MCG - USO RESPIRATORIO"
+MBT,Budesonide + Formoterolo,R03AK07,"120 DOSI (80+4,5) MCG - USO RESPIRATORIO"
+MBU,Budesonide + Formoterolo,R03AK07,60 DOSI (320+9) MCG - USO RESPIRATORIO
+MBW,"Nonacog beta pegol (fattore IX di coagulazione, ricombinante)",B02BD04,
+MBX,"Nonacog beta pegol (fattore IX di coagulazione, ricombinante)",B02BD04,
+MBY,"Nonacog beta pegol (fattore IX di coagulazione, ricombinante)",B02BD04,
+MBZ,Danaparoid,,
+MCA,Fondaparinux,,
+MCB,Fondaparinux,,
+MCC,Fondaparinux,,
+MCD,Fondaparinux,,
+MCE,Fondaparinux,,
+MCH,Fenfluramina,N03AX26,
+MCI,Fenfluramina,N03AX26,
+MCJ,Abrocitinib,D11AH08,
+MCK,Abrocitinib,D11AH08,
+MCM,Risperidone,N05AX08,
+MCN,Risperidone,N05AX08,
+MCQ,Rosuvastatina (sale di calcio) + Amlodipina,C10BX09,28 UNITA' 10 + 10 MG - USO ORALE
+MCR,Rosuvastatina (sale di calcio) + Amlodipina,C10BX09,28 UNITA' 10 + 5 MG - USO ORALE
+MCS,Rosuvastatina (sale di calcio) + Amlodipina,C10BX09,28 UNITA' 20 + 10 MG - USO ORALE
+MCT,Rosuvastatina (sale di calcio) + Amlodipina,C10BX09,28 UNITA' 20 + 5 MG - USO ORALE
+MCU,Elexacaftor/Tezacaftor/Ivacaftor,,
+MCV,Ivacaftor,,
+MDA,Frovatriptan,N02CC07,"2 UNITA' 2,5 MG - USO ORALE"
+MDB,Frovatriptan,N02CC07,"6 UNITA' 2,5 MG - USO ORALE"
+MEA,Furosemide/spironolattone,,
+MEB,Furosemide/spironolattone,C03EB01,
+MEC,Furosemide/spironolattone,C03EB01,
+MEL,Vosoritide,,
+MEM,Vosoritide,,
+MEN,Vosoritide,,
+MEO,Metilprednisolone,H02AB04,30 UNITA' 16 MG - USO ORALE
+MEP,Avapritinib,,
+MEQ,Avapritinib,,
+MER,Alfa 1 Antitripsina Umana,,
+MFA,Furosemide/triamterene,,
+MFG,Mepolizumab,,
+MFL,Setmelanotide,,
+MFM,Tebentafusp,,
+MFN,Satralizumab,,
+MFS,Finerenone,,
+MFT,Finerenone,,
+MFW,Icosapent etile,,
+MGD,Enfortumab vedotin,,
+MGE,Enfortumab vedotin,,
+MGF,Zanubrutinib,,
+MGG,Eptinezumab,,
+MGR,Upadacitinib,,
+MGS,Odevixibat,,
+MGT,Odevixibat,,
+MGU,Odevixibat,,
+MGX,Rimegepant,N02CD06,
+MGY,Acido neridronico,,
+MHA,Glibenclamide,A10BB01,
+MHB,Tafasitamab,,
+MHC,Fentanil,N02AB03,
+MHD,Fentanil,N02AB03,
+MHE,Fentanil,N02AB03,
+MHF,Fentanil,N02AB03,
+MHH,Amlodipina/Valsartan/idroclorotiazide,,
+MHI,Amlodipina/Valsartan/idroclorotiazide,,
+MHJ,Amlodipina/Valsartan/idroclorotiazide,,
+MHK,Trastuzumab Deruxtecan,,
+MHM,Metadone,N07BC02,
+MHN,Metadone,N07BC02,
+MHO,Metadone,N07BC02,
+MHQ,Metadone,N07BC02,
+MHR,Metadone,,
+MHS,Metadone,,
+MHT,Metadone,N07BC02,
+MHV,Metadone,,
+MHW,Tirbanibulina,,
+MIA,Glipizide,,
+MID,Buprenorfina,N02AE01,
+MIG,Amlodipina/Valsartan/idroclorotiazide,,
+MIN,Tafluprost/Timololo,,
+MIO,Tafluprost/Timololo,S01ED51,
+MIT,Somatrogon,,
+MIU,Somatrogon,,
+MJA,Gliquidone,,
+MJM,Dolutegravir,J05AJ03,
+MJN,Proteina del plasma umano antiangioedema,,
+MJP,Glecaprevir/pibrentasvir,,
+MKA,Glucagone,H04AA01,
+MKD,Abiraterone,L02BX03,
+MKE,Simoctocog Alfa,,
+MKL,Imlifidase,,
+MKM,Imlifidase,,
+MKN,Faricimab,,
+MKO,Tepotinib,,
+MKP,Gemcitabina,L01BC05,
+MKQ,Budesonide,R03BA02,
+MKR,Arsenico triossido,,
+MKS,Acido bempedoico,,
+MKT,Acido bempedoico/ezetimibe,C10BA10,
+MKU,Roxadustat,B03XA05,
+MKV,Roxadustat,B03XA05,
+MKW,Roxadustat,B03XA05,
+MKX,Roxadustat,B03XA05,
+MKY,Roxadustat,B03XA05,
+MKZ,Capmatinib,,
+MLB,Capmatinib,,
+MLD,Ramipril/Amlodipina/Atorvastatina,C10BX18,
+MLE,Ramipril/Amlodipina/Atorvastatina,,
+MLF,Ramipril/Amlodipina/Atorvastatina,C10BX18,
+MLG,Ramipril/Amlodipina/Atorvastatina,,
+MLH,Ramipril/Amlodipina/Atorvastatina,,
+MLI,Sotorasib,,
+MLJ,Tagraxofusp,,
+MLK,Beclometasone/formoterolo/glicopirronio,,
+MLN,Amivantamab,,
+MLO,Anifrolumab,,
+MLQ,Paliperidone,N05AX13,
+MLR,Paliperidone,N05AX13,
+MLV,Odevixibat,,
+MLW,Nivolumab,,
+MLY,Travoprost + Timololo,S01ED51,"30 UNITA' 0,1ML 40MCG/ML + 5MG/ML - USO OFTALMICO SOLUZIONE MONODOSE"
+MLZ,Bulevirtide,,
+MMF,Siponimod,,
+MMG,Venlafaxina,N06AX16,
+MMI,Teclistamab,,
+MMJ,Teclistamab,,
+MMK,Calcio carbonato/colecalciferolo,,
+MMN,Rosuvastatina + Ezetimibe,C10BA06,30 UNITA' 40+10 MG - USO ORALE
+MMO,Voclosporina,,
+MMP,Tildrakizumab,,
+MMU,Azacitidina,L01BC07,
+MMW,Azacitidina,L01BC07,
+MMY,Inebilizumab,,
+MMZ,Rifamicina,,
+MNA,Goserelin,,
+MNB,Goserelin,,
+MNC,Maribavir,,
+MND,Buprenorfina,N02AE01,
+MNE,Buprenorfina,N02AE01,
+MNF,Buprenorfina,N02AE01,
+MNG,Tezepelumab,,
+MNH,Spesolimab,,
+MNI,Adalimumab,L04AB04,
+MNJ,Sapropterina,A16AX07,
+MNK,Gozetotide,,
+MNL,Fosfomicina,J01XX01,
+MNU,Efgartigimod alfa,,
+MNV,Asciminib,,
+MNW,Asciminib,,
+MOJ,Streptozocina,,
+MOK,Angiotensina II,,
+MOM,Calcipotriolo/betametasone,,
+MON,Vutrisiran,,
+MOZ,Eravaciclina,,
+MPF,Rosuvastatina/ramipril,C10BX17,
+MPH,Risankizumab,L04AC18,
+MPI,Risankizumab,L04AC18,
+MPJ,Ripretinib,,
+MPK,Mosunetuzumab,,
+MPL,Mosunetuzumab,,
+MQD,Idrocortisone,H02AB09,
+MTA,Idrossicarbamide,L01XX05,20 UNITA' 500 MG - USO ORALE
+MTY,Lenacapavir,,
+MTZ,Lenacapavir,,
+MUA,Idrossiclorochina,P01BA02,30 UNITA' 200 MG - USO ORALE
+MUC,Levometadone,,
+MUD,Levometadone,,
+MUE,Levometadone,,
+MUF,Levometadone,,
+MUG,Levometadone,,
+MUH,Levometadone,,
+MUI,Levometadone,,
+MUJ,Levometadone,,
+MUK,Levometadone,,
+MUL,Levometadone,,
+MUN,Buprenorfina,N02AE01,
+MUO,Buprenorfina,N02AE01,
+MUP,Buprenorfina,N02AE01,
+MUQ,Citisiniclina (citisina),,
+MUR,Delafloxacina,,
+MUS,Delafloxacina,,
+MVA,Idroxocobalamina,B03BA03,
+MVC,Evinacumab,,
+MVG,Atorvastatina,C10AA05,60 UNITA' 10 MG - USO ORALE
+MVH,Atorvastatina,C10AA05,60 UNITA' 20 MG - USO ORALE
+MVI,Atorvastatina,C10AA05,60 UNITA' 40 MG - USO ORALE
+MVK,Olipudasi Alfa,,
+MVL,Alirocumab,,
+MVN,Irinotecan sucrosofato liposomiale pegilato,L01CE02,
+MVO,Maralixibat,,
+MVP,Menotropina,G03GA02,
+MVU,Ramipril + Bisoprololo,C09BX05,"30 UNITA' 2,5+1,25 MG - USO ORALE"
+MVV,Ramipril + Bisoprololo,C09BX05,"30 UNITA' 2,5+2,5 MG - USO ORALE"
+MVW,Ramipril + Bisoprololo,C09BX05,"30 UNITA' 5+2,5 MG - USO ORALE"
+MVX,Ramipril + Bisoprololo,C09BX05,30 UNITA' 5+5 MG - USO ORALE
+MVY,Ramipril + Bisoprololo,C09BX05,30 UNITA' 10+5 MG - USO ORALE
+MVZ,Ramipril + Bisoprololo,C09BX05,30 UNITA' 10+10 MG - USO ORALE
+MWA,Imiquimod,D06BB10,12 UNITA' 250 MG 5% - USO DERMATOLOGICO
+MWF,Selumetinib,L01EE04,
+MWG,Selumetinib,L01EE04,
+MWI,Relugolix,L02BX04,
+MWL,Eladocagene exuparvovec,,
+MWN,Berotralstat,,
+MWO,Lipegfilgrastim,,
+MWP,Avalglucosidasi alfa,,
+MWR,Foslevodopa/foscarbidopa,,
+MWT,Colecalciferolo,A11CC05,3 UNITA' 50.000UI - USO ORALE
+MWU,Tremelimumab,,
+MWV,Tremelimumab,,
+MWW,Tibolone,G03CX01,
+MWZ,"Eptacog beta attivato (fattore VII di coagulazione, ricombinante)",,
+MXA,Immunoglobulina umana antiepatite B,J06BB04,
+MXB,Immunoglobulina umana antiepatite B,J06BB04,
+MXC,Immunoglobulina umana antiepatite B,J06BB04,
+MXD,Immunoglobulina umana antiepatite B,J06BB04,
+MXE,Immunoglobulina umana antiepatite B,J06BB04,
+MXF,Immunoglobulina umana antiepatite B,J06BB04,
+MXG,Immunoglobulina Umana antiepatite B,J06BB04,
+MXH,"Eptacog beta attivato (fattore VII di coagulazione, ricombinante)",,
+MXK,Epcoritamab,,
+MXL,Epcoritamab,,
+MXO,Adalimumab,L04AB04,
+MXT,Ibrutinib,L01EL01,
+MXV,Ritlecitinib,L04AF08,
+MXY,Loncastuximab tesirine,,
+MYA,Immunoglobulina umana antitetanica,J06BB02,
+MYC,Immunoglobulina umana antitetanica,J06BB02,
+MYD,Latanoprost/netarsudil,,
+MYE,Betulla corteccia estratto secco,,
+MYF,Glofitamab,,
+MYG,Glofitamab,,
+MYH,Lebrikizumab,,
+MYK,Idecabtagene vicleucel,,
+MYS,Immunoglobulina Equina linfocitaria,,
+MYY,Ruxolitinib,D11AH09,
+MZB,Immunoglobulina umana anti-D,J06BB01,
+MZC,Immunoglobulina umana anti-D,J06BB01,
+MZD,Immunoglobulina umana anti-D,J06BB01,
+MZE,Fattore VIII umano di coagulazione/fattore di Von Willebrand,,
+MZG,Fattore VIII umano di coagulazione/fattore di Von Willebrand,,
+MZH,Avacopan,,
+MZI,Avacopan,,
+MZL,Glicopirronio,A03AB02,
+MZS,Clobazam,N05BA09,
+MZT,Olipudasi Alfa,,
+MZX,Aflibercept,S01LA05,
+N0A,Indacaterolo,R03AC18,
+N0B,Indacaterolo,R03AC18,
+N1A,Indometacina,S01BC01,
+N1B,Indometacina,S01BC01,
+N1C,Indometacina,M01AB01,
+N2A,Insulina aspart,A10AD05,
+N2B,Insulina aspart,A10AD05,
+N2C,Insulina aspart,A10AD05,
+N3A,Insulina detemir,,
+N3B,Insulina degludec,,
+N4A,Insulina glargine,A10AE04,
+N4B,Insulina glargine,A10AE04,
+N5A,Insulina glulisina,,
+N5B,Insulina glulisina,,
+N6A,Insulina lispro da DNA ricombinante,A10AB04,
+N6B,Insulina lispro da DNA ricombinante,,
+N7A,Insulina lispro da DNA ricombinante/insulina lispro protamina,A10AD04,
+N7B,Insulina lispro da DNA ricombinante/insulina lispro protamina,,
+N7C,Insulina lispro da DNA ricombinante/insulina lispro protamina,A10AB04,
+N9A,Insulina umana da DNA ricombinante,A10AB01,
+N9B,Insulina umana da DNA ricombinante,,
+NA1,Insulina glargine,A10AE04,
+NAA,Insulina umana da DNA ricombinante/insulina umana isofano da DNA ricombinante,,
+NAJ,Mepolizumab,,
+NAK,Pegunigalsidasi alfa,,
+NAM,Melfalan,L01AA03,
+NAN,Atezolizumab,L01FF05,
+NAO,Selinexor,,
+NAP,Selinexor,,
+NAQ,Rezafungin acetato,,
+NAS,Eptacog beta attivato,,
+NAT,Decitabina/cedazuridina,,
+NAX,Nifedipina,C08CA05,28 UNITA' 30 MG - USO ORALE (RILASCIO PROLUNGATO)
+NAY,Nifedipina,C08CA05,28 UNITA' 60 MG - USO ORALE (RILASCIO PROLUNGATO)
+NBA,Insulina umana isofano da DNA ricombinante,A10AC01,
+NBB,Peginterferone beta 1A,,
+NBC,Peginterferone beta 1A,,
+NBD,Talazoparib,,
+NBE,Elranatamab,,
+NBF,Elranatamab,,
+NBH,Clobazam,N05BA09,
+NBI,Lisocabtagene maraleucel,,
+NBJ,Deucravacitinib,,
+NCR,Tirzepatide,,
+NCS,Tirzepatide,,
+NCV,Nivolumab/relatlimab,L01FY02,
+NDA,Peginterferone alfa 2A,L03AB11,
+NDB,Peginterferone alfa 2A,L03AB11,
+NDC,Peginterferone alfa 2A,L03AB11,
+NDP,Aripiprazolo,N05AX12,
+NDS,Atogepant,,
+NDT,Atogepant,,
+NDU,Colchicina,,
+NDV,Elacestrant,,
+NDW,Elacestrant,,
+NDX,Emicizumab,B02BX06,
+NDY,Linezolid,J01XX08,
+NEE,Sutimlimab,,
+NEF,Pirtobrutinib,,
+NEK,Lisinopril,C09AA03,
+NEL,Lisinopril,C09AA03,
+NEM,Linzagolix,,
+NEN,Linzagolix,,
+NEO,Etrasimod,,
+NEQ,Ublituximab,,
+NET,Etranacogene Dezaparvovec,,
+NFK,Futibatinib,L01EN04,
+NFL,Futibatinib,L01EN04,
+NFM,Futibatinib,L01EN04,
+NFN,Bimekizumab,,
+NFO,Vamorolone,,
+NFP,Mirikizumab,,
+NFQ,Mirikizumab,,
+NGA,Interferone Beta 1A,,
+NGB,Interferone beta 1A,,
+NGC,Interferone beta 1A,,
+NGD,Interferone Beta 1A,,
+NGE,Interferone beta 1A,,
+NGO,Candesartan cilexetil/amlodipina/idroclorotiazide,,
+NGP,Candesartan cilexetil/amlodipina/idroclorotiazide,,
+NGQ,Levodopa/carbidopa,,
+NGR,Ocrelizumab,,
+NGS,Dabrafenib,L01EC02,
+NGT,Trametinib,L01EE01,
+NGX,Miglustat,A16AX06,
+NHA,Interferone beta 1B,,
+NIA,Ipratropio bromuro,R03BB01,"10 UNITA' 2 ML 0,025% - USO RESPIRATORIO"
+NJA,Irbesartan,C09CA04,28 UNITA' 150 MG - USO ORALE
+NJB,Irbesartan,C09CA04,28 UNITA' 300 MG - USO ORALE
+NKA,Irbesartan + Idroclorotiazide,C09DA04,"28 UNITA' (150+12,5) MG - USO ORALE"
+NKB,Irbesartan + Idroclorotiazide,C09DA04,"28 UNITA' (300+12,5) MG - USO ORALE"
+NKC,Irbesartan + Idroclorotiazide,C09DA04,28 UNITA' (300+25) MG - USO ORALE
+NLA,Isoniazide/pirazinamide/rifampicina,J04AM05,
+NMB,Isosorbide dinitrato,C01DA08,
+NMC,Isosorbide dinitrato,C01DA08,
+NOA,Apixaban,,
+NOB,Apixaban,,
+NOC,Apixaban,,
+NOD,Apixaban,,
+NOE,Apixaban,,
+NOV,Tirzepatide,,
+NOW,Tirzepatide,,
+NOX,Dolutegravir/Abacavir/Lamivudina,,
+NPA,Ivabradina,C01EB17,56 UNITA' 5 MG - USO ORALE
+NPB,Ivabradina,C01EB17,"56 UNITA' 7,5 MG - USO ORALE"
+NPE,INSULINA ICODEC,,
+NPM,Fattore II/Fattore VII/Fattore IX/Fattore X della coagulazione/Proteina C/Proteina S,,
+NPN,Zilucoplan,,
+NPO,Zilucoplan,,
+NPP,Zilucoplan,,
+NPQ,Capivasertib,,
+NPR,Capivasertib,,
+NPT,Melfalan flufenamide,,
+NPV,Latanoprost,S01EE01,
+NPW,Momelotinib,,
+NPX,Momelotinib,,
+NPY,Momelotinib,,
+NPZ,Efgartigimod alfa,,
+NQA,Labetalolo,C07AG01,
+NQB,Labetalolo,C07AG01,
+NQD,Ivosidenib,,
+NQG,Pegzilarginasi,,
+NQJ,Tenecteplase,B01AD11,
+NQK,Ossicodone/naloxone,,
+NQL,Ossicodone/naloxone,,
+NQM,Bictegravir/emtricitabina/tenofovir alafenamide,,
+NQO,Abaloparatide,,
+NQR,Lutezio-177 vipivotide tetraxetan,,
+NQV,Ciprofloxacina,J01MA02,
+NQW,Cipaglucosidasi alfa,,
+NQY,Ceftriaxone,J01DD04,
+NRA,Lacosamide,N03AX18,14 UNITA' 100 MG - USO ORALE
+NRB,Lacosamide,N03AX18,56 UNITA' 100 MG - USO ORALE
+NRC,Lacosamide,N03AX18,14 UNITA' 150 MG - USO ORALE
+NRD,Lacosamide,N03AX18,56 UNITA' 150 MG - USO ORALE
+NRE,Lacosamide,N03AX18,56 UNITA' 200 MG - USO ORALE
+NRF,Lacosamide,N03AX18,14 UNITA' 50 MG - USO ORALE
+NRG,Lacosamide,N03AX18,56 UNITA' 50 MG - USO ORALE
+NRJ,Talquetamab,,
+NRK,Talquetamab,,
+NRL,Mirvetuximab soravtansine,,
+NRM,Alfa 1 antitripsina umana,,
+NRN,Alfa 1 antitripsina umana,,
+NRV,Bisoprololo/amlodipina,,
+NRX,Elafibranor,,
+NSA,Lanreotide,H01CB03,1 UNITA' 120 MG - USO PARENTERALE
+NSC,Lanreotide,H01CB03,1 UNITA' 60 MG - USO PARENTERALE
+NSD,Lanreotide,H01CB03,1 UNITA' 90 MG - USO PARENTERALE
+NSG,Iptacopan,,
+NSH,Fruquintinib,,
+NSI,Fruquintinib,,
+NSJ,Rimegepant,N02CD06,
+NSK,Rimegepant,N02CD06,
+NSM,Lazertinib,,
+NSN,Lazertinib,,
+NSO,Nadroparina,,
+NSP,Seladelpar,,
+NSQ,Crisantaspase,,
+NSR,Tirzepatide,,
+NSS,Tirzepatide,,
+NST,Cloramfenicolo,G01AA;G01AA05,
+NSV,Tiotepa,L01AC01,
+NSY,Lonafarnib,,
+NSZ,Lonafarnib,,
+NTA,Lantanio,,
+NTB,Lantanio,,
+NTC,Lantanio,,
+NTE,Rozanolixizumab,,
+NTF,Rozanolixizumab,,
+NTG,Rozanolixizumab,,
+NTH,Marstacimab,,
+NTI,Mesalazina,A07EC02,
+NTJ,Mesalazina,A07EC02,
+NTK,Niraparib/Abiraterone,,
+NTL,Niraparib/Abiraterone,,
+NTS,Ivacaftor,,
+NTT,Elexacaftor/Tezacaftor/Ivacaftor,,
+NTU,Elexacaftor/Tezacaftor/Ivacaftor,,
+NTV,Amivantamab,,
+NTW,Amivantamab,,
+NTY,Difelikefalin,,
+NUA,Lattitolo,A06AD12,
+NUB,Lattitolo,A06AD12,
+NUE,Aripiprazolo,N05AX12,
+NUF,Apomorfina,,
+NUG,Apomorfina,,
+NUH,Apomorfina,,
+NUI,Apomorfina,,
+NUJ,Apomorfina,,
+NUK,Apomorfina,,
+NUL,Sofosbuvir/velpatasvir,,
+NUN,Serplulimab,,
+NUO,Sacubitril/Valsartan,,
+NUP,Sacubitril/Valsartan,,
+NUQ,Desametasone,H02AB02,
+NUR,Desametasone,H02AB02,
+NUS,Desametasone,H02AB02,
+NUU,Aztreonam/avibactam,,
+NUV,Danicopan,,
+NUW,Danicopan,,
+NUX,Quizartinib,,
+NUY,Quizartinib,,
+NUZ,Rosuvastatina,C10AA07,60 UNITA' 20 MG - USO ORALE
+NVB,Rosuvastatina,C10AA07,60 UNITA' 40 MG - USO ORALE
+NVC,Cefepime/Enmetazobactam,,
+NVD,Apremilast,L04AA32,
+NVE,Apremilast,L04AA32,
+NVM,Idromorfone,,
+NVN,Idromorfone,,
+NVO,Idromorfone,,
+NVP,Idromorfone,,
+NVT,Adagrasib,,
+NVU,Mavacamten,,
+NVV,Mavacamten,,
+NVW,Mavacamten,,
+NVX,Mavacamten,,
+NVY,Erdafitinib,,
+NVZ,Erdafitinib,,
+NWA,Leuprorelina,,
+NWB,Leuprorelina,,
+NWC,Leuprorelina,,
+NWD,Leuprorelina,,
+NWE,Leuprorelina,,
+NWF,Leuprorelina,,
+NWG,Leuprorelina,,
+NWH,Leuprorelina,,
+NWJ,Erdafitinib,,
+NWK,Erdafitinib,,
+NWL,Erdafitinib,,
+NWS,Retifanlimab,,
+NWY,Fattore II/Fattore VII/Fattore IX/Fattore X della coagulazione/Proteina C,,
+NWZ,Exagamglogene autotemcel,,
+NXB,Levobunololo,S01ED03,
+NXD,Ceftriaxone,J01DD04,
+NXE,Atorvastatina,C10AA05,60 UNITA' 80 MG - USO ORALE
+NXJ,Sugammadex,V03AB35,
+NXK,Acoramidis,,
+NXL,Ezetimibe/Atorvastatina,,
+NXM,Ezetimibe/Atorvastatina,,
+NXN,Ezetimibe/Atorvastatina,,
+NXO,Sodio valproato,N03AG01,
+NXP,Bisoprololo/amlodipina,,
+NXQ,Bisoprololo/amlodipina,,
+NXR,Bisoprololo/amlodipina,,
+NXS,Efgartigimod alfa,,
+NXT,Oritavancina,,
+NXV,Pregabalin,N03AX16,
+NXW,Pregabalin,N03AX16,
+NXX,Pregabalin,N03AX16,
+NYA,Levodopa/carbidopa/entacapone,N04BA03,100 UNITA' 100 + 25 + 200 MG - USO ORALE
+NYB,Levodopa/carbidopa/entacapone,N04BA03,"100 UNITA' 125 + 31,25 + 200 MG - USO ORALE"
+NYC,Levodopa/carbidopa/entacapone,N04BA03,"100 UNITA' 150 + 37,5 + 200 MG - USO ORALE"
+NYD,Levodopa/carbidopa/entacapone,N04BA03,100 UNITA' 200 + 50 + 200 MG - USO ORALE
+NYE,Levodopa/carbidopa/entacapone,N04BA03,"100 UNITA' 50 + 12,5 + 200 MG - USO ORALE"
+NYF,Levodopa/carbidopa/entacapone,N04BA03,"100 UNITA' 75 + 18,75 + 200 MG - USO ORALE"
+NYG,Insulina icodec,,
+NYJ,Binimetinib,,
+NYK,Fentanil,N02AB03,
+NYL,Fentanil,N02AB03,
+NYM,Fentanil,N02AB03,
+NYN,Turoctocog Alfa Pegilato,,
+NYO,Tocilizumab,L04AC07,
+NYS,Efanesoctocog Alfa,,
+NYT,Efanesoctocog Alfa,,
+NYU,Efanesoctocog Alfa,,
+NYV,Efanesoctocog Alfa,,
+NYW,Efanesoctocog Alfa,,
+NZA,Levodropropizina,R05DB27,
+NZD,Immunoglobulina Umana Normale,J06BA02,
+NZF,Captopril,C09AA01,
+NZL,Omaveloxolone,,
+NZO,Sotatercept,,
+NZP,Sotatercept,,
+NZQ,Sotatercept,,
+NZR,Sotatercept,,
+NZS,Albendazolo,,
+NZX,Deutivacaftor/tezacaftor/vanzacaftor calcio,,
+NZY,Deutivacaftor/tezacaftor/vanzacaftor calcio,,
+NZZ,Pembrolizumab,L01FF02,
+O0A,Levomepromazina,,
+O0B,Levomepromazina,,
+O1A,Levosulpiride,N05AL07,
+O1B,Levosulpiride,N05AL07,
+O2A,Lincomicina,,
+O2B,Lincomicina,,
+O3A,Liotironina,H03AA02,
+O3C,Liotironina,,
+O3D,Liotironina,,
+O3E,Liotironina,,
+O4A,Liraglutide,A10BJ02,
+O8A,Lutropina alfa,G03GA07,
+O8B,Lutropina alfa,G03GA07,
+OAB,Ciclesonide,,
+OAC,Ciclesonide,,
+OAD,Ciclesonide,,
+OAE,Efanesoctocog Alfa,,
+OAH,Lanadelumab,B06AC05,
+OAN,Damoctocog alfa pegol,,
+OAU,Nebivololo + Amlodipina,C07FB12,28 UNITA' (5+10) MG - USO ORALE
+OAV,Nebivololo + Amlodipina,C07FB12,28 UNITA' (5+5) MG - USO ORALE
+OAW,Colecalciferolo,A11CC05,6 UNITA' 25.000UI - USO ORALE
+OBA,Mebendazolo,P02CA01,
+OBB,Mebendazolo,P02CA01,
+OBC,Mebendazolo,P02CA01,
+OBZ,Entrectinib,L01EX14,
+OCC,Medrossiprogesterone,L02AB02,
+OCD,Medrossiprogesterone,L02AB02,
+OCE,Medrossiprogesterone,L02AB02,
+OCF,Medrossiprogesterone,L02AB02,
+OCH,Medrossiprogesterone,L02AB02,
+OCI,Garadacimab,,
+OCM,Nivolumab,,
+OCP,Ceftazidima,J01DD02,
+OCR,Concizumab,,
+OCS,Carteololo,,
+OCU,Concizumab,,
+OCV,Concizumab,,
+OCW,Givinostat,,
+OCZ,Teicoplanina,J01XA02,
+ODA,Meflochina,P01BC02,
+ODP,Levodopa/Carbidopa,,
+ODT,Carteololo,,
+ODX,Rifaximina,A07AA11,
+ODY,Palopegteriparatide,,
+ODZ,Palopegteriparatide,,
+OEC,Melevodopa/carbidopa,,
+OED,Melevodopa/carbidopa,,
+OEE,Palopegteriparatide,,
+OEI,Donepezil/memantina,,
+OEJ,Donepezil/memantina,,
+OEK,Tislelizumab,,
+OEO,Ciltacabtagene autoleucel,,
+OET,Aciclovir,J05AB01,
+OEU,Poliesanide,,
+OFA,Melfalan,L01AA03,
+OFD,Spesolimab,,
+OFE,Nemolizumab,,
+OFF,Belzutifan,,
+OFG,Ferroso solfato,B03AA07,
+OFH,Omeprazolo,A02BC01,
+OFO,Calcipotriolo/betametasone,,
+OFP,Ruxolitinib,D11AH09,
+OFS,Fluoro 18F desossiglucosio,,
+OGA,Memantina,N06DX01,56 UNITA' 10 MG - USO ORALE
+OGB,Memantina,N06DX01,28 UNITA' 20 MG - USO ORALE
+OGC,Memantina,N06DX01,1 UNITA' 50 ML 10 MG/ML - USO ORALE
+OGG,Acalabrutinib,,
+OGH,Eplontersen,,
+OGJ,Apadamtasi alfa/cinaxadamtasi alfa,,
+OGK,Apadamtasi alfa/cinaxadamtasi alfa,,
+OHA,Menotropina,G03GA02,
+OHB,Menotropina,G03GA02,
+OHC,Menotropina,G03GA02,
+OIA,Sulfasalazina,,
+OJA,Mesna,V03AF01,
+ONA,Metildopa,,
+OOA,Metilfenidato,,
+OOB,Metilfenidato,N06BA04,
+OOC,Metilfenidato,,
+OOD,Metilfenidato,N06BA04,
+OOE,Metilfenidato,,
+OOF,Metilfenidato,,
+OOG,Metilfenidato,N06BA04,
+OOH,Metilfenidato,N06BA04,
+OOI,Metilfenidato,N06BA04,
+OPA,Metilnaltrexone,A06AH01,
+OQA,Metilprednisolone,H02AB04,20 UNITA' 16 MG - USO ORALE
+OQB,Metilprednisolone,H02AB04,
+OQF,Metilprednisolone,D07AC14,
+ORA,Metilprednisolone,H02AB04,
+OSA,Metilprednisolone,H02AB04,
+OSB,Metilprednisolone,H02AB04,
+OSD,Metilprednisolone,H02AB04,
+OSG,Metilprednisolone,H02AB04,
+OSI,Metilprednisolone,H02AB04,
+OTA,Metolazone,C03BA08,
+OTB,Metolazone,C03BA08,
+OUA,Metossipolietilenglicole-epoetina beta,,
+OUB,Metossipolietilenglicole-epoetina beta,,
+OUC,Metossipolietilenglicole-epoetina beta,B03XA03,
+OUD,Metossipolietilenglicole-epoetina beta,B03XA03,
+OUE,Metossipolietilenglicole-epoetina beta,,
+OUF,Metossipolietilenglicole-epoetina beta,,
+OUG,Metossipolietilenglicole-epoetina beta,,
+OUH,Metossipolietilenglicole-epoetina beta,,
+OUI,Metossipolietilenglicole-epoetina beta,B03XA03,
+OVA,Mianserina,N06AX03,
+OWB,Miconazolo,J02AB01,
+OXA,Miglustat,A16AX06,84 UNITA' 100 MG - USO ORALE
+OYA,Minociclina,,
+P0A,Misoprostolo,A02BB01,
+P1A,Mizolastina,R06AX25,
+P1B,Bupropione,N06AX12,30 UNITA' 150 MG RILASCIO MODIFICATO - USO ORALE
+P1C,Bupropione,N06AX12,30 UNITA' 300 MG RILASCIO MODIFICATO - USO ORALE
+P2A,Modafinil,,
+P5A,Mometasone,R03BA07,
+P5B,Mometasone,R01AD09,
+P6A,Montelukast,R03DC03,28 UNITA' 10 MG - USO ORALE
+P6B,Montelukast,R03DC03,28 UNITA' 4 MG - USO ORALE
+P6C,Montelukast,R03DC03,28 UNITA' 5 MG - USO ORALE
+P8A,Morfina solfato,N02AA01,16 UNITA' 100 MG - USO ORALE RILASCIO PROLUNGATO
+P8B,Morfina solfato,N02AA01,16 UNITA' 10 MG - USO ORALE RILASCIO PROLUNGATO
+P8C,Morfina solfato,N02AA01,
+P8D,Morfina solfato,N02AA01,
+P8E,Morfina solfato,N02AA01,
+P8F,Morfina solfato,N02AA01,16 UNITA' 30 MG - USO ORALE RILASCIO PROLUNGATO
+P8G,Morfina solfato,N02AA01,
+P8H,Morfina solfato,N02AA01,16 UNITA' 60 MG - USO ORALE RILASCIO PROLUNGATO
+P9A,Moxifloxacina,J01MA14,5 UNITA' 400 MG - USO ORALE
+PAA,Nebivololo + Idroclorotiazide,C07BB12,28 UNITA' (5+25) MG - USO ORALE
+PAB,Nebivololo + Idroclorotiazide,C07BB12,"28 UNITA' (5+12,5) MG - USO ORALE"
+PAZ,Crovalimab,,
+PDA,Netilmicina,J01GB07,
+PDB,Netilmicina,J01GB07,
+PDC,Netilmicina,J01GB07,
+PDD,Netilmicina,J01GB07,
+PEA,Niclosamide,,
+PGA,Nistatina,A07AA02,
+PHA,"Nonacog alfa (fattore IX di coagulazione, ricombinante)",,
+PHB,"Nonacog alfa (fattore IX di coagulazione, ricombinante)",,
+PHD,"Nonacog alfa (fattore IX di coagulazione, ricombinante)",,
+PHE,"Nonacog alfa (fattore IX di coagulazione, ricombinante)",,
+PKA,Lipidi di soia/Fosfolipidi di tuorlo d'uovo,,
+PLA,Olmesartan medoxomil,C09CA08,28 UNITA' 10 MG - USO ORALE
+PLB,Olmesartan medoxomil,C09CA08,28 UNITA' 20 MG - USO ORALE
+PLC,Olmesartan medoxomil,C09CA08,28 UNITA' 40 MG - USO ORALE
+PMA,Olmesartan medoxomil + Amlodipina,C09DB02,28 UNITA' (20+5) MG - USO ORALE
+PMB,Olmesartan medoxomil + Amlodipina,C09DB02,28 UNITA' (40+10) MG - USO ORALE
+PMC,Olmesartan medoxomil + Amlodipina,C09DB02,28 UNITA' (40+5) MG - USO ORALE
+PNA,Olmesartan medoxomil + Idroclorotiazide,C09DA08,"28 UNITA' 20+12,5 MG - USO ORALE"
+PNB,Olmesartan medoxomil + Idroclorotiazide,C09DA08,28 UNITA' 20+25 MG - USO ORALE
+PNC,Olmesartan medoxomil + Idroclorotiazide,C09DA08,"28 UNITA' 40+12,5 MG - USO ORALE"
+PND,Olmesartan medoxomil + Idroclorotiazide,C09DA08,28 UNITA' 40+25 MG - USO ORALE
+POC,Omega polienoici (esteri etilici di acidi grassi polinsaturi),C10AX06,20 UNITA' 1000 MG - USO ORALE
+PQA,Orfenadrina,,
+PRA,Oxacillina,,
+PTA,Oxatomide,D04AA,
+PTB,Oxatomide,D04AA,
+PUA,Ossicodone (oxicodone) cloridrato,N02AA05,28 UNITA' 10 MG - USO ORALE RILASCIO PROLUNGATO
+PUB,Ossicodone (oxicodone) cloridrato,N02AA05,28 UNITA' 20 MG - USO ORALE RILASCIO PROLUNGATO
+PUC,Ossicodone (oxicodone) cloridrato,N02AA05,28 UNITA' 40 MG - USO ORALE RILASCIO PROLUNGATO
+PUD,Ossicodone (oxicodone) cloridrato,N02AA05,28 UNITA' 5 MG - USO ORALE RILASCIO PROLUNGATO
+PUE,Ossicodone (oxicodone) cloridrato,N02AA05,28 UNITA' 80 MG - USO ORALE RILASCIO PROLUNGATO
+PVA,Ossicodone (oxicodone) cloridrato/naloxone cloridrato diidrato,N02AA55,28 UNITA' (10+5) MG - USO ORALE RILASCIO PROLUNGATO
+PVB,Ossicodone (oxicodone) cloridrato/naloxone cloridrato diidrato,N02AA55,28 UNITA' (20+10) MG - USO ORALE RILASCIO PROLUNGATO
+PVC,Ossicodone (oxicodone) cloridrato/naloxone cloridrato diidrato,N02AA55,28 UNITA' (40+20) MG - USO ORALE RILASCIO PROLUNGATO
+PVD,Ossicodone (oxicodone) cloridrato/naloxone cloridrato diidrato,N02AA55,"28 UNITA' (5+2,5) MG - USO ORALE RILASCIO PROLUNGATO"
+PWA,Ossicodone (oxicodone) cloridrato/paracetamolo,N02AJ17,28 UNITA' (10+325) MG - USO ORALE
+PWB,Ossicodone (oxicodone) cloridrato/paracetamolo,N02AJ17,28 UNITA' (20+325) MG - USO ORALE
+PWC,Ossicodone (oxicodone) cloridrato/paracetamolo,N02AJ17,28 UNITA' (5+325) MG - USO ORALE
+PZA,Paliperidone,N05AX13,28 UNITA' 3 MG - USO ORALE (RILASCIO PROLUNGATO)
+PZB,Paliperidone,N05AX13,28 UNITA' 6 MG - USO ORALE (RILASCIO PROLUNGATO)
+PZC,Paliperidone,N05AX13,28 UNITA' 9 MG - USO ORALE (RILASCIO PROLUNGATO)
+PZX,Nepafenac,S01BC10,
+Q0A,Pancrelipasi,A09AA02,
+Q1A,Paracalcitolo,H05BX02,28 UNITA' 1 MCG - USO ORALE
+Q1B,Paracalcitolo,H05BX02,28 UNITA' 2 MCG - USO ORALE
+Q1C,Paracalcitolo,H05BX02,5 UNITA' 5 MCG - USO PARENTERALE
+Q2A,Paracetamolo+Codeina fosfato,N02AJ06,16 UNITA' (500+30) MG - USO ORALE
+Q3A,Parnaparina,,
+Q3B,Parnaparina,,
+Q3C,Parnaparina,,
+Q3D,Parnaparina,,
+Q5A,Pegfilgrastim,L03AA13,
+Q7A,Pentamidina,,
+QAA,Periciazina,N05AC01,
+QAB,Periciazina,N05AC01,
+QBA,Perindopril + Amlodipina,C09BB04,30 UNITA' (8+10) MG - USO ORALE
+QBB,Perindopril + Amlodipina,C09BB04,30 UNITA' (8+5) MG - USO ORALE
+QBC,Perindopril + Amlodipina,C09BB04,30 UNITA' (4+10) MG - USO ORALE
+QBD,Perindopril + Amlodipina,C09BB04,30 UNITA' (4+5) MG - USO ORALE
+QCA,Pimozide,,
+QDA,Pindololo,,
+QEA,Pioglitazone,A10BG03,28 UNITA' 15 MG - USO ORALE
+QEB,Pioglitazone,A10BG03,28 UNITA' 30 MG - USO ORALE
+QEC,Pioglitazone,A10BG03,28 UNITA' 45 MG - USO ORALE
+QFA,Pioglitazone/glimepiride,,
+QFB,Pioglitazone/glimepiride,,
+QGA,Pioglitazone + Metformina,A10BD05,56 UNITA' (15+850) MG - USO ORALE
+QLA,Piridostigmina,,
+QLB,Piridostigmina,,
+QNA,Potassio canrenoato/butizide,,
+QOA,Potassio cloruro,B05XA01,
+QQA,Pralidoxima,V03AB04,
+QRA,Prasugrel,B01AC22,28 UNITA' 10 MG - USO ORALE
+QRB,Prasugrel,B01AC22,28 UNITA' 5 MG - USO ORALE
+QTA,Prednisone,H02AB07,
+QTB,Prednisone,H02AB07,10 UNITA' 25 MG - USO ORALE
+QTC,Prednisone,H02AB07,
+QTD,Prednisone,H02AB07,10 UNITA' 5 MG - USO ORALE
+QTE,Prednisone,H02AB07,20 UNITA' 5 MG - USO ORALE
+QTF,Prednisone,H02AB07,
+QUA,Pregabalin,N02BF02,14 UNITA' 150 MG - USO ORALE
+QUB,Pregabalin,N02BF02,56 UNITA' 150 MG - USO ORALE
+QUC,Pregabalin,N02BF02,14 UNITA' 25 MG - USO ORALE
+QUD,Pregabalin,N02BF02,56 UNITA' 300 MG - USO ORALE
+QUE,Pregabalin,N02BF02,14 UNITA' 75 MG - USO ORALE
+QUF,Pregabalin,N02BF02,56 UNITA' 75 MG - USO ORALE
+QVA,Primidone,,
+QYA,Prometazina,R06AD02,
+QYB,Prometazina,R06AD02,
+QZA,Propranololo,C07AA05,
+QZC,Propranololo,,
+R0A,Proteina del plasma umano antiangioedema,,
+R0B,Proteina del plasma umano antiangioedema,,
+R1A,Prulifloxacina,,
+R1B,Prulifloxacina,,
+R2A,Raloxifene,G03XC01,14 UNITA' 60 MG - USO ORALE
+R2B,Raloxifene,G03XC01,28 UNITA' 60 MG - USO ORALE
+R3A,Ramipril/piretanide,C09BA05,
+R4A,Ranolazina,C01EB18,60 UNITA' 375 MG - USO ORALE (RILASCIO PROLUNGATO)
+R4B,Ranolazina,C01EB18,60 UNITA' 500 MG - USO ORALE (RILASCIO PROLUNGATO)
+R4C,Ranolazina,C01EB18,60 UNITA' 750 MG - USO ORALE (RILASCIO PROLUNGATO)
+R5A,Rasagilina,N04BD02,28 UNITA' 1 MG - USO ORALE
+R6A,Reboxetina,N06AX18,
+R6B,Reboxetina,N06AX18,
+R8A,Rifabutina,J04AB04,
+R9B,Rifampicina/isoniazide,J04AM02,
+RAB,Busulfano,L01AB01,
+RAC,Prednisone,H02AB07,20 UNITA' 25 MG USO - ORALE
+RAD,Gemtuzumab ozogamicina,,
+RAE,Simoctocog Alfa,,
+RAF,Simoctocog Alfa,,
+RCA,Rivaroxaban,B01AF01,10 UNITA' 10 MG - USO ORALE
+RCB,Rivaroxaban,B01AF01,30 UNITA' 10 MG - USO ORALE
+RCD,Rivaroxaban,B01AF01,42 UNITA' 15 MG - USO ORALE
+RCE,Rivaroxaban,B01AF01,28 UNITA' 20 MG - USO ORALE
+RDA,Rivastigmina,N06DA03,"56 UNITA' 1,5 MG - USO ORALE"
+RDB,Rivastigmina,N06DA03,56 UNITA' 3 MG - USO ORALE
+RDC,Rivastigmina,N06DA03,"56 UNITA' 4,5 MG - USO ORALE"
+RDD,Rivastigmina,N06DA03,"30 UNITA' 4,6 MG/DIE - CEROTTI TRANSDERMICI"
+RDE,Rivastigmina,N06DA03,56 UNITA' 6 MG - USO ORALE
+RDF,Rivastigmina,N06DA03,"30 UNITA' 9,5 MG/DIE - CEROTTI TRANSDERMICI"
+RDG,Rivastigmina,N06DA03,"30 UNITA' 13,3 MG/DIE - CEROTTI TRANSDERMICI"
+REA,Rizatriptan,N02CC04,3 UNITA' 10 MG - USO ORALE
+REC,Rizatriptan,N02CC04,6 UNITA' 10 MG - USO ORALE
+REE,Rizatriptan,N02CC04,
+RFA,Roflumilast,,
+RFB,Roflumilast,,
+RGA,Rosuvastatina,C10AA07,28 UNITA' 10 MG - USO ORALE
+RGB,Rosuvastatina,C10AA07,28 UNITA' 20 MG - USO ORALE
+RGC,Rosuvastatina,C10AA07,28 UNITA' 40 MG - USO ORALE
+RGD,Rosuvastatina,C10AA07,28 UNITA' 5 MG - USO ORALE
+RGE,Rosuvastatina (sale di calcio) + Amlodipina,C10BX09,30 UNITA' 20 + 10 MG - USO ORALE
+RGF,Rosuvastatina (sale di calcio) + Amlodipina,C10BX09,30 UNITA' 20 + 5 MG - USO ORALE
+RGG,Rosuvastatina (sale di calcio) + Amlodipina,C10BX09,30 UNITA' 10 + 10 MG - USO ORALE
+RGH,Rosuvastatina (sale di calcio) + Amlodipina,C10BX09,30 UNITA' 10 + 5 MG - USO ORALE
+RHA,Rotigotina,N04BC09,28 UNITA' 2 MG/DIE - CEROTTI TRANSDERMICI
+RHC,Rotigotina,N04BC09,28 UNITA' 4 MG/DIE - CEROTTI TRANSDERMICI
+RHE,Rotigotina,N04BC09,28 UNITA' 6 MG/DIE - CEROTTI TRANSDERMICI
+RHG,Rotigotina,N04BC09,28 UNITA' 8 MG/DIE - CEROTTI TRANSDERMICI
+RJA,Roxitromicina,J01FA06,
+RJB,Roxitromicina,J01FA06,
+RKA,Rufinamide,,
+RKB,Rufinamide,,
+RKC,Rufinamide,,
+RLA,Rufloxacina,,
+RMA,Rupatadina,R06AX28,30 UNITA' 10 MG - USO ORALE
+RMB,Rupatadina,R06AX28,120 ML 1 MG/ML - USO ORALE
+RPA,Salmeterolo/fluticasone,R03AK06,120 DOSI 25 MCG+125 MCG - USO RESPIRATORIO
+RPB,Salmeterolo/fluticasone,R03AK06,120 DOSI 25 MCG+50 MCG - USO RESPIRATORIO
+RPC,Salmeterolo/fluticasone,R03AK06,60 DOSI 50 MCG+100 MCG - USO RESPIRATORIO
+RPD,Salmeterolo/fluticasone,R03AK06,120 DOSI 25 MCG+250 MCG - USO RESPIRATORIO
+RPE,Salmeterolo/fluticasone,R03AK06,60 DOSI 50 MCG+250 MCG - USO RESPIRATORIO
+RPF,Salmeterolo/Fluticasone,R03AK06,60 DOSI 50 MCG+500 MCG - USO RESPIRATORIO
+RPG,Salmeterolo/fluticasone,R03AK06,
+RPH,Salmeterolo/fluticasone,R03AK06,
+RQA,Sapropterina,A16AX07,120 UNITA' 100 MG - USO ORALE
+RQB,Sapropterina,A16AX07,30 UNITA' 100 MG - USO ORALE
+RRA,Saxagliptin,,
+RRB,Saxagliptin,,
+RSA,Selegilina,,
+RSB,Selegilina,N04BD01,50 UNITA' 5 MG - USO ORALE
+RTA,Sevelamer,V03AE02,"60 UNITA' 2,4 G - USO ORALE"
+RTB,Sevelamer,V03AE02,180 UNITA' 800 MG - USO ORALE
+RUA,Silodosina,G04CA04,30 UNITA' 4 MG - USO ORALE
+RUB,Silodosina,G04CA04,30 UNITA' 8 MG - USO ORALE
+RVA,Sirolimus,,
+RVB,Sirolimus,,
+RVC,Sirolimus,,
+RVD,Sirolimus,,
+RWA,Sitagliptin,A10BH01,28 UNITA' 100 MG - USO ORALE
+RWB,Sitagliptin,A10BH01,28 UNITA' 25 MG - USO ORALE
+RWC,Sitagliptin,A10BH01,28 UNITA' 50 MG - USO ORALE
+RXA,Sitagliptin + Metformina,A10BD07,56 UNITA' (50+1000) MG - USO ORALE
+RXB,Sitagliptin + Metformina,A10BD07,56 UNITA' (50+850) MG - USO ORALE
+RXC,Sitagliptin + Metformina,A10BD07,56 UNITA' (50+500) MG - USO ORALE (RILASCIO MODIFICATO)
+RXD,Sitagliptin + Metformina,A10BD07,56 UNITA' (100+1.000) MG - USO ORALE (RILASCIO MODIFICATO)
+RXE,Sitagliptin + Metformina,A10BD07,56 UNITA' (50+1.000) MG - USO ORALE (RILASCIO MODIFICATO)
+RZA,Sodio ferrigluconato,B03AB,
+S0A,Acido neridronico,,
+S1A,Sodio polistirensolfonato,V03AE01,
+S2A,Acido valproico/sodio valproato,N03AG01,
+S2B,Acido valproico/sodio valproato,N03AG01,
+S2C,Acido valproico/sodio valproato,N03AG01,
+S2D,Acido valproico/sodio valproato,N03AG01,
+S2F,Acido valproico/sodio valproato,N03AG01,
+S2H,Acido valproico/sodio valproato,N03AG01,
+S3A,Somatropina,H01AC01,
+S3B,Somatropina,H01AC01,
+S3C,Somatropina,H01AC01,
+S3D,Somatropina,H01AC01,
+S3E,Somatropina,H01AC01,
+S3G,Somatropina,H01AC01,
+S3H,Somatropina,H01AC01,
+S3I,Somatropina,H01AC01,
+S3J,Somatropina,H01AC01,
+S3L,Somatropina,H01AC01,
+S3M,Somatropina,H01AC01,
+S3N,Somatropina,H01AC01,
+S3O,Somatropina,H01AC01,
+S3Q,Somatropina,H01AC01,
+S3R,Somatropina,H01AC01,
+S3T,Somatropina,H01AC01,
+S3V,Somatropina,H01AC01,
+S3W,Somatropina,H01AC01,
+S3Y,Somatropina,H01AC01,
+S4A,Spironolattone,C03DA01,10 UNITA' 100 MG - USO ORALE
+S4B,Spironolattone,C03DA01,16 UNITA' 25 MG - USO ORALE
+S4C,Spironolattone,C03DA01,
+S5A,Spironolattone/idroclorotiazide,,
+S8A,Tadalafil,G04BE08,56 UNITA' 20 MG - USO ORALE
+S9A,Tafluprost,,
+SAA,Tapentadolo,N02AX06,30 UNITA' 100 MG - USO ORALE (RILASCIO PROLUNGATO)
+SAB,Tapentadolo,N02AX06,30 UNITA' 150 MG - USO ORALE (RILASCIO PROLUNGATO)
+SAC,Tapentadolo,N02AX06,30 UNITA' 200 MG - USO ORALE (RILASCIO PROLUNGATO)
+SAD,Tapentadolo,N02AX06,30 UNITA' 250 MG - USO ORALE (RILASCIO PROLUNGATO)
+SAE,Tapentadolo,N02AX06,30 UNITA' 50 MG - USO ORALE (RILASCIO PROLUNGATO)
+SAF,Tapentadolo,N02AX06,40 UNITA' 25 MG - USO ORALE (RILASCIO PROLUNGATO)
+SAG,Tapentadolo,N02AX06,
+SAI,Somatropina,H01AC01,
+SCA,Teicoplanina,J01XA02,1 UNITA' 200 MG - USO PARENTERALE E ORALE
+SEA,Telmisartan,C09CA07,28 UNITA' 20 MG - USO ORALE
+SEB,Telmisartan,C09CA07,28 UNITA' 40 MG - USO ORALE
+SEC,Telmisartan,C09CA07,28 UNITA' 80 MG - USO ORALE
+SFA,Telmisartan + Idroclorotiazide,C09DA07,"28 UNITA' (40+12,5) MG - USO ORALE"
+SFB,Telmisartan + Idroclorotiazide,C09DA07,"28 UNITA' (80+12,5) MG - USO ORALE"
+SFC,Telmisartan + Idroclorotiazide,C09DA07,28 UNITA' (80+25) MG - USO ORALE
+SHA,Teriparatide,H05AA02,1 UNITA' 20 MCG/80 MCL - USO PARENTERALE
+SIA,Testosterone,G03BA03,
+SKA,Tetrabenazina,N07XX06,112 UNITA' 25 MG - USO ORALE
+SLA,Limeciclina,,
+SMA,Tiagabina,,
+SMB,Tiagabina,,
+SMC,Tiagabina,,
+SNA,Tiamazolo,,
+SOA,Tiapride,N05AL03,
+SPA,Tibolone,G03CX01,"30 UNITA' 2,5 MG - USO ORALE"
+SQA,Ticagrelor,B01AC24,56 UNITA' 90 MG - USO ORALE
+SQB,Ticagrelor,B01AC24,56 UNITA' 60 MG - USO ORALE
+SRA,Bimatoprost + Timololo,S01ED51,"3 ML 0,3 MG/ML + 5 MG/ML - USO OFTALMICO SOLUZIONE"
+SRB,Bimatoprost + Timololo,S01ED51,"30 UNITA' 0,4 ML 300 MCG/ML + 5 MG/ML - USO OFTALMICO SOLUZIONE"
+SRC,Timololo/bimatoprost,S01ED51,
+SSA,Brimonidina + Timololo,S01ED51,5 ML 2 MG/ML + 5 MG/ML - USO OFTALMICO
+STA,Travoprost + Timololo,S01ED51,"2,5 ML 40 MCG/ML + 5 MG/ML - USO OFTALMICO SOLUZIONE"
+SUA,Tioguanina,,
+SVA,Tiotropio,R03BB04,30 UNITA' 10 MCG - USO RESPIRATORIO
+SVB,Tiotropio,R03BB04,
+SVC,Tiotropio/Olodaterolo,,
+SWA,Tolcapone,,
+SXA,Toremifene,L02BA02,
+SYA,Etoricoxib,M01AH05,5 UNITA' 120 MG - USO ORALE
+SYB,Etoricoxib,M01AH05,20 UNITA' 60 MG - USO ORALE
+SYC,Etoricoxib,M01AH05,20 UNITA' 90 MG - USO ORALE
+SZA,Trazodone,,
+SZB,Trazodone,,
+SZC,Trazodone,N06AX05,
+SZD,Trazodone,,
+SZF,Trazodone,,
+SZG,Trazodone,N06AX05,
+SZH,Trazodone,N06AX05,
+SZI,Trazodone,N06AX05,
+T0A,Tretinoina,D10AD01,
+T1A,Triesifenidile,N04AA01,
+T3B,Trimetoprim/sulfametoxazolo,J01EE01,
+T4C,Trimipramina,,
+T6A,Urofollitropina,G03GA04,
+T6B,Urofollitropina,G03GA04,
+T7A,Valganciclovir,J05AB14,60 UNITA' 450 MG - USO ORALE
+T7B,Valganciclovir,J05AB14,
+T8A,Valpromide,,
+T9A,Vancomicina,,
+TAA,Vigabatrin,,
+TAF,Tolvaptan,C03XA01,
+TAG,Tolvaptan,C03XA01,
+TBA,Vildagliptin,A10BH02,56 UNITA' 50 MG - USO ORALE
+TCA,Vildagliptin + Metformina,A10BD08,60 UNITA' (50+1000) MG -USO ORALE
+TCB,Vildagliptin + Metformina,A10BD08,60 UNITA' (50+850) MG -USO ORALE
+TDA,Warfarin,,
+TFA,Zidovudina,,
+TGA,Ziprasidone,N05AE04,
+TGB,Ziprasidone,N05AE04,
+TGC,Ziprasidone,N05AE04,
+THA,Zofenopril + Idroclorotiazide,C09BA15,"28 UNITA' (30+12,5) MG - USO ORALE"
+TIA,Zonisamide,N03AX15,56 UNITA' 100 MG - USO ORALE
+TIB,Zonisamide,N03AX15,14 UNITA' 25 MG - USO ORALE
+TIC,Zonisamide,N03AX15,28 UNITA' 50 MG - USO ORALE
+TJA,Zuclopentixolo,,
+TMA,Nitisinone,A16AX04,60 UNITA' 2 MG - USO ORALE
+TMB,Nitisinone,A16AX04,60 UNITA' 5 MG - USO ORALE
+TMC,Nitisinone,A16AX04,60 UNITA' 10 MG - USO ORALE
+TNA,Corifollitropina Alfa,,
+TNB,Corifollitropina Alfa,,
+TOA,Mercaptopurina,L01BB02,
+TRA,Dabigatran,B01AE07,10 UNITA' 110 MG - USO ORALE
+TRB,Dabigatran,B01AE07,10 UNITA' 75 MG - USO ORALE
+TRC,Dabigatran,B01AE07,30 UNITA' 110 MG - USO ORALE
+TRD,Dabigatran,B01AE07,30 UNITA' 75 MG - USO ORALE
+TRE,Dabigatran,B01AE07,60 UNITA' 110 MG - USO ORALE
+TRF,Dabigatran,B01AE07,60 UNITA' 150 MG - USO ORALE
+TRH,Fluticasone/Vilanterolo,R03AK10,
+TRI,Fluticasone/Vilanterolo,R03AK10,
+TSA,Fludarabina,L01BB05,
+TTA,Bexarotene,L01XF03,
+TUA,Glatiramer,L03AX13,28 UNITA' 20 MG/ML USO PARENTERALE
+TUB,Glatiramer,L03AX13,12 UNITA' 40 MG/ML USO PARENTERALE
+TXA,Glicopirronio,R03BB06,30 UNITA' 44 MCG - USO RESPIRATORIO
+TZA,Lidocaina,N01BB02,
+TZB,Lidocaina,N01BB02,
+UAA,Metformina/Linagliptin,,
+UAB,Metformina/Linagliptin,,
+UBA,Aclidinio,,
+UCA,Bosutinib,L01EA04,
+UCB,Bosutinib,L01EA04,
+UVA,Delta-9-Tetraidrocannabinolo/Cannabidiolo,,
+UWA,Pirfenidone,L04AX05,
+UWB,Pirfenidone,L04AX05,
+UWC,Pirfenidone,L04AX05,
+UZA,Vandetanib,,
+UZB,Vandetanib,,
+UZC,Zidovudina,,
+UZD,Abrocitinib,D11AH08,
+UZH,Tralokinumab,,
+UZL,Tabelecleucel,,
+UZM,Delgocitinib,,

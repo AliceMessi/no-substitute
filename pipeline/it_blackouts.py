@@ -63,11 +63,13 @@ def main():
                     hit[s[:4]][b].add(g)
             if kind in ("blackout", "partial", "sole_source_out"):
                 flags = Counter(short[s][a]["equivalent"].strip().lower()[:2] for a in onlist)
+                permanent = sum(1 for a in onlist if "definitiv" in short[s][a]["reason"].lower())
                 day_rows.append({
                     "snapshot": s, "group": g, "state": kind, "list_date": ld, "approx_list": int(approx),
                     "members": len(aics), "on_list": len(onlist), "holders": len(holders),
                     "substance": members[0]["substance"], "atc": members[0]["atc"], "reference": members[0]["reference"],
                     "flag_si": flags.get("sì", 0) + flags.get("si", 0), "flag_no": flags.get("no", 0),
+                    "permanent": permanent,
                 })
 
     with open(out + "it_group_days.csv", "w", newline="", encoding="utf-8") as f:
@@ -103,6 +105,9 @@ def main():
             "snapshots": len(run), "days": (d(last["snapshot"]) - d(first["snapshot"])).days + 1,
             "rows_flag_si": sum(r["flag_si"] for r in run), "rows_flag_no": sum(r["flag_no"] for r in run),
             "approx_list": max(r["approx_list"] for r in run),
+            # all_permanent = every pack withdrawn for good: a market exit, not a shortage.
+            "composition": ("all_permanent" if first["permanent"] == first["on_list"]
+                            else "some_permanent" if first["permanent"] else "all_temporary"),
         })
     ep_rows.sort(key=lambda r: -r["days"])
     with open(out + "it_episodes.csv", "w", newline="", encoding="utf-8") as f:
@@ -119,16 +124,19 @@ def main():
                 w.writerow([y, b, n, h, f"{h / n:.4f}" if n else ""])
 
     print(f"snapshots {len(snaps)} ({snaps[0]}..{snaps[-1]}), lists {len(list_dates)}")
-    print(f"blackout episodes {len(ep_rows)}, groups {len(by_group)}")
+    real = [r for r in ep_rows if r["composition"] != "all_permanent"]
+    print(f"blackout episodes {len(ep_rows)} ({len(real)} excluding market exits), groups {len({r['group'] for r in real})}")
+    print(f"  >=30 days: {sum(1 for r in real if r['days'] >= 30)}, >=90 days: {sum(1 for r in real if r['days'] >= 90)}, "
+          f"composition: {dict(Counter(r['composition'] for r in ep_rows))}")
     tot = Counter(); totn = Counter()
     for y in exposure:
         for b in exposure[y]:
             tot[b] += len(hit[y][b]); totn[b] += len(exposure[y][b])
     for b in ["2", "3-4", "5+"]:
         print(f"  holders {b:>3}: group-years with a blackout {tot[b]}/{totn[b]} = {tot[b] / max(totn[b], 1):.2%}")
-    si = sum(r["rows_flag_si"] for r in ep_rows); no = sum(r["rows_flag_no"] for r in ep_rows)
+    si = sum(r["rows_flag_si"] for r in real); no = sum(r["rows_flag_no"] for r in real)
     print(f"  shortage rows inside blackouts flagged 'Equivalente: Sì' {si} vs 'No' {no}")
-    for r in ep_rows[:12]:
+    for r in real[:12]:
         print(f"  {r['substance'][:28]:28} {r['atc']:8} members={r['members']} holders={r['holders']} "
               f"{r['first_snapshot']}..{r['last_snapshot']} {r['days']}d ({r['snapshots']} snaps) approx={r['approx_list']}")
 

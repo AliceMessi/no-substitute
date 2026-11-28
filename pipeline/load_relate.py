@@ -1,0 +1,116 @@
+"""Load the graph tables into a Relate store (embedded Python API).
+
+Usage: python -I pipeline/load_relate.py data/it/ data/italy.rl
+
+Graph (country = "IT"):
+  (:Pack {aic, name, form, class, country})-[:HELD_BY]->(:Holder {name})
+  (:Pack)-[:IN_ATC]->(:ATC {code, level})-[:PARENT]->(:ATC)
+  (:Pack)-[:MEMBER_OF {from, to}]->(:Group {code, reference, country})
+  (:Group)-[:OF_SUBSTANCE]->(:Substance {name}), (:Group)-[:IN_ATC]->(:ATC)
+  (:Pack)-[:HAD_SHORTAGE]->(:Shortage {first, last, snapshots, declaredStart, reason, flag, importAdvice, advice})
+  (:Group)-[:HAD_BLACKOUT]->(:Blackout {first, last, endedBy, days, snapshots, composition, flagSi, flagNo})
+  (:Snapshot {date, country})  -- publication dates, to read "consecutive"
+"""
+import csv
+import sys
+import time
+from pathlib import Path
+
+import relate
+
+BATCH = 2000
+
+
+def atc_levels(code):
+    """N03AF01 -> [N, N03, N03A, N03AF, N03AF01] (WHO ATC levels 1-5)."""
+    code = (code or "").strip().upper()
+    cuts = [1, 3, 4, 5, 7]
+    return [code[:c] for c in cuts if len(code) >= c]
+
+
+def batches(rows, n=BATCH):
+    for i in range(0, len(rows), n):
+        yield rows[i:i + n]
+
+
+def run(db, query, rows, label):
+    t = time.time()
+    for b in batches(rows):
+        db.execute(query, {"rows": b})
+    print(f"  {label}: {len(rows)} rows in {time.time() - t:.1f}s", flush=True)
+
+
+def main():
+    src, store = Path(sys.argv[1]), sys.argv[2]
+    country = "IT"
+    for p in [Path(store)]:
+        if p.exists():
+            raise SystemExit(f"{store} exists; delete it first (loads are not incremental)")
+    db = relate.connect(store)
+    for q in [
+        "CREATE CONSTRAINT pack_key IF NOT EXISTS FOR (p:Pack) REQUIRE (p.country, p.aic) IS UNIQUE",
+        "CREATE INDEX group_code IF NOT EXISTS FOR (g:Group) ON (g.code)",
+        "CREATE INDEX atc_code IF NOT EXISTS FOR (a:ATC) ON (a.code)",
+        "CREATE INDEX holder_name IF NOT EXISTS FOR (h:Holder) ON (h.name)",
+        "CREATE INDEX substance_name IF NOT EXISTS FOR (s:Substance) ON (s.name)",
+    ]:
+        try:
+            db.execute(q)
+        except relate.Error as e:  # older dialect variants: keep going, indexes are an optimisation
+            print("  schema:", e)
+
+    read = lambda name: list(csv.DictReader(open(src / name, encoding="utf-8")))
+    packs, groups = read("packs.csv"), read("groups.csv")
+
+    atc = {}
+    for r in packs + groups:
+        lv = atc_levels(r["atc"])
+        for i, c in enumerate(lv):
+            atc[c] = lv[i - 1] if i else None
+    run(db, "UNWIND $rows AS r MERGE (a:ATC {code: r.code}) SET a.level = r.level",
+        [{"code": c, "level": len(atc_levels(c))} for c in atc], "atc")
+    run(db, "UNWIND $rows AS r MATCH (a:ATC {code: r.code}), (p:ATC {code: r.parent}) MERGE (a)-[:PARENT]->(p)",
+        [{"code": c, "parent": p} for c, p in atc.items() if p], "atc parents")
+
+    run(db, """UNWIND $rows AS r
+               MERGE (p:Pack {country: $c, aic: r.aic})
+               SET p.name = r.name, p.form = r.form, p.class = r.class, p.substance = r.substance
+               MERGE (h:Holder {name: r.holder}) MERGE (p)-[:HELD_BY]->(h)""".replace("$c", f"'{country}'"),
+        [r for r in packs if r["holder"]], "packs + holders")
+    run(db, "UNWIND $rows AS r MATCH (p:Pack {country: 'IT', aic: r.aic}), (a:ATC {code: r.atc}) MERGE (p)-[:IN_ATC]->(a)",
+        [{"aic": r["aic"], "atc": r["atc"].strip().upper()} for r in packs if r["atc"].strip()], "pack atc")
+
+    run(db, """UNWIND $rows AS r
+               MERGE (g:Group {country: 'IT', code: r.group}) SET g.reference = r.reference, g.substance = r.substance
+               MERGE (s:Substance {name: r.substance}) MERGE (g)-[:OF_SUBSTANCE]->(s)""", groups, "groups")
+    run(db, "UNWIND $rows AS r MATCH (g:Group {country: 'IT', code: r.group}), (a:ATC {code: r.atc}) MERGE (g)-[:IN_ATC]->(a)",
+        [{"group": r["group"], "atc": r["atc"].strip().upper()} for r in groups if r["atc"].strip()], "group atc")
+    run(db, """UNWIND $rows AS r
+               MATCH (p:Pack {country: 'IT', aic: r.aic}), (g:Group {country: 'IT', code: r.group})
+               MERGE (p)-[m:MEMBER_OF]->(g) SET m.from = date(r.from), m.to = date(r.to)""",
+        read("memberships.csv"), "memberships")
+
+    run(db, """UNWIND $rows AS r
+               MATCH (p:Pack {country: 'IT', aic: r.aic})
+               CREATE (p)-[:HAD_SHORTAGE]->(:Shortage {first: date(r.first_snapshot), last: date(r.last_snapshot),
+                 snapshots: toInteger(r.snapshots), declaredStart: CASE r.declared_start WHEN '' THEN null ELSE date(r.declared_start) END,
+                 reason: r.reason, flag: r.equivalent_flag, importAdvice: r.import_advice = '1', advice: r.advice})""",
+        read("shortages.csv"), "shortages")
+
+    run(db, """UNWIND $rows AS r
+               MATCH (g:Group {country: 'IT', code: r.group})
+               CREATE (g)-[:HAD_BLACKOUT]->(:Blackout {first: date(r.first_snapshot), last: date(r.last_snapshot),
+                 endedBy: CASE r.ended_by WHEN '' THEN null ELSE date(r.ended_by) END, days: toInteger(r.days),
+                 snapshots: toInteger(r.snapshots), composition: r.composition, members: toInteger(r.members),
+                 holders: toInteger(r.holders), flagSi: toInteger(r.rows_flag_si), flagNo: toInteger(r.rows_flag_no),
+                 approxList: r.approx_list = '1'})""",
+        read("blackouts.csv"), "blackouts")
+    run(db, "UNWIND $rows AS r CREATE (:Snapshot {country: 'IT', date: date(r.snapshot)})", read("snapshots.csv"), "snapshots")
+
+    for row in db.execute("MATCH (n) RETURN labels(n)[0] AS label, count(*) AS n ORDER BY label"):
+        print(f"  {row['label']}: {row['n']}")
+    db.close()
+
+
+if __name__ == "__main__":
+    main()
