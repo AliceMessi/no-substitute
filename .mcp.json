@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "no-substitute": {
+      "command": "relate",
+      "args": ["serve", "-d", "./data/shortages.rl", "--mcp", "stdio", "--read-only"],
+      "env": { "DO_NOT_TRACK": "1" }
+    }
+  }
+}

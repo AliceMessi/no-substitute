@@ -12,7 +12,7 @@ const { chromium } = require(path.resolve(__dirname, "../../../../node_modules/p
   await p.goto(url, { waitUntil: "load", timeout: 90000 });
   await p.waitForSelector("#app:not([hidden])", { timeout: 120000 }).catch(() => logs.push("app never became visible"));
   if (click) { await p.click(click).catch((e) => logs.push("click failed: " + e.message)); }
-  await p.waitForTimeout(2500);
+  await p.waitForTimeout(+(process.env.WAIT_MS || 2500));
   await p.screenshot({ path: out, fullPage: true });
   console.log(await p.evaluate(() => document.querySelector("#engine")?.textContent || ""));
   for (const l of logs.filter((l) => !l.startsWith("debug"))) console.log(l);

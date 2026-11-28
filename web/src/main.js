@@ -36,12 +36,16 @@ const state = { country: "IT", tab: "check", aic: null, date: null, snapshots: {
 async function onReady(m) {
   $("#engine").textContent = `Relate 1.3.0 (WebAssembly) in a web worker · ${m.info.storage === "opfs" ? "graph kept in this browser's private storage (OPFS)" : "graph in memory"}` +
     ` · ${m.counts.map((c) => `${c.n.toLocaleString("en")} ${c.label}`).join(", ")} · ready in ${(m.ms / 1000).toFixed(1)} s · nothing leaves this tab.`;
-  for (const c of ["IT", "US"]) await initCountry(c);
+  await initCountry("IT");
+  // US loads on first use; if this browser already stored it, it is there already.
+  const have = await q("MATCH (s:Snapshot {country: 'US'}) RETURN count(s) AS n");
+  if (have[0].n) await initCountry("US");
   $("#boot").hidden = true;
   $("#app").hidden = false;
   bind();
   readHash();
   await render();
+  if (state.pendingUS && !state.snapshots.US) $('[data-country="US"]').click();
 }
 
 async function initCountry(c) {
@@ -53,16 +57,24 @@ async function initCountry(c) {
 
 function bind() {
   for (const t of document.querySelectorAll('[role="tab"]')) t.addEventListener("click", () => { state.tab = t.dataset.tab; render(); });
-  for (const b of document.querySelectorAll("[data-country]")) b.addEventListener("click", () => {
-    if (b.disabled) return;
-    state.country = b.dataset.country; state.aic = null; render();
+  for (const b of document.querySelectorAll("[data-country]")) b.addEventListener("click", async () => {
+    const c = b.dataset.country;
+    if (!state.snapshots[c]) {
+      b.disabled = true;
+      const label = b.textContent;
+      b.textContent = "Loading US graph…";
+      await call("loadCountry", { country: c });
+      await initCountry(c);
+      b.textContent = label;
+      b.disabled = false;
+    }
+    state.country = c; state.aic = null; state.query = ""; render();
   });
-  $('[data-country="US"]').disabled = !state.snapshots.US;
-  $('[data-country="US"]').title = state.snapshots.US ? "" : "US data: coming next";
 }
 
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get("c") === "US") state.pendingUS = true;
   if (h.get("c") && state.snapshots[h.get("c")]) state.country = h.get("c");
   if (h.get("tab")) state.tab = h.get("tab");
   if (h.get("aic")) state.aic = h.get("aic");
