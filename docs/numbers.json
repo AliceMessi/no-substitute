@@ -1,0 +1,221 @@
+{
+  "IT": {
+    "headline": {
+      "episodes": 124,
+      "groups": 83,
+      "flagSi": 10607,
+      "flagNo": 300,
+      "longest": 834,
+      "over90": 46,
+      "snapshots": 655,
+      "since": "2018-01-17",
+      "until": "2026-11-27",
+      "flagSiPct": 97.2
+    },
+    "holderGradient": {
+      "years": [
+        2022,
+        2025
+      ],
+      "1": {
+        "groupYears": 19,
+        "withBlackout": 0,
+        "pct": 0.0
+      },
+      "2": {
+        "groupYears": 744,
+        "withBlackout": 53,
+        "pct": 7.12
+      },
+      "3-4": {
+        "groupYears": 838,
+        "withBlackout": 31,
+        "pct": 3.7
+      },
+      "5+": {
+        "groupYears": 2196,
+        "withBlackout": 19,
+        "pct": 0.87
+      }
+    },
+    "longest": [
+      {
+        "substance": "Eparina calcica",
+        "days": 834,
+        "first": "2022-03-04"
+      },
+      {
+        "substance": "Carbamazepina",
+        "days": 796,
+        "first": "2023-10-27"
+      },
+      {
+        "substance": "Carbamazepina",
+        "days": 796,
+        "first": "2023-10-27"
+      }
+    ]
+  },
+  "US": {
+    "headline": {
+      "episodes": 32,
+      "groups": 23,
+      "flagSi": 0,
+      "flagNo": 0,
+      "longest": 136,
+      "over90": 5,
+      "snapshots": 78,
+      "since": "2024-05-07",
+      "until": "2026-11-28",
+      "flagSiPct": null
+    },
+    "holderGradient": {
+      "years": [
+        2024,
+        2026
+      ],
+      "1": {
+        "groupYears": 165,
+        "withBlackout": 11,
+        "pct": 6.67
+      },
+      "2": {
+        "groupYears": 2752,
+        "withBlackout": 15,
+        "pct": 0.55
+      },
+      "3-4": {
+        "groupYears": 2965,
+        "withBlackout": 7,
+        "pct": 0.24
+      },
+      "5+": {
+        "groupYears": 4418,
+        "withBlackout": 0,
+        "pct": 0.0
+      }
+    },
+    "longest": [
+      {
+        "substance": "DEXTROSE MONOHYDRATE",
+        "days": 136,
+        "first": "2024-11-02"
+      },
+      {
+        "substance": "CLINDAMYCIN PHOSPHATE",
+        "days": 126,
+        "first": "2026-03-16"
+      },
+      {
+        "substance": "EPINEPHRINE + LIDOCAINE HYDROCHLORIDE",
+        "days": 126,
+        "first": "2026-03-16"
+      }
+    ]
+  },
+  "nodes": {
+    "ATC": 3121,
+    "Blackout": 160,
+    "Group": 11711,
+    "Holder": 2667,
+    "Pack": 44088,
+    "Shortage": 23190,
+    "Snapshot": 733,
+    "Substance": 3923
+  },
+  "holdout": {
+    "2022": {
+      "split": "development",
+      "groups": 729,
+      "positives": 8,
+      "size": {
+        "auc": 0.734,
+        "precision@25": 0.0,
+        "auc_new_only": 0.706,
+        "precision@25_new_only": 0.0
+      },
+      "holders": {
+        "auc": 0.717,
+        "precision@25": 0.0,
+        "auc_new_only": 0.688,
+        "precision@25_new_only": 0.0
+      },
+      "graph": {
+        "auc": 0.91,
+        "precision@25": 0.2,
+        "auc_new_only": 0.898,
+        "precision@25_new_only": 0.16
+      }
+    },
+    "2023": {
+      "split": "development",
+      "groups": 853,
+      "positives": 31,
+      "size": {
+        "auc": 0.772,
+        "precision@25": 0.04,
+        "auc_new_only": 0.771,
+        "precision@25_new_only": 0.04
+      },
+      "holders": {
+        "auc": 0.757,
+        "precision@25": 0.04,
+        "auc_new_only": 0.757,
+        "precision@25_new_only": 0.04
+      },
+      "graph": {
+        "auc": 0.818,
+        "precision@25": 0.36,
+        "auc_new_only": 0.791,
+        "precision@25_new_only": 0.2
+      }
+    },
+    "2024": {
+      "split": "hold-out",
+      "groups": 940,
+      "positives": 28,
+      "size": {
+        "auc": 0.791,
+        "precision@25": 0.04,
+        "auc_new_only": 0.803,
+        "precision@25_new_only": 0.04
+      },
+      "holders": {
+        "auc": 0.786,
+        "precision@25": 0.04,
+        "auc_new_only": 0.802,
+        "precision@25_new_only": 0.04
+      },
+      "graph": {
+        "auc": 0.908,
+        "precision@25": 0.64,
+        "auc_new_only": 0.839,
+        "precision@25_new_only": 0.16
+      }
+    },
+    "2025": {
+      "split": "hold-out",
+      "groups": 972,
+      "positives": 30,
+      "size": {
+        "auc": 0.783,
+        "precision@25": 0.08,
+        "auc_new_only": 0.717,
+        "precision@25_new_only": 0.04
+      },
+      "holders": {
+        "auc": 0.772,
+        "precision@25": 0.08,
+        "auc_new_only": 0.707,
+        "precision@25_new_only": 0.04
+      },
+      "graph": {
+        "auc": 0.847,
+        "precision@25": 0.6,
+        "auc_new_only": 0.745,
+        "precision@25_new_only": 0.16
+      }
+    }
+  },
+  "forecastSha256": "931c71ea3e94a4e17f4ac1818b31e17107e41a0ffd26667fcef5f9fa1705b7d5"
+}
