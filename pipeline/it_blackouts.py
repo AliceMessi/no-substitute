@@ -18,6 +18,11 @@ from collections import Counter, defaultdict
 from datetime import date
 
 
+# Two snapshots further apart than this never count as consecutive: an episode
+# is not stretched across a hole in the archive (e.g. Jan-Aug 2026).
+MAX_GAP = 35
+
+
 def d(s):
     return date.fromisoformat(s)
 
@@ -88,7 +93,7 @@ def main():
         rows.sort(key=lambda r: r["snapshot"])
         run = [rows[0]]
         for r in rows[1:]:
-            if idx[r["snapshot"]] == idx[run[-1]["snapshot"]] + 1:
+            if idx[r["snapshot"]] == idx[run[-1]["snapshot"]] + 1 and (d(r["snapshot"]) - d(run[-1]["snapshot"])).days <= MAX_GAP:
                 run.append(r)
             else:
                 episodes.append(run)

@@ -36,7 +36,7 @@ const state = { country: "IT", tab: "check", aic: null, date: null, snapshots: {
 async function onReady(m) {
   $("#engine").textContent = `Relate 1.3.0 (WebAssembly) in a web worker · ${m.info.storage === "opfs" ? "graph kept in this browser's private storage (OPFS)" : "graph in memory"}` +
     ` · ${m.counts.map((c) => `${c.n.toLocaleString("en")} ${c.label}`).join(", ")} · ready in ${(m.ms / 1000).toFixed(1)} s · nothing leaves this tab.`;
-  for (const c of ["IT"]) await initCountry(c);
+  for (const c of ["IT", "US"]) await initCountry(c);
   $("#boot").hidden = true;
   $("#app").hidden = false;
   bind();

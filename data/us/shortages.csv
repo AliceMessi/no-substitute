@@ -1,0 +1,1414 @@
+aic,first_snapshot,last_snapshot,snapshots,declared_start,reason,equivalent_flag,import_advice,advice
+ANDA020512|G38a28e3bf0,2024-11-02,2024-12-01,3,2020-12-08,Delay in shipping of the drug,,0,Recovery November 2024
+ANDA020512|G38a28e3bf0,2025-02-26,2025-03-17,2,2020-12-08,Demand increase for the drug,,0,Recovery March 2025
+ANDA040075|G46500196ab,2024-07-16,2024-07-18,2,2020-11-09,Other,,0,Restock projected Early-August 2024
+ANDA040078|G259bc08c3b,2024-05-07,2024-05-15,2,2012-02-22,Demand increase for the drug,,0,Next Delivery: March 2024; Estimated Recovery: June 2024
+ANDA040078|G259bc08c3b,2025-01-08,2025-01-17,2,2012-02-22,Other,,0,Next Delivery: January 2025; Estimated Recovery: March 2025
+ANDA040081|Gf0530ef8d6,2026-01-14,2026-11-28,52,2026-01-05,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA040273|G90b9fdc0d6,2024-05-07,2024-11-02,8,2021-05-17,Demand increase for the drug,,0,Additional lots will be available in the September - October 2024 timeframe. Product will be made available as it is released.
+ANDA040273|Gc9cea1761f,2024-05-07,2024-11-02,8,2021-05-17,Demand increase for the drug,,0,Additional lots will be available in the September - October 2024 timeframe. Product will be made available as it is released.
+ANDA040286|G73631e7630,2024-05-07,2025-01-08,11,2012-01-01,Demand increase for the drug,,0,Backordered. Next release December 2024; Check wholesalers for inventory
+ANDA040302|G259bc08c3b,2024-07-16,2024-11-02,4,2012-02-22,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: November 2024; Estimated Recovery: March 2025
+ANDA040302|G259bc08c3b,2026-02-24,2026-07-19,21,2012-02-22,Other,,0,Limited Supply Available. Next Delivery: August 2026; Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA040302|G259bc08c3b,2026-10-23,2026-10-26,3,2012-02-22,Other,,0,Limited Supply Available. Next Delivery: January 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA040302|G4ffea43559,2025-12-09,2026-03-02,8,2012-02-22,Other,,0,Next Delivery: February 2026; Estimated Recovery: March 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA040330|G051388f218,2025-12-09,2026-10-26,51,2025-11-03,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA040330|G60caaf4142,2025-12-09,2026-10-26,51,2025-11-03,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA040330|G8a272a1e26,2025-12-09,2026-10-26,51,2025-11-03,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA040330|Gb84c652cbe,2025-12-09,2026-10-26,51,2025-11-03,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA040335|G0dd1d5c313,2024-05-07,2024-05-15,2,2012-01-01,Demand increase for the drug,,0,Additional lots are scheduled for manufacturing and will be available in the March - April 2024 timeframe. Product will be made available as it is released.
+ANDA040335|G0dd1d5c313,2025-01-08,2025-01-17,2,2012-01-01,Demand increase for the drug,,0,Additional lots will be available in the December 2024 timeframe. Product will be made available as it is released.
+ANDA040335|G0dd1d5c313,2025-06-08,2025-07-03,3,2012-01-01,Demand increase for the drug,,0,Additional lots will be available in the May 2025 timeframe. Product will be made available as it is released.
+ANDA040422|G4700fb329b,2024-12-01,2024-12-01,1,2022-10-12,Demand increase for the drug,,0,December 2024
+ANDA040422|G4700fb329b,2026-01-20,2026-02-12,3,2022-10-12,Other,,0,Limited Availability
+ANDA040422|Gca1c7f201a,2024-12-01,2024-12-01,1,2022-10-12,Demand increase for the drug,,0,January 2025
+ANDA040422|Ged60755f10,2025-02-26,2025-03-18,3,2022-10-12,Other,,0,Other
+ANDA040439|G4700fb329b,2024-07-16,2024-11-02,4,2022-10-12,Shortage of an active ingredient,,0,Intermittent backorders through October 2024
+ANDA040439|G4700fb329b,2025-01-17,2025-02-26,7,2022-10-12,Regulatory delay,,0,Estimated recovery: 2 weeks
+ANDA040439|G4700fb329b,2025-06-08,2025-07-03,3,2022-10-12,Regulatory delay,,0,Intermittent backorders expected through 2Q 2025
+ANDA040439|G4700fb329b,2025-12-09,2026-07-13,26,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: end of June 2026
+ANDA040439|G4700fb329b,2026-11-15,2026-11-28,3,2022-10-12,Other,,0,Estimated recovery: 1Q 2027
+ANDA040439|Gca1c7f201a,2024-09-29,2024-11-02,2,2022-10-12,Other,,0,Intermittent backorders through October 2024
+ANDA040439|Gca1c7f201a,2025-06-08,2025-07-03,3,2022-10-12,Regulatory delay,,0,Intermittent backorders expected through 2Q 2025
+ANDA040439|Gca1c7f201a,2026-02-12,2026-05-04,11,2022-10-12,Shortage of an active ingredient,,0,Intermittent backorders in 1Q2026 and 2Q2026
+ANDA040439|Gca1c7f201a,2026-05-25,2026-05-25,1,2022-10-12,Shortage of an active ingredient,,0,Intermittent backorders in 1Q2026 and 2Q2026
+ANDA040439|Gca1c7f201a,2026-11-15,2026-11-28,3,2022-10-12,Other,,0,Estimated recovery: 1Q 2027
+ANDA040439|Ge86e4d9769,2025-01-17,2025-02-26,7,2022-10-12,Regulatory delay,,0,Estimated recovery: 3 weeks
+ANDA040439|Ge86e4d9769,2025-06-08,2025-06-08,1,2022-10-12,Regulatory delay,,0,Intermittent backorders expected through 2Q 2025
+ANDA040439|Ge86e4d9769,2026-11-15,2026-11-28,3,2022-10-12,Other,,0,Estimated recovery: 1Q 2027
+ANDA040439|Ged60755f10,2024-09-29,2024-11-02,2,2022-10-12,Other,,0,Intermittent backorders through October 2024
+ANDA040439|Ged60755f10,2025-06-08,2025-06-08,1,2022-10-12,Regulatory delay,,0,Intermittent backorders expected through 2Q 2025
+ANDA040439|Ged60755f10,2026-02-12,2026-05-04,11,2022-10-12,Shortage of an active ingredient,,0,Intermittent backorders in 1Q2026 and 2Q2026
+ANDA040439|Ged60755f10,2026-11-15,2026-11-28,3,2022-10-12,Other,,0,Estimated recovery: 1Q 2027
+ANDA040440|G4700fb329b,2024-05-07,2025-12-16,26,2022-10-12,Shortage of an active ingredient,,0,Next release expected November 2025
+ANDA040440|G4700fb329b,2026-05-11,2026-11-28,38,2022-10-12,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA040440|G9b9b28d67f,2024-05-07,2025-08-03,24,2022-10-12,Shortage of an active ingredient,,0,Backorder. Next release expected in late August 2025.
+ANDA040440|G9b9b28d67f,2026-05-11,2026-06-01,4,2022-10-12,Shortage of an active ingredient,,0,Allocation to all customers
+ANDA040440|Gca1c7f201a,2024-05-07,2025-08-03,24,2022-10-12,Shortage of an active ingredient,,0,Backorder. Next release expected in late August 2025.
+ANDA040440|Gca1c7f201a,2026-05-11,2026-06-01,4,2022-10-12,Shortage of an active ingredient,,0,Allocation to all customers
+ANDA040440|Gca1c7f201a,2026-07-19,2026-07-19,1,2022-10-12,Demand increase for the drug,,0,Allocations to customers
+ANDA040440|Ge86e4d9769,2024-05-07,2025-08-03,24,2022-10-12,Shortage of an active ingredient,,0,Allocation to all customers; Backorder projected for July 2025. Next release expected in late August 2025.
+ANDA040440|Ge86e4d9769,2026-01-14,2026-01-14,1,2022-10-12,Other,,0,Next release expected mid January 2026
+ANDA040440|Ge86e4d9769,2026-05-11,2026-06-01,4,2022-10-12,Shortage of an active ingredient,,0,Allocation to all customers
+ANDA040440|Ge86e4d9769,2026-07-19,2026-11-28,28,2022-10-12,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA040440|Ged60755f10,2024-05-07,2025-08-03,24,2022-10-12,Shortage of an active ingredient,,0,Backorder. Next release expected in late August 2025.
+ANDA040440|Ged60755f10,2026-05-11,2026-11-28,38,2022-10-12,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA040440|Geee507f6e9,2025-06-08,2025-12-16,6,2022-10-12,Shortage of an active ingredient,,0,Next release expected November 2025
+ANDA040440|Geee507f6e9,2026-06-08,2026-07-19,7,2022-10-12,Demand increase for the drug,,0,Allocations to customers
+ANDA040444|G4700fb329b,2025-01-17,2025-02-21,6,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: late February 2025
+ANDA040444|G4700fb329b,2025-06-08,2025-08-03,4,2022-10-12,Shortage of an active ingredient,,0,Limited availability until end of September 2025
+ANDA040444|G4700fb329b,2026-02-12,2026-02-12,1,2022-10-12,Demand increase for the drug,,0,Estimated availability: 2 weeks
+ANDA040444|G4700fb329b,2026-03-16,2026-04-06,4,2022-10-12,Demand increase for the drug,,0,Estimated availability: 3 weeks
+ANDA040444|G4700fb329b,2026-06-29,2026-11-28,31,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA040444|G9b9b28d67f,2025-01-17,2025-02-21,6,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: late February 2025
+ANDA040444|G9b9b28d67f,2025-06-08,2025-08-03,4,2022-10-12,Shortage of an active ingredient,,0,Limited availability until end of September 2025
+ANDA040444|G9b9b28d67f,2026-05-25,2026-11-28,36,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA040444|Gca1c7f201a,2025-01-17,2025-02-21,6,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: late February 2025
+ANDA040444|Gca1c7f201a,2025-06-08,2025-08-03,4,2022-10-12,Shortage of an active ingredient,,0,Limited availability until end of September 2025
+ANDA040444|Gca1c7f201a,2026-02-24,2026-11-28,48,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA040444|Ge86e4d9769,2025-01-17,2025-02-21,6,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: late February 2025
+ANDA040444|Ge86e4d9769,2025-06-08,2025-08-03,4,2022-10-12,Shortage of an active ingredient,,0,Limited availability until end of September 2025
+ANDA040444|Ge86e4d9769,2026-06-29,2026-11-28,31,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA040444|Ged60755f10,2025-01-17,2025-02-21,6,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: late February 2025
+ANDA040444|Ged60755f10,2025-06-08,2025-08-03,4,2022-10-12,Shortage of an active ingredient,,0,Limited availability until end of September 2025
+ANDA040444|Ged60755f10,2026-06-29,2026-11-28,31,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA040491|G40cef31547,2024-09-29,2024-09-29,1,2019-02-08,Demand increase for the drug,,0,Backordered. Next release September 2024. Check wholesalers for inventory.
+ANDA040491|G40cef31547,2024-11-25,2025-01-08,3,2019-02-08,Demand increase for the drug,,0,Backordered. Next release December 2024. Check wholesalers for inventory.
+ANDA040491|G40cef31547,2025-02-11,2025-03-18,6,2019-02-08,Demand increase for the drug,,0,Backordered. Next release March 2025.
+ANDA040491|G40cef31547,2025-06-11,2025-07-03,2,2019-02-08,Demand increase for the drug,,0,Backordered. Next release July 2025. Check wholesalers for inventory.
+ANDA040491|G40cef31547,2026-05-25,2026-06-08,3,2019-02-08,Demand increase for the drug,,0,Backordered. Check wholesalers for inventory.
+ANDA040572|G40cef31547,2024-05-07,2024-09-29,7,2019-02-08,Delay in shipping of the drug,,0,Backordered. Next release September 2024. Check wholesalers for inventory.
+ANDA040572|G40cef31547,2025-08-03,2025-08-03,1,2019-02-08,Demand increase for the drug,,0,Backordered. Next release August 2025. Check wholesalers for inventory.
+ANDA040572|G40cef31547,2026-01-14,2026-05-18,16,2019-02-08,Demand increase for the drug,,0,Next release May 2026. Check wholesalers for inventory.
+ANDA040572|G40cef31547,2026-06-15,2026-07-19,6,2019-02-08,Demand increase for the drug,,0,Next release July 2026. Check wholesalers for inventory.
+ANDA040632|Gac6d7b47b4,2026-09-16,2026-11-28,27,2023-03-13,Demand increase for the drug,,0,Additional lots will be available in the November 2026 timeframe. Short Dated Prodcut Available.
+ANDA040716|Gea56aa30d4,2024-11-02,2025-08-03,17,2023-03-13,Shortage of an active ingredient,,0,Resupply: 60 days
+ANDA040716|Gea56aa30d4,2026-01-14,2026-02-12,4,2023-03-13,Shortage of an active ingredient,,0,
+ANDA040716|Gea56aa30d4,2026-06-08,2026-10-17,28,2023-03-13,Other,,0,Estimated recovery: October Week 1 2026; Short dated inventory with expiry of 09/30/27 available
+ANDA040716|Gea56aa30d4,2026-11-28,2026-11-28,1,2023-03-13,Other,,0,Estimated recovery: December 2026
+ANDA040737|G5b7ce8ac80,2025-06-08,2026-04-20,18,2023-11-21,Demand increase for the drug,,0,Expected availability March/April 2026
+ANDA040737|Gb75d14efaf,2025-12-09,2026-05-04,16,2023-11-21,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA040737|Gb75d14efaf,2026-07-06,2026-11-28,30,2023-11-21,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA040765|G486569497c,2024-05-07,2025-03-18,20,2024-03-21,To Be Discontinued,,0,
+ANDA040843|Ga9f8360605,2024-12-01,2025-02-11,6,2023-03-13,Other,,0,Estimated recovery: March 2025
+ANDA040843|Ga9f8360605,2026-05-11,2026-05-11,1,2023-03-13,Other,,0,Estimated recovery: May 2026
+ANDA040843|Ga9f8360605,2026-09-16,2026-11-16,26,2023-03-13,Other,,0,Estimated recovery: TBD
+ANDA061395|G078a24eb5f,2024-05-07,2025-02-26,18,2024-03-04,To Be Discontinued,,0,Other NDCs are available
+ANDA061395|G866cc16d39,2025-12-09,2026-11-28,54,2025-12-08,To Be Discontinued,,0,Discontinuation of private label only
+ANDA061395|G9273922fc1,2024-05-07,2025-02-26,18,2024-03-04,To Be Discontinued,,0,Other NDCs are available
+ANDA061395|G9b39760ff5,2025-12-09,2026-11-28,54,2025-12-08,To Be Discontinued,,0,Discontinuation of private label only
+ANDA061395|Ga5eec04ea2,2025-12-09,2026-11-28,54,2025-12-08,To Be Discontinued,,0,Discontinuation of private label only
+ANDA061395|Gd91c34e7a2,2024-05-07,2025-02-26,18,2024-03-04,To Be Discontinued,,0,Other NDCs are available
+ANDA062251|G9f61f9f9d5,2024-05-07,2024-07-18,6,2021-07-23,Demand increase for the drug,,0,Recovery date has not been determined at this time.
+ANDA062365|Gd405325bcd,2024-05-07,2024-12-01,10,2023-04-05,Discontinuation of the manufacture of the drug,,0,
+ANDA062420|G9f61f9f9d5,2024-05-07,2024-06-12,4,2021-07-23,Delay in shipping of the drug,,0,Next Delivery: August 2024; Estimated Recovery: September 2024; Shortage per Manufacturer: Manufacturing Delay
+ANDA062420|G9f61f9f9d5,2025-02-02,2025-03-18,8,2021-07-23,To Be Discontinued,,0,
+ANDA062421|G42f1966283,2025-06-08,2026-06-08,25,2025-05-02,To Be Discontinued,,0,
+ANDA062738|G866cc16d39,2025-12-09,2026-11-28,54,2025-12-08,To Be Discontinued,,0,Discontinuation of private label only
+ANDA062738|G9b39760ff5,2025-12-09,2026-11-28,54,2025-12-08,To Be Discontinued,,0,Discontinuation of private label only
+ANDA062912|G06ff53adbe,2025-12-09,2026-07-19,27,2025-09-09,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA063111|G00a973e2a1,2026-07-19,2026-11-28,28,2026-07-17,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA064067|Gb460497e8d,2024-05-07,2024-06-12,4,2022-07-06,Demand increase for the drug,,0,Limited availability. Manufacturing and distribution is ongoing. Increase in demand orders will be taken on a case-by-case basis.
+ANDA064144|G0fdb91d9ed,2025-01-17,2026-01-14,16,2025-01-17,To Be Discontinued,,0,Permanent discontinuation in the manufacturing of the drug.
+ANDA065031|Gae2576b67c,2025-07-03,2026-06-08,23,2025-06-13,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA065031|Gd8b5ea77cb,2025-07-03,2026-06-08,23,2025-06-13,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA065061|G513ede52e0,2025-01-08,2025-08-03,14,2024-12-05,To Be Discontinued,,0,Discontinuing for business reasons
+ANDA065061|Gcb3325bfd4,2025-01-08,2025-08-03,14,2024-12-05,To Be Discontinued,,0,Discontinuing for business reasons
+ANDA065071|Ga87c60c8b0,2024-05-07,2026-11-28,78,2015-02-17,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA065072|G5186e584e1,2024-05-07,2026-11-28,78,2015-02-17,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA065072|G8c6c3411a3,2024-05-07,2026-11-28,78,2015-02-17,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA065072|G8f2d86d2a1,2024-05-07,2026-11-28,78,2015-02-17,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA065131|G2442e05ea9,2025-02-02,2026-01-21,17,2025-01-22,To Be Discontinued,,0,Discontinuation is a commercial decision based on the current business and not for reasons of safety or effectiveness.
+ANDA065131|G7489c5c4de,2025-02-02,2026-01-21,17,2025-01-22,To Be Discontinued,,0,Discontinuation is a commercial decision based on the current business and not for reasons of safety or effectiveness.
+ANDA065131|Ga67ec04c95,2025-02-02,2026-01-21,17,2025-01-22,To Be Discontinued,,0,Discontinuation is a commercial decision based on the current business and not for reasons of safety or effectiveness.
+ANDA065183|G0dc630b73e,2025-06-08,2026-04-27,19,2025-04-28,To Be Discontinued,,0,
+ANDA065224|G363d4653ca,2026-11-15,2026-11-28,3,2026-10-30,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA065224|Ge86c3a1f38,2026-11-15,2026-11-28,3,2026-10-30,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA065378|Gc1eac2b72f,2024-05-07,2025-03-18,20,2022-10-28,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA065421|G3cf46d96df,2024-05-07,2024-07-18,6,2021-02-17,Delay in shipping of the drug,,0,Next supply in July 2024.
+ANDA065421|G3cf46d96df,2026-07-19,2026-11-28,28,2021-02-17,Demand increase for the drug,,0,Estimated recovery: Q4 2026
+ANDA065425|Gd3892384f7,2026-11-28,2026-11-28,1,2026-11-18,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA065441|Gb054f9f28f,2026-02-12,2026-11-28,49,2026-02-10,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+ANDA065441|Gedc1bf89e8,2026-02-12,2026-11-28,49,2026-02-10,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+ANDA070017|G5fc3a69873,2024-11-02,2026-11-28,71,2020-04-07,Requirements related to complying with good manufacturing practices,,0,Discontinuation of the manufacture of the drug and SKU is non-Exempt by FDA
+ANDA070433|G5c09bb5ff8,2026-04-06,2026-09-20,19,2026-03-31,Shortage of an inactive ingredient component,,0,Available on allocation
+ANDA070434|G36e0a27ad8,2026-04-06,2026-09-20,19,2026-03-31,Shortage of an inactive ingredient component,,0,Available on allocation
+ANDA070589|Ge981d7c52c,2025-08-03,2026-07-19,28,2025-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug product
+ANDA070590|G251081468f,2024-05-07,2024-05-07,1,2018-02-20,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: February 2024; Estimated Recovery: March 2024
+ANDA070590|G251081468f,2025-12-16,2026-01-14,2,2018-02-20,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: March 2026
+ANDA070590|G251081468f,2026-02-12,2026-02-12,1,2018-02-20,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: March 2026
+ANDA070597|Gf6c472e5d1,2024-05-07,2024-05-07,1,2018-02-20,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: February 2024; Estimated Recovery: March 2024; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+ANDA070966|Gb8e965180c,2024-05-07,2024-06-12,4,2018-02-20,Delay in shipping of the drug,,0,Next release Q3-2024. Not available to order at this time.
+ANDA070967|Gb8e965180c,2024-05-07,2024-06-12,4,2018-02-20,Delay in shipping of the drug,,0,Next release Q3-2024. Not available to order at this time.
+ANDA070967|Gb8e965180c,2026-10-15,2026-11-28,9,2018-02-20,Demand increase for the drug,,0,Next release December 2026. Check wholesalers for inventory.
+ANDA070968|Gafc3273640,2024-05-07,2024-06-12,4,2018-02-20,Delay in shipping of the drug,,0,Next release Q3-2024. Not available to order at this time.
+ANDA070968|Gafc3273640,2026-10-15,2026-10-26,6,2018-02-20,Demand increase for the drug,,0,Next release October 2026. Check wholesalers for inventory.
+ANDA071165|Gb8e965180c,2024-05-07,2026-11-28,78,2018-02-20,Other,,0,Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay
+ANDA071167|Gb8e965180c,2024-05-07,2026-11-28,78,2018-02-20,Other,,0,Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay
+ANDA071168|Gafc3273640,2024-05-07,2026-11-28,78,2018-02-20,Other,,0,Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay
+ANDA071170|Gafc3273640,2024-05-07,2026-11-28,78,2018-02-20,Other,,0,Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay
+ANDA071810|Gfed2039205,2025-12-09,2026-10-10,45,2018-02-20,Other,,0,Limited Supply Available. Next Delivery: May 2027; Estimated Recovery: June 2027
+ANDA072034|Gd0c729012e,2024-05-07,2025-03-18,20,2023-10-06,Demand increase for the drug,,0,On allocation
+ANDA072253|Ge7d877b78d,2025-02-02,2025-06-08,9,2024-12-04,Other,,0,Estimated recovery: May 2025
+ANDA072354|Gae29d598d1,2025-12-09,2026-09-16,28,2025-09-18,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+ANDA072691|G0be56ec35e,2024-06-08,2025-01-08,9,2020-03-09,Other,,0,Estimated recovery December 2024
+ANDA072691|G571ca86564,2024-05-07,2024-11-25,9,2020-03-09,Other,,0,Estimated recovery October 2024
+ANDA072691|G5c44958aae,2024-05-07,2024-09-29,7,2020-03-09,Other,,0,Estimated recovery September 2024
+ANDA072691|Gd7d6b1b006,2024-05-07,2024-11-25,9,2020-03-09,Other,,0,Estimated Recovery October 2024
+ANDA073263|Gfc8724f927,2025-06-08,2026-05-11,21,2025-05-14,To Be Discontinued,,0,A business decision was made to discontinue the product.
+ANDA073481|G8d7b2f7e7e,2026-10-02,2026-11-28,15,2026-10-02,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA073509|Gf52f86d114,2024-05-07,2024-09-29,7,2017-10-31,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: November 2024; Estimated Recovery: December 2024
+ANDA073509|Gf52f86d114,2025-12-09,2026-05-04,16,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: May 2026; Estimated Recovery: June 2026; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+ANDA073509|Gf52f86d114,2026-05-25,2026-06-29,6,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: August 2026; Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA073510|G1d9c3f468c,2024-05-07,2024-05-15,2,2017-10-31,,,0,Estimated Recovery: June 2024; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+ANDA073510|G1d9c3f468c,2024-07-16,2025-02-26,14,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: February 2025; Estimated Recovery: March 2025
+ANDA073510|G1d9c3f468c,2026-02-24,2026-05-25,13,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: June 2026; Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA073510|G1d9c3f468c,2026-10-23,2026-11-28,6,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: February 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA074063|G345f6e183d,2026-02-12,2026-11-28,49,2026-01-30,To Be Discontinued,,0,Discontinuation of the manufacture of the drug; Expiry date of last distributed batch October 2026
+ANDA074063|G43f6551a76,2026-02-12,2026-11-28,49,2026-01-30,To Be Discontinued,,0,Discontinuation of the manufacture of the drug; Expiry date of last distributed batch January 2027
+ANDA074086|Ga45885e6b9,2024-05-07,2024-05-15,2,2017-11-06,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: March 2024; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+ANDA074086|Ga45885e6b9,2025-06-08,2025-08-03,4,2017-11-06,Other,,0,Limited Supply Available. Next Delivery: March 2026; Estimated Recovery: September 2026
+ANDA074132|G4995df2ff8,2025-06-08,2026-05-18,22,2025-05-23,To Be Discontinued,,0,Permanent discontinuation of specific package size/ SKU for business reasons.
+ANDA074243|Ged48c9bbbf,2024-05-07,2024-09-29,7,2018-05-03,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: September 2024
+ANDA074243|Ged48c9bbbf,2025-01-17,2026-11-28,67,2018-05-03,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: June 2027
+ANDA074441|Gbdde3eb954,2026-03-30,2026-06-22,13,2018-01-31,Demand increase for the drug,,0,"Product in transit, expected to arrive last week of April 2026"
+ANDA074514|G4d84c95fb4,2026-09-16,2026-11-28,27,2026-08-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA074514|G57485902b1,2026-09-16,2026-11-28,27,2026-08-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA074520|G51f715a534,2024-05-07,2024-07-18,6,2022-12-13,Demand increase for the drug,,0,Allocating limited inventory
+ANDA074524|Gb77c54d596,2024-06-08,2024-07-18,4,2018-02-28,Demand increase for the drug,,0,Additional lots will be available in the June - July 2024 timeframe. Product will be made available as it is released.
+ANDA074524|Gdf3a26b240,2024-05-07,2024-05-15,2,2018-02-28,Demand increase for the drug,,0,Additional lots will be available in the March - April 2024 timeframe. Product will be made available as it is released.
+ANDA074534|G64c8a83aec,2024-05-07,2024-07-18,6,2022-05-03,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: July 2024; Estimated Recovery: September 2024
+ANDA074534|G64c8a83aec,2025-06-08,2025-08-03,4,2022-05-03,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: October 2025; Estimated Recovery: December 2025
+ANDA074534|G64c8a83aec,2026-06-01,2026-07-19,8,2022-05-03,Other,,0,Next Delivery: July 2026; Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA074534|G64c8a83aec,2026-10-23,2026-11-28,6,2022-05-03,Other,,0,Limited Supply Available. Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA074549|Gb77c54d596,2024-05-07,2025-03-18,20,2018-02-16,Other,,0,Next Delivery and Estimated Recovery: December 2026
+ANDA074549|Gdf3a26b240,2024-05-07,2024-05-15,2,2018-02-16,Demand increase for the drug,,0,Estimated Recovery: September 2024; Shortage per Manufacturer: Manufacturing Delay
+ANDA074569|G1916bc0754,2024-06-08,2024-07-18,4,2023-03-10,Demand increase for the drug,,0,Estimated recovery: November 2024
+ANDA074569|G1916bc0754,2024-11-02,2024-11-25,2,2023-03-10,Shortage of an active ingredient,,0,Estimated recovery October 2024
+ANDA074569|G6969d2bf99,2024-06-08,2024-06-12,2,2023-03-10,Demand increase for the drug,,0,Estimated recovery TBD
+ANDA074569|Gbe48c76f6b,2024-06-08,2024-11-25,7,2023-03-10,Demand increase for the drug,,0,Estimated recovery October 2024
+ANDA074584|Gdbd315a05b,2025-06-08,2026-04-20,18,2025-04-23,To Be Discontinued,,0,
+ANDA074625|G87df32a8ce,2025-06-08,2026-05-11,21,2025-05-14,To Be Discontinued,,0,
+ANDA074631|G7a1101c5de,2024-09-29,2025-08-03,18,2024-08-08,To Be Discontinued,,0,
+ANDA074686|G161ff0f5e3,2025-06-11,2026-06-08,24,2025-06-10,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA074686|Ge8db07f271,2025-06-11,2026-06-08,24,2025-06-10,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA074761|G1710965825,2026-04-27,2026-11-28,40,2026-04-20,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA074802|G05d16f1dfe,2024-05-07,2024-05-15,2,2018-03-26,Demand increase for the drug,,0,Estimated Recovery: June 2024; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+ANDA074802|G05d16f1dfe,2025-12-09,2026-11-28,54,2018-03-26,Other,,0,Next Delivery and Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA074802|Geade84448a,2024-05-07,2024-06-12,4,2018-03-26,Demand increase for the drug,,0,Next Delivery: May 2024; Estimated Recovery: June 2024; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+ANDA074802|Geade84448a,2026-01-14,2026-11-28,52,2018-03-26,Other,,0,Next Delivery and Estimated Recovery: December 2027
+ANDA074893|G012890b398,2026-01-14,2026-11-28,52,2026-01-09,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA075037|G44252783e2,2024-11-25,2025-08-03,16,2024-11-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of this product.
+ANDA075037|Geb36acd269,2024-11-25,2025-08-03,16,2024-11-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of this product.
+ANDA075154|G78c7c1bb0d,2026-06-22,2026-07-19,5,2020-04-02,Demand increase for the drug,,0,Next release July 2026. Check wholesalers for inventory.
+ANDA075274|G402985cb5a,2025-06-08,2025-06-08,1,2024-02-29,Shortage of an active ingredient,,0,Marketed by Tagi Pharma
+ANDA075293|G1f5f2bbcda,2024-05-07,2024-05-15,2,2020-04-02,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: April 2024; Estimated Recovery: June 2024; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+ANDA075293|G78c7c1bb0d,2024-05-07,2024-05-15,2,2020-04-02,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: March 2024
+ANDA075293|G78c7c1bb0d,2024-07-16,2024-07-18,2,2020-04-02,Delay in shipping of the drug,,0,Next Delivery and Estimated Recovery: December 2024
+ANDA075293|G78c7c1bb0d,2025-01-17,2025-03-18,9,2020-04-02,Demand increase for the drug,,0,Next Delivery: March 2025; Estimated Recovery: June 2025
+ANDA075293|G78c7c1bb0d,2025-06-11,2025-06-11,1,2020-04-02,Demand increase for the drug,,0,Next Delivery: June 2025; Estimated Recovery: September 2025
+ANDA075293|G78c7c1bb0d,2026-01-14,2026-01-20,2,2020-04-02,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: December 2025
+ANDA075293|G78c7c1bb0d,2026-02-12,2026-03-02,3,2020-04-02,Demand increase for the drug,,0,Next Delivery: February 2026; Estimated Recovery: March 2026
+ANDA075293|G78c7c1bb0d,2026-09-16,2026-11-28,27,2020-04-02,Demand increase for the drug,,0,Next Delivery: January 2027; Estimated Recovery: March 2027
+ANDA075371|G815da96381,2024-05-07,2024-05-07,1,2021-10-20,Demand increase for the drug,,0,Backordered. Next release May 2024; Check wholesaler inventory
+ANDA075604|G17aeff2632,2025-12-09,2026-11-16,53,2025-11-21,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA075629|G5d27c3f5cd,2024-05-07,2025-03-18,20,2023-07-26,Shortage of an active ingredient,,0,Backorder with recovery mid-April.
+ANDA075629|G5d27c3f5cd,2025-08-03,2026-06-01,21,2023-07-26,Shortage of an active ingredient,,0,Allocation to all customers.
+ANDA075629|G6ed3ad865c,2024-05-07,2025-03-18,20,2023-07-26,Shortage of an active ingredient,,0,Backorder with recovery mid-April.
+ANDA075629|G6ed3ad865c,2025-08-03,2026-06-01,21,2023-07-26,Shortage of an active ingredient,,0,Allocation to all customers.
+ANDA075664|G9ee66c36a5,2025-01-17,2025-06-11,11,2022-10-25,Delay in shipping of the drug,,0,
+ANDA075757|G52ca8b7614,2025-12-09,2026-10-07,43,2025-10-09,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA075757|Gc9ce3ce0d3,2025-12-09,2026-10-07,43,2025-10-09,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA075765|G6a5e654c15,2025-12-09,2026-11-28,54,2025-12-04,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug
+ANDA075765|Gd0b7fd6f8d,2025-12-09,2026-11-28,54,2025-12-04,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug
+ANDA075772|G05d16f1dfe,2024-05-07,2026-11-28,78,2018-06-06,Other,,0,Estimated recovery: TBD
+ANDA075772|Geade84448a,2024-05-07,2026-11-28,78,2018-06-06,Other,,0,Estimated recovery: TBD
+ANDA075784|G05d16f1dfe,2026-03-23,2026-04-27,6,2018-03-23,Delay in shipping of the drug,,0,Next release April 2026. Check wholesalers for inventory.
+ANDA075784|G05d16f1dfe,2026-06-01,2026-11-28,35,2018-03-23,Delay in shipping of the drug,,0,Next release not available at this time. Check wholesalers for inventory.
+ANDA075784|Geade84448a,2026-04-06,2026-06-08,10,2018-03-23,Delay in shipping of the drug,,0,Next release June 2026. Check wholesalers for inventory.
+ANDA075812|G5f071a18a5,2024-05-07,2024-07-18,6,2021-10-20,Demand increase for the drug,,0,Additional lots will be available in the June 2024 timeframe. Product will be made available as it is released.
+ANDA075826|G179ba10767,2024-07-16,2024-07-18,2,2023-10-31,Demand increase for the drug,,0,Backordered. Next release not available at this time; Check wholesalers for inventory
+ANDA075826|G179ba10767,2025-06-08,2025-07-03,3,2023-10-31,Delay in shipping of the drug,,0,Backordered. Next release July 2025. Check wholesalers for inventory.
+ANDA075826|G179ba10767,2026-01-14,2026-02-24,5,2023-10-31,Delay in shipping of the drug,,0,Next release March 2026. Check wholesalers for inventory.
+ANDA075826|G179ba10767,2026-10-15,2026-11-28,9,2023-10-31,Delay in shipping of the drug,,0,Next release: November 2026. Check wholesalers for inventory.
+ANDA075853|G2d960159ab,2026-01-14,2026-11-28,52,2026-01-05,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA075857|G1f5f2bbcda,2026-06-15,2026-10-26,30,2020-04-02,Demand increase for the drug,,0,Next Delivery: November 2026; Estimated Recovery: December 2026
+ANDA075857|G78c7c1bb0d,2026-09-16,2026-11-28,27,2020-04-02,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: December 2026; Estimated Recovery: June 2027
+ANDA075880|G5a93bd2f65,2025-01-08,2025-02-21,7,2020-12-08,Demand increase for the drug,,0,Recovery Q1 2025
+ANDA076056|G9553655f69,2025-07-03,2026-06-08,23,2025-06-13,To Be Discontinued,,0,
+ANDA076078|Gd22cf6250e,2026-06-15,2026-11-28,33,2026-06-12,Demand increase for the drug,,0,Check wholesalers for inventory
+ANDA076092|Gb77c54d596,2024-05-07,2025-03-18,20,2018-02-16,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA076092|Gd2282327d7,2025-01-08,2025-02-21,7,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA076092|Gdf3a26b240,2024-05-07,2025-03-18,20,2018-02-16,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA076150|Ged48c9bbbf,2024-05-07,2024-11-02,8,2018-05-03,Demand increase for the drug,,0,
+ANDA076150|Ged48c9bbbf,2025-06-08,2026-05-11,21,2018-05-03,Demand increase for the drug,,0,Limited Availability
+ANDA076186|G19cf0b8f4c,2025-08-03,2026-07-19,28,2025-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug product
+ANDA076264|G402985cb5a,2024-05-07,2025-08-03,24,2024-02-29,Demand increase for the drug,,0,Long term allocations to primary customers with intermittent backorder expected through 2025.
+ANDA076392|G6d9d6947b9,2024-05-15,2024-06-12,3,2024-05-14,Other,,0,Estimated recovery August 2024
+ANDA076392|G6d9d6947b9,2024-09-29,2025-03-18,14,2024-05-14,Other,,0,Estimated availability: April 2025
+ANDA076512|Gc061aa50a4,2024-05-07,2024-06-12,4,2021-09-24,Demand increase for the drug,,0,Check wholesaler for inventory; Backordered. Next release June 2024.
+ANDA076515|Gcb4db00259,2025-12-09,2026-10-07,43,2025-10-09,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA076517|G324f4f4cdc,2026-06-15,2026-11-28,33,2023-04-28,Other,,0,Limited Supply Available. Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA076539|G70ad69f462,2024-06-08,2024-06-12,2,2020-12-30,Demand increase for the drug,,0,Backordered. Next release June 2024; Check wholesalers for inventory
+ANDA076539|G70ad69f462,2024-09-29,2025-02-11,9,2020-12-30,Demand increase for the drug,,0,Backordered. Next release February 2025. Check wholesaler for inventory.
+ANDA076539|G70ad69f462,2025-06-08,2025-07-03,3,2020-12-30,Demand increase for the drug,,0,Backordered. Next release July 2025. Check wholesalers for inventory.
+ANDA076539|G70ad69f462,2026-10-15,2026-11-28,9,2020-12-30,Demand increase for the drug,,0,Next release December 2026. Check wholesalers for inventory.
+ANDA076619|Ge22fb66486,2026-09-16,2026-11-28,27,2026-06-12,Demand increase for the drug,,0,Additional lots will be available in the November 2026 timeframe. Product will be made available as it is released.
+ANDA076655|G9b38a37be6,2024-06-08,2024-09-29,5,2023-07-26,Other,,0,Estimated recovery September 2024
+ANDA076655|G9b38a37be6,2024-12-01,2025-06-08,12,2023-07-26,Demand increase for the drug,,0,Estimated recovery: May 2025
+ANDA076655|G9b38a37be6,2025-12-09,2025-12-16,2,2023-07-26,Other,,0,Estimated availability: December 2025
+ANDA076655|G9b38a37be6,2026-05-11,2026-05-18,2,2023-07-26,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA076655|G9b38a37be6,2026-07-19,2026-07-19,1,2023-07-26,Other,,0,Estimated recovery: TBD
+ANDA076703|Gc0da6f11ef,2025-12-09,2026-03-30,11,2021-03-12,Delay in shipping of the drug,,0,Next replenishment expected late March 2026
+ANDA076703|Gc0da6f11ef,2026-07-19,2026-07-19,1,2021-03-12,Delay in shipping of the drug,,0,Estimated recovery: TBD
+ANDA076703|Gc0da6f11ef,2026-10-23,2026-11-28,6,2021-03-12,Delay in shipping of the drug,,0,Replenishment expected late November 2026
+ANDA076725|G55bf0b36ff,2025-06-08,2026-04-27,19,2025-04-28,To Be Discontinued,,0,
+ANDA076725|G76571de43b,2025-06-08,2026-04-27,19,2025-04-28,To Be Discontinued,,0,
+ANDA076725|G8613d55f0d,2025-06-08,2026-04-27,19,2025-04-28,To Be Discontinued,,0,
+ANDA076772|G374efd9df3,2024-05-07,2024-06-12,4,2023-07-26,Demand increase for the drug,,0,Estimated recovery June 2024
+ANDA076772|G374efd9df3,2024-09-29,2024-09-29,1,2023-07-26,Demand increase for the drug,,0,
+ANDA076772|G374efd9df3,2024-12-01,2024-12-01,1,2023-07-26,Demand increase for the drug,,0,Estimated recovery December 2024
+ANDA076772|G374efd9df3,2025-02-02,2025-02-11,3,2023-07-26,Demand increase for the drug,,0,Estimated recovery: January 2024
+ANDA076772|G374efd9df3,2025-12-09,2025-12-16,2,2023-07-26,Other,,0,Limited Availability
+ANDA076772|G374efd9df3,2026-02-24,2026-03-30,5,2023-07-26,Other,,0,Estimated recovery: March 2026
+ANDA076772|G374efd9df3,2026-04-27,2026-05-04,2,2023-07-26,Other,,0,Estimated recovery: TBD
+ANDA076772|G374efd9df3,2026-07-13,2026-11-28,29,2023-07-26,Other,,0,Estimated recovery: TBD
+ANDA076772|Gbab2c52fcf,2024-05-07,2024-05-15,2,2023-07-26,Demand increase for the drug,,0,Estimated Recovery April 2024
+ANDA076772|Gbab2c52fcf,2024-12-01,2025-01-17,3,2023-07-26,Demand increase for the drug,,0,Recovery: December 2024
+ANDA076772|Gbab2c52fcf,2025-12-09,2026-03-02,8,2023-07-26,Other,,0,Estimated recovery: March 2026
+ANDA076772|Gbab2c52fcf,2026-07-13,2026-07-13,1,2023-07-26,Demand increase for the drug,,0,Estimated recovery: September 2026
+ANDA076772|Gbab2c52fcf,2026-09-16,2026-10-15,19,2023-07-26,Other,,0,Estimated recovery: October 2026
+ANDA076772|Geab0a8661d,2024-07-16,2024-09-29,3,2023-07-26,Delay in shipping of the drug,,0,Estimated recovery September 2024
+ANDA076772|Geab0a8661d,2024-12-01,2024-12-01,1,2023-07-26,Demand increase for the drug,,0,December 2024
+ANDA076772|Geab0a8661d,2025-02-02,2025-07-03,11,2023-07-26,Demand increase for the drug,,0,Estimated recovery: June 2025
+ANDA076772|Geab0a8661d,2026-10-16,2026-10-26,5,2023-07-26,Other,,0,Estimated recovery: October 2026
+ANDA076938|G69037d2551,2024-05-07,2024-09-29,7,2023-10-04,Discontinuation of the manufacture of the drug,,0,Discontinuance of the manufacture of the drug
+ANDA077059|G324f4f4cdc,2024-05-07,2024-09-29,7,2023-04-28,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: October 2024; Estimated Recovery: December 2024
+ANDA077059|G324f4f4cdc,2026-04-20,2026-11-28,41,2023-04-28,Other,,0,Next Delivery: February 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA077147|G6969d2bf99,2024-09-29,2024-11-25,3,2023-03-10,Other,,0,45-60 Days
+ANDA077147|Gbe48c76f6b,2024-11-02,2024-12-01,3,2023-03-10,Other,,0,45-60 Days
+ANDA077266|G324f4f4cdc,2026-04-13,2026-11-28,42,2023-04-28,Delay in shipping of the drug,,0,Next release December 2026. Check wholesalers for inventory.
+ANDA077269|G324f4f4cdc,2025-02-02,2025-02-21,5,2023-04-28,Other,,0,Estimated recovery: June 2025
+ANDA077269|G324f4f4cdc,2026-05-04,2026-05-11,2,2023-04-28,Other,,0,Estimated recovery: November 2026
+ANDA077269|G324f4f4cdc,2026-06-29,2026-07-13,3,2023-04-28,Demand increase for the drug,,0,Estimated recovery: May 2027
+ANDA077269|G324f4f4cdc,2026-09-16,2026-10-17,21,2023-04-28,Other,,0,Estimated recovery: December 2028
+ANDA077309|G70195f282b,2024-05-07,2025-03-18,20,2024-04-26,To Be Discontinued,,0,Business related decision to discontinue the product
+ANDA077309|Gb7680e6a0c,2024-05-07,2025-03-18,20,2024-04-26,To Be Discontinued,,0,Business related decision to discontinue the product
+ANDA077555|G2c0764c7de,2025-01-08,2025-08-03,14,2024-12-09,To Be Discontinued,,0,Discontinuing for business reasons
+ANDA077555|G852909f351,2025-01-08,2025-08-03,14,2024-12-09,To Be Discontinued,,0,Discontinuing for business reasons
+ANDA077674|Gc7ee183298,2025-01-08,2025-08-03,14,2024-12-05,To Be Discontinued,,0,Discontinuing for business reasons
+ANDA077690|G4857af5ed1,2024-05-07,2026-11-28,78,2023-01-19,Requirements related to complying with good manufacturing practices,,0,Estimated recovery: TBD
+ANDA077690|G5c98b566f8,2024-05-07,2026-11-28,78,2023-01-19,Requirements related to complying with good manufacturing practices,,0,Estimated recovery: TBD
+ANDA077690|Ge7006367df,2024-05-07,2026-11-28,78,2023-01-19,Requirements related to complying with good manufacturing practices,,0,Estimated recovery: TBD
+ANDA077739|G4adc2dfd0d,2025-06-08,2026-06-01,24,2025-06-03,To Be Discontinued,,0,Permanent discontinuation in the manufacturing of the drug
+ANDA077739|G6bfb96baef,2025-06-08,2026-06-01,24,2025-06-03,To Be Discontinued,,0,Permanent discontinuation in the manufacturing of the drug
+ANDA077739|G82259f8ea8,2025-06-08,2026-06-01,24,2025-06-03,To Be Discontinued,,0,Permanent discontinuation in the manufacturing of the drug
+ANDA077760|G179ba10767,2024-05-07,2026-11-28,78,2023-10-31,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA077776|G5daf0eb4c7,2024-11-02,2025-08-03,17,2024-09-30,To Be Discontinued,,0,
+ANDA077793|Gedbd4c70f6,2025-07-03,2026-06-08,23,2025-06-13,To Be Discontinued,,0,
+ANDA077861|G324f4f4cdc,2025-12-09,2026-05-11,17,2023-04-28,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug.
+ANDA077861|G324f4f4cdc,2026-06-08,2026-10-17,28,2023-04-28,Discontinuation of the manufacture of the drug,,0,Wholesaler & Distributor through Marketing partner (Apotex Inc.); Discontinuation of the manufacture of the drug
+ANDA078015|Gea8ba2ff69,2025-06-08,2026-04-06,16,2025-04-10,To Be Discontinued,,0,
+ANDA078177|Gf4d2101512,2025-06-11,2026-06-08,24,2025-06-10,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA078182|G003cb70675,2025-06-08,2026-04-27,19,2025-04-28,To Be Discontinued,,0,Discontinuation of manufacture of drug based on business decision.
+ANDA078182|G735a021ce1,2025-06-08,2026-04-27,19,2025-04-28,To Be Discontinued,,0,Discontinuation of manufacture of drug based on business decision.
+ANDA078182|Gcd9beae8c4,2025-06-08,2026-04-27,19,2025-04-28,To Be Discontinued,,0,Discontinuation of manufacture of drug based on business decision.
+ANDA078212|G38c6dde10b,2025-02-11,2026-01-21,15,2025-02-07,To Be Discontinued,,0,
+ANDA078212|G73ee9e78bc,2025-02-11,2026-01-21,15,2025-02-07,To Be Discontinued,,0,
+ANDA078340|G7ea103a954,2025-01-08,2025-08-03,14,2024-12-05,To Be Discontinued,,0,Discontinuing for business reasons
+ANDA078340|Gd127c76f1c,2025-01-08,2025-08-03,14,2024-12-05,To Be Discontinued,,0,Discontinuing for business reasons
+ANDA078450|G3efd0c5106,2025-12-09,2026-11-28,54,2023-01-19,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA078450|G675af15693,2025-12-09,2026-11-28,54,2023-01-19,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA078450|G9633cfcaf5,2025-12-09,2026-11-28,54,2023-01-19,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA078494|Gc6dc94f6c7,2026-11-15,2026-11-28,3,2026-11-13,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA078494|Gc7f9b84b09,2026-11-15,2026-11-28,3,2026-11-13,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA078494|Gd1aeb15018,2026-11-15,2026-11-28,3,2026-11-13,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA078494|Ge8d03b4443,2026-11-15,2026-11-28,3,2026-11-13,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA078519|G6084aef718,2024-05-07,2024-05-15,2,2023-02-15,Delay in shipping of the drug,,0,Next Delivery and Estimated Recovery: June 2025; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+ANDA078523|G70ad69f462,2024-05-07,2024-06-08,3,2020-12-30,Demand increase for the drug,,0,Additional lots will be scheduled for manufacturing. Product will be made available as it is released.
+ANDA078523|G70ad69f462,2025-08-03,2025-08-03,1,2020-12-30,Demand increase for the drug,,0,Additional Lots scheduled to be available in the October 2025 timeframe.
+ANDA078589|G5daf0eb4c7,2025-12-09,2026-07-19,27,2025-08-04,To Be Discontinued,,0,Product not anticipated to be available beyond mid-late October 2025
+ANDA078591|G1d8b96590a,2024-12-01,2025-01-17,3,2017-10-31,Demand increase for the drug,,0,Next Delivery: January 2025; Estimated Recovery: March 2025
+ANDA078591|G1d8b96590a,2025-02-26,2025-02-26,1,2017-10-31,Other,,0,Estimated recovery: May 2025
+ANDA078651|G6084aef718,2025-02-11,2025-03-18,6,2023-02-15,Delay in shipping of the drug,,0,Backordered. Next release not available at this time. Check wholesaler for inventory.
+ANDA078817|Ga7439a552a,2024-11-02,2026-10-17,65,2024-10-16,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA078830|G621e006093,2025-12-09,2026-10-26,51,2025-11-03,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA079001|G438e24e09d,2024-05-15,2024-07-18,5,2020-05-06,Demand increase for the drug,,0,
+ANDA080407|G259bc08c3b,2024-05-07,2024-07-18,6,2018-06-13,Demand increase for the drug,,0,Additional lots will be available in the July - August 2024 timeframe. Product will be made available as it is released.
+ANDA080407|G259bc08c3b,2024-11-25,2025-01-17,4,2018-06-13,Demand increase for the drug,,0,Additional lots are scheduled for manufacturing to meet demand. Product will be made available as it is released.
+ANDA080407|G4ffea43559,2024-05-07,2024-07-18,6,2018-06-13,Demand increase for the drug,,0,Additional lots will be available in the July - August 2024 timeframe. Product will be made available as it is released.
+ANDA080408|G7f5e6f844d,2025-06-08,2025-08-03,4,2012-02-22,Other,,0,Limited Supply Available. Next Delivery: July 2025; Estimated Recovery: September 2025
+ANDA080445|G9aabae9b84,2025-06-08,2026-07-19,31,2025-05-30,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA080445|Ge08a62237c,2025-06-08,2025-08-03,4,2025-05-30,Demand increase for the drug,,0,Additional Lots scheduled to be available in the October-November 2025 timeframe.
+ANDA080445|Ge26170305b,2025-06-08,2026-06-15,26,2025-05-30,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA080936|G878f5e46ea,2025-08-03,2025-08-03,1,2024-11-21,To Be Discontinued,,0,Product available through 12/03/2024
+ANDA080937|G65d7982856,2025-08-03,2026-06-29,25,2024-11-21,To Be Discontinued,,0,Product expected to be available until August 2025.
+ANDA083173|G259bc08c3b,2026-04-13,2026-10-10,33,2012-02-22,Demand increase for the drug,,0,Available on allocation
+ANDA083312|G5b7ce8ac80,2026-09-16,2026-09-20,3,2023-11-21,Other,,0,Estimated recovery: TBD
+ANDA083312|Gb75d14efaf,2025-12-09,2026-01-21,5,2023-11-21,Other,,0,This presentation is temporarily on backorder.
+ANDA083312|Gb75d14efaf,2026-09-16,2026-09-20,3,2023-11-21,Other,,0,Estimated recovery: TBD
+ANDA084109|G33d3e68aa5,2024-05-07,2024-06-12,4,2020-11-09,Demand increase for the drug,,0,Inventory replenishment projected week of 6/15/24
+ANDA084110|G46500196ab,2024-05-07,2024-06-12,4,2020-11-09,Demand increase for the drug,,0,Inventory replenishment projected week of 6/29/24
+ANDA084625|G4ffea43559,2025-12-09,2026-03-02,8,2018-06-13,Demand increase for the drug,,0,Additional lots will be available in the January 2026 timeframe. Product will be made available as it is released.
+ANDA084625|G4ffea43559,2026-10-15,2026-11-28,9,2018-06-13,Demand increase for the drug,,0,Product temporarily on backorder. Additional lots will be available in the November 2026 timeframe.
+ANDA085635|G51ce00fbbf,2024-09-29,2025-08-03,18,2024-09-25,To Be Discontinued,,0,
+ANDA085998|G47c5eb2241,2024-05-07,2024-06-12,4,2024-04-12,Other,,0,Estimated Recovery: September 2024
+ANDA085998|G47c5eb2241,2026-01-14,2026-11-28,52,2024-11-04,Other,,0,Discontinuation of the manufacture of the drug
+ANDA087702|G40cef31547,2025-02-20,2025-03-18,5,2019-02-08,Demand increase for the drug,,0,Additional lots will be available in the February 2025 timeframe. Product will be made available as it is released.
+ANDA087702|G40cef31547,2025-12-09,2026-01-21,5,2019-02-08,Demand increase for the drug,,0,Additional lots will be available in the December 2025 timeframe. Product will be made available as it is released.
+ANDA088295|Ge3b9dcbc65,2024-07-16,2024-09-29,3,2012-02-22,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: October 2024; Estimated Recovery: December 2024
+ANDA088295|Ge3b9dcbc65,2025-06-08,2025-07-03,3,2012-02-22,Other,,0,Limited Supply Available. Next Delivery and Estimated Recovery: June 2025
+ANDA088295|Ge3b9dcbc65,2026-01-20,2026-01-21,2,2012-02-22,Other,,0,Next Delivery: January 2026; Estimated Recovery: March 2026
+ANDA088325|Gb42456b3f4,2024-05-07,2026-11-28,78,2012-02-22,Other,,0,Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay
+ANDA088329|G4ffea43559,2026-01-14,2026-01-14,1,2012-02-22,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: December 2025
+ANDA088329|G4ffea43559,2026-02-12,2026-02-12,1,2012-02-22,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: December 2026
+ANDA088400|G4e7757886a,2024-11-02,2024-11-02,1,2021-11-23,Demand increase for the drug,,0,Check wholesalers for inventory
+ANDA088571|G258d23c167,2024-05-07,2024-05-15,2,2012-02-22,Demand increase for the drug,,0,Next Delivery: April 2024; Estimated Recovery: June 2024; Shortage per Manufacturer: Manufacturing Delay
+ANDA088571|G258d23c167,2025-12-09,2026-11-28,54,2012-02-22,Other,,0,Next Delivery: January 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA088586|G4ffea43559,2026-06-22,2026-07-19,5,2012-02-22,Other,,0,Next release July 2026. Check wholesalers for inventory.
+ANDA088586|G4ffea43559,2026-11-28,2026-11-28,1,2012-02-22,Other,,0,Next release not available at this time. Check wholesalers for inventory.
+ANDA088802|Gb83b9cf162,2024-05-07,2025-08-03,24,2023-05-18,Demand increase for the drug,,0,Available to current customers.
+ANDA088912|Gf4d2101512,2024-11-02,2024-11-02,1,2018-06-21,Demand increase for the drug,,0,1 & 3 month expiry available upon request; Check wholesalers for inventory
+ANDA089340|G50edeaae45,2026-09-16,2026-11-28,27,2023-03-13,Demand increase for the drug,,0,Additional lots will be available in the October 2026 timeframe. Product will be made available as it is released.
+ANDA089384|G73631e7630,2024-05-07,2024-05-15,2,2012-01-01,Demand increase for the drug,,0,Additional lots are scheduled for manufacturing and will be available in the March - April 2024 timeframe. Product will be made available as it is released.
+ANDA089384|G73631e7630,2025-02-02,2025-07-03,11,2012-01-01,Demand increase for the drug,,0,Additional lots will be available in the June 2025 timeframe. Product will be made available as it is released.
+ANDA089515|G2853edcd79,2024-05-07,2024-07-18,6,2023-09-14,Demand increase for the drug,,0,Check wholesalers for inventory
+ANDA089635|G774fe48486,2024-05-07,2025-03-18,20,2012-02-22,Other,,0,Next Delivery and Estimated Recovery: June 2025
+ANDA089635|G774fe48486,2026-03-30,2026-11-28,44,2012-02-22,Other,,0,Next Delivery and Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA089644|G617a430cfd,2024-05-07,2024-12-01,10,2012-02-22,Demand increase for the drug,,0,Next Delivery and Estimated Recovery: September 2025
+ANDA089644|G617a430cfd,2025-03-17,2025-03-18,2,2012-02-22,Other,,0,Next Delivery: January 2026; Estimated Recovery: March 2026
+ANDA089644|G617a430cfd,2026-03-30,2026-04-13,3,2012-02-22,Other,,0,Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay
+ANDA089644|G617a430cfd,2026-09-23,2026-11-28,22,2012-02-22,Other,,0,Next Delivery: February 2027; Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA089645|G258d23c167,2024-05-07,2025-07-03,23,2012-02-22,Other,,0,Limited Supply Available. Next Delivery: July 2025; Estimated Recovery: September 2025
+ANDA089645|G258d23c167,2026-03-16,2026-07-19,19,2012-02-22,Other,,0,Limited Supply Available. Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA089645|G258d23c167,2026-10-15,2026-11-28,9,2012-02-22,Other,,0,Limited Supply Available. Next Delivery: August 2027; Estimated Recovery: September 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA089646|G5f779dd566,2024-05-07,2025-01-08,11,2012-02-22,Demand increase for the drug,,0,Next Delivery: July 2025; Estimated Recovery: September 2025
+ANDA089646|G5f779dd566,2025-03-17,2025-03-18,2,2012-02-22,Other,,0,Next Delivery: July 2025; Estimated Recovery: September 2025
+ANDA089646|G5f779dd566,2026-09-16,2026-11-28,27,2012-02-22,Other,,0,Limited Supply Available. Next Delivery and Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA089651|G953f9fd7f8,2024-05-07,2025-07-03,23,2012-02-22,Other,,0,Limited Supply Available. Next Delivery: July 2025; Estimated Recovery: December 2025
+ANDA089651|G953f9fd7f8,2025-12-16,2026-01-14,2,2012-02-22,Other,,0,Limited Supply Available. Next Delivery and Estimated Recovery: March 2026
+ANDA089651|G953f9fd7f8,2026-02-12,2026-02-12,1,2012-02-22,Other,,0,Limited Supply Available. Next Delivery and Estimated Recovery: March 2026
+ANDA089651|G953f9fd7f8,2026-03-16,2026-07-19,19,2012-02-22,Other,,0,Next Delivery: August 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA089651|G953f9fd7f8,2026-10-15,2026-11-28,9,2012-02-22,Other,,0,Limited Supply Available. Next Delivery: January 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay
+ANDA089717|G73631e7630,2024-05-07,2024-07-18,6,2012-01-01,Demand increase for the drug,,0,Additional lots are scheduled for manufacturing and will be available in the May - June 2024 timeframe. Product will be made available as it is released.
+ANDA090034|G3bb7069450,2026-01-14,2026-07-19,25,2021-12-22,Shortage of an active ingredient,,0,On allocation
+ANDA090034|G4c07a69889,2026-01-14,2026-07-19,25,2021-12-22,Shortage of an active ingredient,,0,On allocation
+ANDA090043|Gb43ea93e8b,2025-06-08,2026-04-27,19,2025-04-28,To Be Discontinued,,0,
+ANDA090043|Ge4902512cd,2025-06-08,2026-04-27,19,2025-04-28,To Be Discontinued,,0,
+ANDA090107|G42ac84a01a,2024-05-07,2025-01-17,12,2024-01-26,To Be Discontinued,,0,
+ANDA090107|G8aee5f18ae,2024-05-07,2025-01-17,12,2024-01-26,To Be Discontinued,,0,
+ANDA090108|G2b404f0806,2024-05-07,2025-03-18,20,2023-03-21,Demand increase for the drug,,0,Backorder. Estimated availability TBD
+ANDA090108|G2b404f0806,2026-09-16,2026-11-28,27,2023-03-21,Discontinuation of the manufacture of the drug,,0,Selling through remaining short-dated inventory (Dec 2026).
+ANDA090134|G60c0e7f8fc,2026-09-16,2026-11-28,27,2026-07-30,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA090134|Gcd8e2e6405,2026-09-16,2026-11-28,27,2026-07-30,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA090233|G97238894b0,2026-02-12,2026-11-28,49,2026-01-27,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA090356|G402985cb5a,2024-05-07,2026-01-21,29,2024-02-29,Other,,0,Additional supply anticipated early 2026
+ANDA090696|G78c7c1bb0d,2026-03-16,2026-05-11,9,2020-04-02,Demand increase for the drug,,0,"Estimated recovery: mid-May 2026; Distributed by Avet Pharmaceuticals, Inc."
+ANDA090696|G78c7c1bb0d,2026-06-22,2026-10-05,19,2020-04-02,Demand increase for the drug,,0,Estimated recovery: TBD; Distributed by Sagent Pharmaceuticals
+ANDA090713|Gaead99338d,2025-12-09,2026-10-26,51,2025-11-14,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA090850|G1f5f2bbcda,2024-07-16,2024-07-18,2,2020-04-02,Delay in shipping of the drug,,0,
+ANDA090866|G31747d3aad,2025-12-09,2026-11-16,53,2025-11-19,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA090866|G80f6fb5826,2025-12-09,2026-11-16,53,2025-11-19,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA090866|Gb8d0bbfdac,2025-12-09,2026-11-16,53,2025-11-19,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA090866|Gdeb4106f91,2025-12-09,2026-11-16,53,2025-11-19,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA091169|G09f02a576a,2025-07-03,2026-06-22,25,2025-06-26,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA091169|Gb532ca6327,2025-07-03,2026-06-22,25,2025-06-26,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA091181|G204f80fabb,2026-06-01,2026-11-28,35,2021-02-17,Other,,0,Check wholesalers for inventory
+ANDA091205|G402985cb5a,2024-05-07,2024-05-07,1,2024-02-29,Shortage of an active ingredient,,0,Resupply TBD
+ANDA091205|G402985cb5a,2024-09-29,2025-01-08,5,2024-02-29,Shortage of an active ingredient,,0,API Shortages
+ANDA091205|G402985cb5a,2025-06-08,2025-06-11,2,2024-02-29,Shortage of an active ingredient,,0,Estimated recovery: 30-45 Days
+ANDA091280|G1df6c68b7b,2025-01-08,2025-08-03,14,2024-12-05,To Be Discontinued,,0,Discontinuing for business reasons
+ANDA091589|Gadb7297a25,2025-07-03,2026-06-15,24,2025-06-16,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA091693|G61c145c29a,2025-01-17,2025-12-16,15,2025-01-08,To Be Discontinued,,0,
+ANDA091695|G021657bac1,2024-06-12,2025-03-18,17,2023-07-26,Shortage of an active ingredient,,0,
+ANDA091695|G021657bac1,2025-12-09,2026-07-13,26,2023-07-26,Shortage of an active ingredient,,0,Estimated recovery: July 2026
+ANDA091695|G021657bac1,2026-09-16,2026-11-28,27,2023-07-26,Other,,0,Estimated recovery: December 2026
+ANDA091695|G09b54189b6,2024-05-07,2025-03-18,20,2023-07-26,Shortage of an active ingredient,,0,
+ANDA091695|G74a3f82010,2024-05-07,2024-09-29,7,2023-07-26,Shortage of an active ingredient,,0,
+ANDA091695|G74a3f82010,2025-01-08,2025-03-18,10,2023-07-26,Shortage of an active ingredient,,0,
+ANDA091695|G74a3f82010,2026-01-14,2026-06-15,20,2023-07-26,Shortage of an active ingredient,,0,Estimated recovery: June 2026
+ANDA091695|G74a3f82010,2026-11-15,2026-11-28,3,2023-07-26,Other,,0,Estimated recovery: December 2026
+ANDA091695|Ged048eac04,2024-06-12,2025-03-18,17,2023-07-26,Shortage of an active ingredient,,0,
+ANDA091695|Ged048eac04,2025-12-09,2026-02-12,6,2023-07-26,Shortage of an active ingredient,,0,Unavailable
+ANDA091695|Ged048eac04,2026-09-16,2026-11-28,27,2023-07-26,Other,,0,Estimated recovery: December 2026
+ANDA200562|G9e6c7bb555,2025-12-09,2026-07-19,27,2025-08-15,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA200562|Gea2dc07004,2025-12-09,2026-07-19,27,2025-08-15,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA200675|Gc07ff0c249,2025-08-03,2026-07-13,27,2025-07-17,To Be Discontinued,,0,Discontinuation is for the “NovaPlus” label product only.
+ANDA200690|G47c2782d8b,2026-10-23,2026-11-28,6,2026-10-22,To Be Discontinued,,0,A business decision was made was discontinue manufacture of the drug product.
+ANDA200690|G61d4eb5157,2026-10-23,2026-11-28,6,2026-10-22,To Be Discontinued,,0,A business decision was made was discontinue manufacture of the drug product.
+ANDA200753|G73631e7630,2024-11-02,2025-03-18,13,2012-01-01,Delay in shipping of the drug,,0,Recovery: March 2025
+ANDA200815|G19c7972399,2026-10-07,2026-11-28,12,2026-10-07,To Be Discontinued,,0,Discontinuation in the manufacturing of the drug product
+ANDA200815|G583e71fafd,2026-10-07,2026-11-28,12,2026-10-07,To Be Discontinued,,0,Discontinuation in the manufacturing of the drug product
+ANDA200815|Ga1f1862a48,2026-10-07,2026-11-28,12,2026-10-07,To Be Discontinued,,0,Discontinuation in the manufacturing of the drug product
+ANDA200833|G28b7963d25,2026-07-06,2026-11-28,30,2026-06-30,To Be Discontinued,,0,"Marketed by Sandoz, Inc.; Discontinuation of the manufacture of the drug"
+ANDA200833|G2a80d7f487,2026-07-06,2026-11-28,30,2026-06-30,To Be Discontinued,,0,"Marketed by Sandoz, Inc.; Discontinuation of the manufacture of the drug"
+ANDA200855|G0dd1d5c313,2024-11-02,2025-02-20,9,2012-01-01,Delay in shipping of the drug,,0,Recovery: October 2024
+ANDA200881|G274b7c7834,2025-12-09,2026-10-26,51,2025-11-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA200881|G31dea7ec0a,2025-12-09,2026-10-26,51,2025-11-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA200881|Gc7992bfd95,2025-12-09,2026-10-26,51,2025-11-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA200881|Geb7f0a6323,2025-12-09,2026-10-26,51,2025-11-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA201072|G1e2d643ca7,2024-09-29,2024-12-01,4,2020-04-10,Demand increase for the drug,,0,Backordered. Next release November 2024; Check wholesalers for inventory
+ANDA201072|G1e2d643ca7,2025-12-09,2026-11-28,54,2020-04-10,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA201679|Gdc25831a90,2026-04-13,2026-11-28,42,2026-04-10,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA201692|Ga85a9a8177,2024-05-07,2024-05-15,2,2023-03-21,Demand increase for the drug,,0,
+ANDA201746|G79564df8dc,2026-03-30,2026-11-28,44,2026-03-26,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA201833|Gf4d2101512,2024-05-07,2025-08-03,24,2018-06-21,Other,,0,This presentation is temporarily on backorder. Recovery is TBD at this time.
+ANDA201835|Gaa5064ff18,2026-07-13,2026-11-28,29,2021-12-15,Shortage of an active ingredient,,0,Estimated recovery: April 2027
+ANDA201835|Gbbe55b4dbb,2026-09-16,2026-10-10,18,2021-12-15,Shortage of an active ingredient,,0,"Estimated recovery: November 2026,"
+ANDA202239|G25bd3190eb,2025-03-17,2026-03-02,14,2025-03-04,To Be Discontinued,,0,
+ANDA202239|G3009f03d2d,2025-03-17,2026-03-02,14,2025-03-04,To Be Discontinued,,0,
+ANDA202239|G72537c22a7,2025-03-17,2026-03-02,14,2025-03-04,To Be Discontinued,,0,
+ANDA202239|G7be733f815,2025-03-17,2026-03-02,14,2025-03-04,To Be Discontinued,,0,
+ANDA202239|Gc52e5a9f5d,2025-03-17,2026-03-02,14,2025-03-04,To Be Discontinued,,0,
+ANDA202239|Gd9b9c826c1,2025-03-17,2026-03-02,14,2025-03-04,To Be Discontinued,,0,
+ANDA202424|G4700fb329b,2024-11-02,2026-11-28,71,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: April 2027
+ANDA202424|G9b9b28d67f,2024-11-02,2026-11-28,71,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: April 2027
+ANDA202424|Gca1c7f201a,2024-11-02,2026-11-28,71,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: April 2027
+ANDA202424|Ge86e4d9769,2024-11-02,2026-11-28,71,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: April 2027
+ANDA202424|Ged60755f10,2024-11-02,2026-11-28,71,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: April 2027
+ANDA202424|Geee507f6e9,2024-11-02,2026-11-28,71,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: April 2027
+ANDA202432|Gf7b6d1b7d2,2024-05-07,2024-09-29,7,2017-03-01,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: September 2024; Estimated Recovery: December 2024
+ANDA202432|Gf7b6d1b7d2,2026-10-15,2026-10-17,3,2017-03-01,Other,,0,Limited Supply Available. Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA202494|Gf7b6d1b7d2,2024-05-07,2025-12-16,26,2017-03-01,Other,,0,Discontinuation of the manufacture of the drug
+ANDA202494|Gf7b6d1b7d2,2026-01-20,2026-01-21,2,2017-03-01,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA202494|Gf7b6d1b7d2,2026-02-24,2026-10-26,45,2017-03-01,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA202583|G1f3904b7a5,2024-05-07,2026-06-01,44,2023-11-03,Demand increase for the drug,,0,Limited Availability
+ANDA202608|G021657bac1,2024-05-07,2026-06-15,46,2023-07-26,Shortage of an active ingredient,,0,Allocation to all customers.
+ANDA202608|G74a3f82010,2024-05-07,2026-06-15,46,2023-07-26,Shortage of an active ingredient,,0,Currently not marketed
+ANDA202608|Ged048eac04,2024-05-07,2026-06-15,46,2023-07-26,Shortage of an active ingredient,,0,Currently not marketed
+ANDA202725|G4857af5ed1,2025-12-09,2026-11-28,54,2023-01-19,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA202725|G5c98b566f8,2025-12-09,2026-11-28,54,2023-01-19,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA202725|G5da0ea60aa,2025-12-09,2026-11-28,54,2023-01-19,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA202802|G3f4637b1b6,2025-06-11,2025-06-11,1,2023-07-14,Other,,0,Limited Availability
+ANDA202802|G3f4637b1b6,2025-08-03,2025-12-16,3,2023-07-14,Other,,0,Estimated availability: December 2025
+ANDA202802|G3f4637b1b6,2026-02-24,2026-03-16,3,2023-07-14,Other,,0,Limited Availability
+ANDA202802|G9744b1d3be,2025-06-11,2025-06-11,1,2023-07-14,Other,,0,Limited Availability
+ANDA202802|G9744b1d3be,2025-08-03,2026-03-16,10,2023-07-14,Other,,0,Estimated recovery: March 2026
+ANDA202802|G9744b1d3be,2026-06-22,2026-07-13,4,2023-07-14,Other,,0,Estimated recovery: TBD
+ANDA202802|Ga8cc0d835e,2025-06-11,2025-12-16,5,2023-07-14,Other,,0,Estimated availability: January 2026
+ANDA202802|Ga8cc0d835e,2026-02-12,2026-05-04,11,2023-07-14,Other,,0,Estimated recovery: April 2026
+ANDA202802|Ga8cc0d835e,2026-06-22,2026-07-13,4,2023-07-14,Other,,0,Estimated recovery: TBD
+ANDA202802|Gdbb16fba17,2025-06-11,2025-06-11,1,2023-07-14,Other,,0,Limited Availability
+ANDA202802|Gdbb16fba17,2025-08-03,2025-12-16,3,2023-07-14,Other,,0,Estimated availability: February 2026
+ANDA202802|Gdbb16fba17,2026-01-20,2026-03-16,6,2023-07-14,Other,,0,Estimated recovery: March 2026
+ANDA202802|Gdbb16fba17,2026-07-13,2026-07-13,1,2023-07-14,Other,,0,Estimated recovery: TBD
+ANDA202802|Gdde0f73739,2026-01-14,2026-02-12,4,2023-07-14,Other,,0,Limited Availability
+ANDA202802|Gee69fc5c64,2025-08-03,2025-12-16,3,2023-07-14,Other,,0,Estimated availability: January 2026
+ANDA202802|Gee69fc5c64,2026-02-12,2026-03-30,6,2023-07-14,Other,,0,Estimated recovery: May 2026
+ANDA202802|Gee69fc5c64,2026-06-08,2026-07-13,6,2023-07-14,Other,,0,Estimated recovery: TBD
+ANDA202802|Gf103462e50,2026-02-24,2026-03-16,3,2023-07-14,Other,,0,Estimated recovery: March 2026
+ANDA202827|G3f4637b1b6,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,Available on allocation
+ANDA202827|G9744b1d3be,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,Available on allocation
+ANDA202827|Ga8cc0d835e,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,Available on allocation
+ANDA202827|Gdbb16fba17,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,Available on allocation
+ANDA202827|Gdde0f73739,2025-08-03,2026-11-28,55,2023-07-14,Shortage of an active ingredient,,0,Available on allocation
+ANDA202827|Gee69fc5c64,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,Available on allocation
+ANDA202827|Gf103462e50,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,Available on allocation
+ANDA202830|G3f4637b1b6,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Shortage of an active ingredient
+ANDA202830|G9744b1d3be,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Shortage of an active ingredient
+ANDA202830|Ga8cc0d835e,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Shortage of an active ingredient
+ANDA202830|Gdbb16fba17,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Shortage of an active ingredient
+ANDA202830|Gee69fc5c64,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Shortage of an active ingredient
+ANDA202830|Gf103462e50,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Shortage of an active ingredient
+ANDA202835|G3f4637b1b6,2024-05-07,2025-08-03,24,2023-07-14,Shortage of an active ingredient,,0,Allocating limited inventory
+ANDA202835|G9744b1d3be,2024-05-07,2025-08-03,24,2023-07-14,Shortage of an active ingredient,,0,Allocating limited inventory
+ANDA202835|G9744b1d3be,2026-01-14,2026-02-12,4,2023-07-14,Shortage of an active ingredient,,0,Unavailable
+ANDA202835|Ga8cc0d835e,2024-05-07,2025-08-03,24,2023-07-14,Shortage of an active ingredient,,0,Allocating limited inventory
+ANDA202835|Ga8cc0d835e,2026-02-24,2026-03-02,2,2023-07-14,Shortage of an active ingredient,,0,Unavailable
+ANDA202835|Gdbb16fba17,2024-05-07,2025-08-03,24,2023-07-14,Shortage of an active ingredient,,0,Allocating limited inventory
+ANDA202835|Gdde0f73739,2024-05-07,2026-01-21,29,2023-07-14,Shortage of an active ingredient,,0,Shortage of an active ingredient
+ANDA202835|Gee69fc5c64,2024-05-07,2025-08-03,24,2023-07-14,Shortage of an active ingredient,,0,Allocating limited inventory
+ANDA202835|Gee69fc5c64,2026-01-14,2026-03-02,6,2023-07-14,Shortage of an active ingredient,,0,Unavailable
+ANDA202835|Gf103462e50,2024-05-07,2025-08-03,24,2023-07-14,Shortage of an active ingredient,,0,Allocating limited inventory
+ANDA202835|Gf103462e50,2026-02-12,2026-04-06,7,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA202981|G9b5f45994e,2024-05-07,2025-01-17,12,2017-03-01,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: January 2025; Estimated Recovery: March 2025
+ANDA202981|G9b5f45994e,2026-03-16,2026-04-13,5,2017-03-01,Other,,0,Next Delivery: April 2026; Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA202981|G9b5f45994e,2026-09-16,2026-10-10,18,2017-03-01,Other,,0,Limited Supply Available. Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+ANDA202981|G9b5f45994e,2026-11-15,2026-11-28,3,2017-03-01,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: February 2027; Estimated Recovery: March 2027
+ANDA203040|G259bc08c3b,2024-05-07,2026-03-16,33,2018-02-20,Demand increase for the drug,,0,
+ANDA203040|G4ffea43559,2024-05-07,2026-11-28,78,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA203129|G9db28e087a,2024-06-08,2024-06-12,2,2019-02-08,Demand increase for the drug,,0,6 month expiry available upon request.
+ANDA203129|G9db28e087a,2024-09-29,2026-07-19,45,2019-02-08,Demand increase for the drug,,0,New NDC 76045-0210-10 (RFID)
+ANDA203236|G772ddaa28f,2026-09-16,2026-11-28,27,2026-09-11,To Be Discontinued,,0,Supply expected to exhaust November 2026; Discontinuation of the manufacture of the drug
+ANDA203236|Ge77a219857,2026-05-11,2026-11-28,38,2026-05-06,To Be Discontinued,,0,Supply expected to exhaust late June 2026; Discontinuation of the manufacture of the drug
+ANDA203238|G772ddaa28f,2026-05-11,2026-11-28,38,2026-05-06,To Be Discontinued,,0,Supply expected to exhaust late June 2026; Discontinuation of the manufacture of the drug
+ANDA203242|G05d16f1dfe,2025-01-17,2026-11-28,67,2018-03-23,Other,,0,Estimated recovery: TBD
+ANDA203242|Geade84448a,2024-05-07,2026-11-28,78,2018-03-23,Other,,0,Estimated recovery: TBD
+ANDA203449|Gf7b6d1b7d2,2024-05-07,2024-12-01,10,2017-03-01,Demand increase for the drug,,0,On allocation
+ANDA203449|Gf7b6d1b7d2,2026-05-25,2026-11-28,36,2017-03-01,Demand increase for the drug,,0,Available on allocation
+ANDA203451|Gc319ee88c7,2024-05-07,2024-12-01,10,2022-01-13,Demand increase for the drug,,0,On allocation
+ANDA203451|Gc319ee88c7,2026-03-02,2026-06-29,17,2022-01-13,Demand increase for the drug,,0,Avaiable on allocation
+ANDA203451|Gc319ee88c7,2026-10-15,2026-11-28,9,2022-01-13,Demand increase for the drug,,0,
+ANDA203460|G78c7c1bb0d,2024-11-25,2025-06-08,13,2020-04-02,Demand increase for the drug,,0,Not available at this time.
+ANDA203460|G78c7c1bb0d,2026-04-13,2026-11-28,42,2020-04-02,Demand increase for the drug,,0,Next release December 2026. Check wholesalers for inventory.
+ANDA203482|Ge24b1fcd78,2024-05-07,2025-03-18,20,2024-04-30,To Be Discontinued,,0,Business-related decision to discontinue the product.
+ANDA203482|Ge5c3005880,2024-05-07,2025-03-18,20,2024-04-30,To Be Discontinued,,0,Business-related decision to discontinue the product.
+ANDA203513|G5e4d739227,2026-03-02,2026-11-28,47,2026-02-27,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA203719|Gc7de2134b3,2026-01-20,2026-11-28,51,2026-01-20,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA203846|G29b506237c,2024-05-07,2025-03-18,20,2023-03-17,Shortage of an active ingredient,,0,
+ANDA203859|G887f9b44ea,2026-11-28,2026-11-28,1,2026-11-24,To Be Discontinued,,0,A business decision has been made to discontinue this product.
+ANDA203869|Ga7439a552a,2026-07-06,2026-11-28,30,2026-06-29,To Be Discontinued,,0,Marketed by Sagent Pharmaceuticals; Discontinuation of the manufacture of the drug
+ANDA203895|G036ae16581,2024-09-29,2024-09-29,1,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA203895|Gf6c472e5d1,2025-02-20,2025-02-20,1,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA203972|G1e2d643ca7,2024-09-29,2024-11-02,2,2020-04-10,Other,,0,Recovery: TBD
+ANDA203972|G1e2d643ca7,2025-01-17,2025-01-17,1,2020-04-10,Demand increase for the drug,,0,Please check wholesalers for inventory
+ANDA203972|G1e2d643ca7,2026-10-15,2026-11-28,9,2020-04-10,Other,,0,Please check wholesalers for inventory
+ANDA204023|G1e2d643ca7,2024-05-07,2026-11-28,78,2020-04-10,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA204037|Gd13e3154b2,2025-12-09,2026-07-19,27,2025-09-11,To Be Discontinued,,0,Hikma has permanently discontinued (NDC 0054-0390-41) for the 15 mL bottle configuration. Hikma will continue to distribute Oxycodone Hydrochloride Oral Solution 5 mg/5 mL in the 500 mL bottle (NDC 0054-0390-63).
+ANDA204161|G720def4be6,2026-09-16,2026-11-28,27,2026-08-31,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA204161|G78ac05d822,2026-09-16,2026-11-28,27,2026-08-31,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA204161|Ge650242f32,2026-09-16,2026-11-28,27,2026-08-31,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA204161|Ge7b6a48cd8,2026-09-16,2026-11-28,27,2026-08-31,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA204197|G55e8f46f4f,2024-09-29,2025-08-03,18,2024-09-09,To Be Discontinued,,0,
+ANDA204197|Gea2dc07004,2024-09-29,2025-08-03,18,2024-09-09,To Be Discontinued,,0,
+ANDA204216|Geade84448a,2025-06-08,2025-06-11,2,2018-03-26,Delay in shipping of the drug,,0,Recovery: late April 2025
+ANDA204305|Gea99b194ee,2025-07-03,2026-06-15,24,2025-06-16,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA204393|G3f8c6ead95,2024-09-29,2025-01-08,5,2017-10-31,Shortage of an active ingredient,,0,
+ANDA204393|G3f8c6ead95,2025-03-17,2025-08-03,6,2017-10-31,Demand increase for the drug,,0,On allocation
+ANDA204393|G3f8c6ead95,2026-11-15,2026-11-28,3,2017-10-31,Demand increase for the drug,,0,On allocation
+ANDA204393|G95e7ca11b0,2025-08-03,2025-08-03,1,2017-10-31,Demand increase for the drug,,0,On allocation
+ANDA204393|G95e7ca11b0,2026-11-15,2026-11-28,3,2017-10-31,Demand increase for the drug,,0,On allocation
+ANDA205046|G1e2d643ca7,2024-11-25,2026-10-17,64,2020-04-10,Demand increase for the drug,,0,Product temporarily on backorder. Additional lots will be available in the September 2026 timeframe.
+ANDA205050|G8d2cb92576,2026-07-13,2026-11-28,29,2026-07-07,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA205327|G021657bac1,2025-06-08,2026-11-28,58,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+ANDA205327|G07f4cb464c,2025-06-08,2026-11-28,58,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+ANDA205327|G09b54189b6,2025-06-08,2026-11-28,58,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+ANDA205327|G74a3f82010,2025-06-08,2026-11-28,58,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+ANDA205327|Ged048eac04,2025-06-08,2026-11-28,58,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+ANDA205459|G083e77a190,2025-08-03,2026-07-19,28,2025-07-29,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA205487|G324f4f4cdc,2026-05-11,2026-07-19,11,2023-04-28,Demand increase for the drug,,0,Estimated recovery: TBD; Check wholesalers for inventory
+ANDA205612|G4fd6b12456,2025-02-21,2026-11-28,62,2018-03-23,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA205612|Gace20ce786,2024-09-29,2024-11-02,2,2018-03-23,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA205622|Gf24c380f46,2026-09-18,2026-11-28,26,2026-09-18,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+ANDA205758|G13211c0576,2025-06-08,2025-08-03,4,2017-11-03,Demand increase for the drug,,0,Additional lots will be available in the May 2025 timeframe. Product will be made available as it is released.
+ANDA205758|G13211c0576,2026-02-12,2026-06-15,17,2017-11-03,Demand increase for the drug,,0,Product temporarily on backorder. Additional lots will be available in the May 2026 timeframe.
+ANDA205758|G13211c0576,2026-09-21,2026-10-10,15,2017-11-03,Demand increase for the drug,,0,Additional lots will be available in the October 2026 timeframe. Product will be made available as it is released.
+ANDA205758|G95e7ca11b0,2026-06-22,2026-06-29,2,2017-11-03,Demand increase for the drug,,0,Additional lots will be available in the July 2026 timeframe. Product will be made available as it is released.
+ANDA205758|G95e7ca11b0,2026-09-16,2026-10-10,18,2017-11-03,Demand increase for the drug,,0,Additional lots are scheduled to be manufactured. Product will be made available as it is released.
+ANDA205758|Gacd9d9e4dc,2026-03-16,2026-06-15,14,2017-11-03,Demand increase for the drug,,0,Product temporarily on backorder. Additional lots will be available in the May 2026 timeframe.
+ANDA205775|G5fa62d552f,2026-10-15,2026-11-28,9,2026-10-14,To Be Discontinued,,0,A business decision was made to withdraw from sale.
+ANDA205775|G9c93263244,2026-10-15,2026-11-28,9,2026-10-14,To Be Discontinued,,0,A business decision was made to withdraw from sale.
+ANDA205823|G4857af5ed1,2024-05-07,2026-11-28,78,2023-01-19,Shortage of an active ingredient,,0,Not available. Long-term backorder for all NDCs. No estimated release date at this time.
+ANDA205823|G5c98b566f8,2024-05-07,2026-11-28,78,2023-01-19,Shortage of an active ingredient,,0,Not available. Long-term backorder for all NDCs. No estimated release date at this time.
+ANDA205823|G5da0ea60aa,2024-05-07,2026-11-28,78,2023-01-19,Shortage of an active ingredient,,0,Not available. Long-term backorder for all NDCs. No estimated release date at this time.
+ANDA205823|Ge7006367df,2024-05-07,2026-11-28,78,2023-01-19,Shortage of an active ingredient,,0,Not available. Long-term backorder for all NDCs. No estimated release date at this time.
+ANDA205867|G1e2d643ca7,2024-07-16,2024-11-02,4,2020-04-10,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA205867|G1e2d643ca7,2025-06-08,2025-08-03,4,2020-04-10,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA206126|G4715a4d387,2024-09-29,2025-02-21,11,2022-10-05,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA206126|G4715a4d387,2026-06-08,2026-11-28,34,2022-10-05,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA206191|Ga36c7bd8ad,2024-05-07,2024-06-08,3,2022-01-13,Demand increase for the drug,,0,Next Delivery: June 2024; Estimated Recovery: December 2024
+ANDA206191|Ga36c7bd8ad,2026-05-25,2026-06-15,4,2022-01-13,Other,,0,Labeler: Hospira Inc.
+ANDA206191|Ga36c7bd8ad,2026-09-16,2026-11-28,27,2022-01-13,Other,,0,Labeler: Hospira Inc.
+ANDA206197|Gbdfa675b68,2026-04-13,2026-11-28,42,2026-04-08,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA206206|G6084aef718,2024-09-29,2025-01-08,5,2023-02-15,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA206223|Gcd4bd86324,2024-09-29,2025-01-08,5,2022-06-28,Demand increase for the drug,,0,Backordered. Next release December 2024. Check wholesalers for inventory.
+ANDA206369|G4e7757886a,2024-06-08,2024-06-12,2,2021-11-23,Demand increase for the drug,,0,Additional lots will be available in the June 2024 timeframe. Product will be made available as it is released.
+ANDA206369|G4e7757886a,2024-11-25,2024-12-01,2,2021-11-23,Demand increase for the drug,,0,Additional lots will be available in the November 2024 timeframe. Product will be made available as it is released.
+ANDA206369|G4e7757886a,2026-10-23,2026-11-28,6,2021-11-23,Demand increase for the drug,,0,Additional lots will be available in the November 2026 timeframe. Product will be made available as it is released.
+ANDA206497|G2be1c33f4f,2025-03-17,2025-03-18,2,2025-02-28,Shortage of an active ingredient,,0,Resupply: Q2 2025
+ANDA206497|G2be1c33f4f,2026-02-12,2026-03-02,3,2025-02-28,To Be Discontinued,,0,Permanent discontinuation in the manufacturing of the drug.
+ANDA206497|G65a6b80951,2025-03-17,2025-03-18,2,2025-02-28,Shortage of an active ingredient,,0,Resupply: Q2 2025
+ANDA206497|G65a6b80951,2026-02-12,2026-03-02,3,2025-02-28,To Be Discontinued,,0,Permanent discontinuation in the manufacturing of the drug.
+ANDA206497|G8b36860aaa,2025-03-17,2025-03-18,2,2025-02-28,Shortage of an active ingredient,,0,Resupply: Q2 2025
+ANDA206497|G8b36860aaa,2026-02-12,2026-03-02,3,2025-02-28,To Be Discontinued,,0,Permanent discontinuation in the manufacturing of the drug.
+ANDA206497|Gf37f482ea8,2025-03-17,2025-03-18,2,2025-02-28,Shortage of an active ingredient,,0,Resupply: Q2 2025
+ANDA206497|Gf37f482ea8,2026-02-12,2026-03-02,3,2025-02-28,To Be Discontinued,,0,Permanent discontinuation in the manufacturing of the drug.
+ANDA206670|G41c658dd72,2025-02-26,2025-03-18,3,2020-05-06,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA206670|Gf871dd1a66,2024-07-16,2024-09-29,3,2020-05-06,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA206670|Gf871dd1a66,2025-02-26,2025-03-18,3,2020-05-06,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA206687|G081c3d5fe0,2026-10-15,2026-11-28,9,2016-03-23,Other,,0,Next release November 2026. Check wholesalers for inventory.
+ANDA206688|G9b5f45994e,2024-07-16,2025-06-08,17,2017-07-24,Demand increase for the drug,,0,Backordered. Next release not available at this time. Check wholesalers for inventory
+ANDA206688|G9b5f45994e,2026-01-14,2026-05-25,17,2017-07-24,Other,,0,Next release May 2026. Check wholesalers for inventory.
+ANDA206688|Gf7b6d1b7d2,2025-06-11,2025-08-03,3,2017-07-24,Other,,0,Backordered. Next release July 2025. Check wholesalers for inventory.
+ANDA206774|Gdd8a9e22e9,2025-01-08,2025-06-11,12,2023-02-10,To Be Discontinued,,0,Marketed by BluePoint Laboratories
+ANDA206775|G324f4f4cdc,2024-09-29,2024-09-29,1,2023-04-28,Requirements related to complying with good manufacturing practices,,0,Resupply TBD
+ANDA206775|G324f4f4cdc,2026-01-14,2026-11-28,52,2023-04-28,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug and SKU is non-Exempt by FDA
+ANDA206781|G9db28e087a,2024-05-07,2025-02-11,15,2019-02-08,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA206781|G9db28e087a,2025-02-21,2026-03-16,17,2019-02-08,Demand increase for the drug,,0,Unavailable
+ANDA206812|G580fe4ee34,2025-12-09,2026-09-26,36,2025-09-29,To Be Discontinued,,0,Discontinuation of the manufacture of the drug; Distributed by Sandoz Inc.
+ANDA206812|G6e74645640,2025-12-09,2026-09-26,36,2025-09-29,To Be Discontinued,,0,Discontinuation of the manufacture of the drug; Distributed by Sandoz Inc.
+ANDA207182|G259bc08c3b,2026-09-21,2026-10-02,10,2018-06-13,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207182|G4ffea43559,2025-01-17,2025-02-11,4,2018-06-13,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207182|G4ffea43559,2026-06-08,2026-07-06,5,2018-06-13,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207182|G4ffea43559,2026-09-21,2026-10-02,10,2018-06-13,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207183|G251081468f,2025-01-17,2025-02-11,4,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207183|G251081468f,2025-08-03,2025-08-03,1,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207183|G251081468f,2026-06-08,2026-06-15,2,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207183|Gf6c472e5d1,2024-11-25,2025-02-20,8,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207183|Gf6c472e5d1,2025-06-11,2025-06-11,1,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207183|Gf6c472e5d1,2026-02-24,2026-06-01,14,2018-02-20,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA207241|Gee488883a4,2024-05-07,2024-09-29,7,2018-03-23,Delay in shipping of the drug,,0,Next release not available at this time. Check wholesalers for inventory.
+ANDA207241|Gee488883a4,2025-01-08,2025-02-26,8,2018-03-23,Demand increase for the drug,,0,Next release March 2025. Check wholesalers for inventory.
+ANDA207241|Gee488883a4,2025-06-11,2025-07-03,2,2018-03-23,Delay in shipping of the drug,,0,Backordered. Next release October 2025. Check wholesalers for inventory.
+ANDA207271|G53e6cf5f4e,2026-09-16,2026-11-28,27,2026-08-25,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA207310|Gf4d2101512,2024-11-02,2025-03-18,13,2021-12-10,Demand increase for the drug,,0,
+ANDA207324|G324f4f4cdc,2025-08-03,2026-07-19,28,2023-04-28,Demand increase for the drug,,0,"Estimated recovery: end of June 2026; Distributed by BPI Labs, LLC"
+ANDA207388|G4700fb329b,2024-09-29,2026-05-18,36,2022-10-12,Other,,0,Supporting contracted business only
+ANDA207388|G9b9b28d67f,2024-09-29,2025-06-11,16,2022-10-12,Other,,0,Supporting contracted business only; Resupply Q2 2025
+ANDA207388|G9b9b28d67f,2025-12-09,2026-02-12,6,2022-10-12,Other,,0,Supporting only contracted volume
+ANDA207388|G9b9b28d67f,2026-05-11,2026-05-18,2,2022-10-12,Other,,0,Supporting contracted business only
+ANDA207388|G9b9b28d67f,2026-06-08,2026-06-15,2,2022-10-12,Demand increase for the drug,,0,Estimated recovery: 5 days
+ANDA207388|Gca1c7f201a,2024-09-29,2026-04-06,30,2022-10-12,Other,,0,Supporting only contracted volume
+ANDA207388|Gca1c7f201a,2026-05-11,2026-05-18,2,2022-10-12,Other,,0,Supporting contracted business only
+ANDA207388|Ge86e4d9769,2024-09-29,2025-06-08,15,2022-10-12,Other,,0,Supporting contracted business only; Resupply Q3 2025
+ANDA207388|Ge86e4d9769,2025-12-09,2026-02-12,6,2022-10-12,Other,,0,Estimated availability: 2/20/2026
+ANDA207388|Ge86e4d9769,2026-05-11,2026-07-06,9,2022-10-12,Demand increase for the drug,,0,Estimated recovery: 10 days
+ANDA207388|Ged60755f10,2024-11-02,2025-06-08,14,2022-10-12,Other,,0,Supporting contracted business only; Resupply Q3 2025
+ANDA207388|Ged60755f10,2025-12-09,2026-03-23,10,2022-10-12,Other,,0,Estimated availability: 3/31/2026
+ANDA207388|Ged60755f10,2026-04-27,2026-06-15,8,2022-10-12,Demand increase for the drug,,0,Estimated recovery: 10 days
+ANDA207388|Ged60755f10,2026-11-28,2026-11-28,1,2022-10-12,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA207433|Gdb74cd21c9,2025-12-09,2026-07-19,27,2025-08-12,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA207449|Gd836a3b0b8,2024-11-02,2025-03-18,13,2022-02-14,Demand increase for the drug,,0,
+ANDA207449|Gd836a3b0b8,2026-11-15,2026-11-16,2,2022-02-14,Demand increase for the drug,,0,Check wholesalers for inventory
+ANDA207475|G904e7131c0,2024-07-16,2024-11-02,4,2020-12-21,Other,,0,Manufacturing capacity
+ANDA207475|G904e7131c0,2025-07-03,2025-12-16,4,2020-12-21,Regulatory delay,,0,30 days
+ANDA207475|G904e7131c0,2026-11-28,2026-11-28,1,2020-12-21,Demand increase for the drug,,0,Estimated recovery: January 2027
+ANDA207518|G1dd0e264ab,2026-09-16,2026-11-28,27,2020-12-18,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA207518|G904e7131c0,2026-06-15,2026-11-28,33,2020-12-18,Other,,0,Estimated recovery: TBD
+ANDA207707|Gcc7675e58e,2025-06-08,2026-11-28,58,2017-11-06,Demand increase for the drug,,0,Product temporarily on backorder. Additional lots will be available in the February 2027 timeframe.
+ANDA207903|G4ff4e9917c,2024-09-29,2025-08-03,18,2024-09-20,To Be Discontinued,,0,
+ANDA208017|Gba333cbe86,2026-05-11,2026-11-28,38,2018-06-14,Other,,0,Estimated recovery: TBD
+ANDA208084|G18e6c46cae,2026-01-14,2026-07-19,25,2023-03-21,Other,,0,Estimated recovery: July 2026
+ANDA208084|G18e6c46cae,2026-09-21,2026-11-28,24,2023-03-21,Demand increase for the drug,,0,Estimated recovery: January 2027
+ANDA208084|Gc611ebe104,2025-02-26,2025-03-18,3,2023-03-21,Delay in shipping of the drug,,0,Recovery: February 2025
+ANDA208084|Gc611ebe104,2025-12-09,2026-02-12,6,2023-03-21,Demand increase for the drug,,0,Estimated recovery: March 2026
+ANDA208084|Gc611ebe104,2026-09-16,2026-10-17,21,2023-03-21,Other,,0,Estimated recovery: October 2026
+ANDA208084|Gddb7125c98,2025-07-03,2025-08-03,2,2023-03-21,Demand increase for the drug,,0,Estimated recovery: September 2025
+ANDA208084|Gddb7125c98,2026-04-27,2026-06-01,6,2023-03-21,Other,,0,Estimated recovery: May 2026
+ANDA208231|Gec06c50d35,2026-09-21,2026-11-28,24,2026-09-21,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA208234|Gc1c9e08ca9,2026-07-06,2026-11-28,30,2026-07-02,To Be Discontinued,,0,"Discontinuation of the manufacture of the drug; Distributed by Sandoz, Inc."
+ANDA208266|G35fc31bc57,2024-06-08,2024-07-18,4,2020-04-10,Other,,0,Please check wholesalers for inventory
+ANDA208266|G35fc31bc57,2025-02-02,2025-08-03,12,2020-04-10,Demand increase for the drug,,0,Please check wholesalers for inventory
+ANDA208266|G35fc31bc57,2026-06-08,2026-11-28,34,2020-04-10,Other,,0,Estimated recovery: TBD; Please check wholesalers for inventory
+ANDA208292|Gb4e42f248d,2024-09-29,2025-08-03,18,2024-09-20,To Be Discontinued,,0,
+ANDA208317|Gd63a956081,2026-05-11,2026-11-28,38,2026-05-07,To Be Discontinued,,0,Discontinuation of the manufacturer of the drug
+ANDA208328|G2415de449e,2026-06-22,2026-11-28,32,2026-06-15,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA208328|G72ddda1113,2026-06-22,2026-11-28,32,2026-06-15,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA209047|Ge981d7c52c,2025-02-20,2026-01-21,14,2025-02-12,To Be Discontinued,,0,Discontinuation of manufacture of drug based on business decision
+ANDA209065|G1e2d643ca7,2025-08-03,2025-08-03,1,2020-04-10,Demand increase for the drug,,0,Distributed by Avenacy; Contact information: 877-283-6229
+ANDA209065|G1e2d643ca7,2026-10-01,2026-11-28,16,2020-04-10,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug; Distributed by Avenacy; Contact information: 877-283-6229
+ANDA209110|G73631e7630,2025-02-21,2025-07-03,7,2012-01-01,Delay in shipping of the drug,,0,Backorder. Estimated availability TBD
+ANDA209192|G76674ff2e4,2024-09-29,2024-11-02,2,2019-02-08,Demand increase for the drug,,0,7 month expiry availabe upon request. Check wholesaler inventory.
+ANDA209192|G76674ff2e4,2025-02-02,2025-03-18,8,2019-02-08,Demand increase for the drug,,0,Backordered. Next release March 2025. Check wholesaler for inventory.
+ANDA209192|G76674ff2e4,2026-06-15,2026-11-28,33,2019-02-08,Demand increase for the drug,,0,Next release January 2027. Check wholesalers for inventory.
+ANDA209315|Gec06c50d35,2026-03-02,2026-11-28,47,2026-02-24,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+ANDA209328|G33eb556736,2026-09-16,2026-11-28,27,2026-07-30,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA209337|G904e7131c0,2026-06-15,2026-06-29,3,2020-12-18,Demand increase for the drug,,0,Additional lots will be available in the June 2026 timeframe. Product will be made available as it is released.
+ANDA209337|G904e7131c0,2026-10-23,2026-11-28,6,2020-12-18,Demand increase for the drug,,0,Product temporarily on backorder. Additional lots will be available the end of October 2026.
+ANDA209437|Gbae9a16e35,2026-04-06,2026-11-28,43,2026-04-01,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA209448|Gd2d4eb1caf,2024-11-02,2025-06-08,14,2022-03-01,Demand increase for the drug,,0,Backordered; Next release May 2025. Check wholesalers for inventory.
+ANDA209448|Gd2d4eb1caf,2026-11-15,2026-11-28,3,2022-03-01,Demand increase for the drug,,0,Check wholesalers for inventory
+ANDA209689|G4e7757886a,2024-11-02,2025-03-18,13,2021-11-23,Demand increase for the drug,,0,
+ANDA209758|G207c0db36d,2025-08-03,2026-07-13,27,2025-07-17,To Be Discontinued,,0,A business decision was made to discontinue.
+ANDA209758|G7f31a6e92f,2025-08-03,2026-07-13,27,2025-07-17,To Be Discontinued,,0,A business decision was made to discontinue.
+ANDA209758|G8d13fd612f,2025-08-03,2026-07-13,27,2025-07-17,To Be Discontinued,,0,A business decision was made to discontinue.
+ANDA209900|G05d16f1dfe,2024-05-07,2024-05-07,1,2018-06-06,Demand increase for the drug,,0,Recovery June 2024; FOR INTRAVENOUS AND INTRAMUSCULAR USE. 30mg/mL (1 mL fill volume/ 2 mL container)
+ANDA209900|G05d16f1dfe,2026-03-16,2026-09-20,22,2018-06-06,Demand increase for the drug,,0,Estimated recovery: November 2026
+ANDA209900|Geade84448a,2024-05-15,2024-07-18,5,2018-06-06,Demand increase for the drug,,0,Recovery August 2024
+ANDA209900|Geade84448a,2026-06-08,2026-11-28,34,2018-06-06,Demand increase for the drug,,0,Estimated recovery: December 2026
+ANDA209997|Ga140814970,2024-05-07,2024-05-15,2,2021-09-01,Demand increase for the drug,,0,Check wholesaler for inventory; Backordered. Next release May 2024.
+ANDA209997|Ga140814970,2024-07-16,2024-07-18,2,2021-09-01,Demand increase for the drug,,0,Backordered. Next release July 2024; Check wholesalers for inventory
+ANDA210293|G4700fb329b,2025-06-08,2025-08-03,4,2022-10-12,Other,,0,Allocating to customers
+ANDA210293|G4700fb329b,2026-02-24,2026-03-16,3,2022-10-12,Delay in shipping of the drug,,0,Estimated availability February 2026
+ANDA210293|G4700fb329b,2026-07-19,2026-11-28,28,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: April 2027
+ANDA210293|G9b9b28d67f,2025-06-08,2025-08-03,4,2022-10-12,Shortage of an active ingredient,,0,Estimated availability October 2025
+ANDA210293|G9b9b28d67f,2025-12-16,2026-03-16,8,2022-10-12,Delay in shipping of the drug,,0,Estimated availability February 2026
+ANDA210293|G9b9b28d67f,2026-07-19,2026-11-28,28,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: April 2027
+ANDA210293|Gca1c7f201a,2025-06-08,2025-08-03,4,2022-10-12,Other,,0,Allocating to customers
+ANDA210293|Gca1c7f201a,2026-02-24,2026-11-28,48,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: April 2027
+ANDA210293|Ge86e4d9769,2026-04-06,2026-11-28,43,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: April 2027
+ANDA210293|Ged60755f10,2025-06-08,2025-08-03,4,2022-10-12,Other,,0,Allocating to customers
+ANDA210293|Ged60755f10,2026-02-24,2026-11-28,48,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: April 2027
+ANDA210321|G35fc31bc57,2024-11-02,2024-11-02,1,2020-04-10,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA210321|G35fc31bc57,2026-03-02,2026-03-23,3,2020-04-10,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA210344|Gd3a20a72f2,2026-04-13,2026-11-28,42,2026-04-06,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA210437|G6084aef718,2026-01-14,2026-09-16,26,2023-02-15,Demand increase for the drug,,0,On allocation
+ANDA210594|Gcd4bd86324,2024-09-29,2025-08-03,18,2022-06-28,Demand increase for the drug,,0,
+ANDA210594|Gcd4bd86324,2026-10-15,2026-11-28,9,2022-06-28,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA210610|G683d57ec59,2026-01-14,2026-11-28,52,2025-12-22,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA210610|Gebf34c2930,2026-01-14,2026-11-28,52,2025-12-22,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA210701|G4a264d5fc6,2025-01-17,2025-12-16,15,2025-01-14,To Be Discontinued,,0,
+ANDA210701|G504d81a603,2025-01-17,2025-12-16,15,2025-01-14,To Be Discontinued,,0,
+ANDA210762|G4a09674c62,2026-04-13,2026-05-25,7,2012-01-01,Other,,0,Next release May 2026. Check wholesalers for inventory.
+ANDA210966|G40cef31547,2024-05-07,2024-07-18,6,2019-02-08,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA210966|G40cef31547,2025-01-17,2025-06-11,11,2019-02-08,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA210966|G40cef31547,2026-11-28,2026-11-28,1,2019-02-08,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA210967|G40cef31547,2024-06-12,2024-07-18,3,2019-02-08,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA210967|G40cef31547,2025-01-17,2025-02-11,4,2019-02-08,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA210967|G40cef31547,2025-02-21,2026-03-16,17,2019-02-08,Demand increase for the drug,,0,Unavailable
+ANDA211091|G9b5f45994e,2025-12-09,2026-01-21,5,2017-07-24,Demand increase for the drug,,0,Exepected to clear backorders by end of January 2026
+ANDA211091|Gf7b6d1b7d2,2025-06-08,2025-06-08,1,2017-07-24,Demand increase for the drug,,0,On backorder.
+ANDA211091|Gf7b6d1b7d2,2025-07-03,2025-12-09,3,2017-07-24,Demand increase for the drug,,0,2 weeks
+ANDA211091|Gf7b6d1b7d2,2026-03-16,2026-03-23,2,2017-07-24,Demand increase for the drug,,0,Awaiting new releases of batches withing 7-10 days
+ANDA211222|G4e7757886a,2025-02-11,2026-11-28,64,2021-11-23,Other,,0,Small amount of inventory available with 12/31/2026 dating
+ANDA211346|G148cb788b4,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA211352|G2640c13ab0,2025-06-08,2026-05-04,20,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: 3 months
+ANDA211352|G4700fb329b,2025-06-08,2026-05-04,20,2023-08-15,Shortage of an active ingredient,,0,Estimated recovery: 3 months
+ANDA211352|G9b9b28d67f,2025-06-08,2026-05-04,20,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: 3 months
+ANDA211352|Gca1c7f201a,2025-06-08,2026-05-04,20,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: 3 months
+ANDA211352|Ge86e4d9769,2025-06-08,2026-05-04,20,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: 3 months
+ANDA211352|Ged60755f10,2025-06-08,2026-05-04,20,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: 3 months
+ANDA211352|Geee507f6e9,2025-06-08,2026-05-04,20,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: 3 months
+ANDA211840|G3f4637b1b6,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Allocations to primary customers only.
+ANDA211840|G9744b1d3be,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Allocations to primary customers only.
+ANDA211840|Ga8cc0d835e,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA211840|Gdbb16fba17,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Allocations to primary customers only.
+ANDA211840|Gdde0f73739,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Allocations to primary customers only.
+ANDA211840|Gdde0f73739,2026-07-19,2026-07-19,1,2023-07-14,Shortage of an active ingredient,,0,Allocations to customers
+ANDA211840|Gee69fc5c64,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Allocations to primary customers only.
+ANDA211840|Gf103462e50,2024-05-07,2026-06-01,44,2023-07-14,Shortage of an active ingredient,,0,Allocations to primary customers only.
+ANDA211930|Gaa5064ff18,2024-06-12,2026-11-28,75,2021-12-15,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA211930|Gbbe55b4dbb,2025-01-17,2026-05-18,31,2021-12-15,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA211930|Gbbe55b4dbb,2026-06-15,2026-11-28,33,2021-12-15,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA212070|G6685d4eb39,2024-05-07,2024-05-15,2,2023-09-18,Demand increase for the drug,,0,Backordered. Next release May 2024.
+ANDA212070|G6685d4eb39,2024-07-16,2024-07-18,2,2023-09-18,Demand increase for the drug,,0,Backordered. Next release July 2024; Check wholesalers for inventory
+ANDA212070|G6685d4eb39,2024-11-02,2024-12-01,3,2023-09-18,Demand increase for the drug,,0,Backordered. Next release November 2024. Check wholesalers for inventory.
+ANDA212086|G4a09674c62,2025-06-08,2025-06-08,1,2012-01-01,Demand increase for the drug,,0,Backordered. Next release May 2025. Check wholesalers for inventory.
+ANDA212086|G4a09674c62,2025-12-09,2026-03-23,10,2012-01-01,Other,,0,Next release March 2026. Check wholesalers for inventory.
+ANDA212174|G5fc3a69873,2025-01-08,2025-06-08,11,2020-04-07,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA212248|G6685d4eb39,2024-05-07,2024-05-15,2,2023-09-18,Demand increase for the drug,,0,Backordered. Next release May 2024; Check wholesaler inventory; old NDC 63323-187-30
+ANDA212248|G6685d4eb39,2024-11-25,2025-01-08,3,2023-09-18,Demand increase for the drug,,0,Backordered. Next release December 2024. Check wholesalers for inventory.
+ANDA212435|Ga36c7bd8ad,2024-05-07,2026-11-28,78,2022-01-13,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA212441|G1ff16d2b57,2025-12-09,2026-01-21,5,2017-11-14,Other,,0,Backordered. Next release January 2026. Check wholesalers for inventory.
+ANDA212441|G1ff16d2b57,2026-04-27,2026-06-15,8,2017-11-14,Other,,0,Next release June 2026. Check wholesalers for inventory.
+ANDA212441|G1ff16d2b57,2026-11-15,2026-11-28,3,2017-11-14,Other,,0,Next release December 2026. Check wholesalers for inventory.
+ANDA212559|Geec774ac99,2026-05-25,2026-11-28,36,2026-05-21,To Be Discontinued,,0,A business decision has been made to discontinue of 2.5mL presentation only. Continuity of supply is forecasted across all other presentations of Iron Sucrose: 67457-639-10 Iron Sucrose 20mg/mL 10mL SDV 5PK 67457-638-10 Iron Sucrose 20mg/mL 5mL SDV 10PK 67457-638-25 Iron Sucrose 20mg/mL 5mL SDV 25PK.
+ANDA212571|G35fc31bc57,2025-12-16,2026-04-06,11,2020-04-10,Other,,0,Re-supply in March 2026
+ANDA212701|Gb67490e6fa,2026-03-30,2026-11-28,44,2026-03-27,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA212744|Ga1ee581f49,2025-06-08,2026-05-11,21,2025-05-14,To Be Discontinued,,0,A business decision was made to discontinue the product.
+ANDA212744|Gab09bc724e,2025-06-08,2026-05-11,21,2025-05-14,To Be Discontinued,,0,A business decision was made to discontinue the product.
+ANDA212744|Gb8a5b2a905,2025-06-08,2026-05-11,21,2025-05-14,To Be Discontinued,,0,A business decision was made to discontinue the product.
+ANDA212808|Ged2cd6367e,2024-05-07,2025-08-03,24,2020-12-22,Other,,0,Check wholesalers for inventory; Marketed by Baxter
+ANDA212821|G6c5a61e08b,2026-05-11,2026-11-28,38,2018-07-14,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA212822|Gfed2039205,2026-05-11,2026-11-28,38,2018-02-20,Demand increase for the drug,,0,Estimated recovery: TBD
+ANDA212868|Gc78047fd3d,2024-05-07,2026-03-23,34,2020-01-01,Requirements related to complying with good manufacturing practices,,0,Estimated recovery: late February 2026
+ANDA212868|Gc78047fd3d,2026-05-11,2026-06-01,4,2020-01-01,Delay in shipping of the drug,,0,Estimated recovery: TBD
+ANDA212868|Gea4d5b6c03,2024-05-07,2026-11-28,78,2020-01-01,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+ANDA213104|G0454e0381e,2026-10-16,2026-11-28,8,2026-10-16,To Be Discontinued,,0,The decision to discontinue this drug product was due to a business decision and not due to any reasons of safety or effectiveness.
+ANDA213424|G70bb467fec,2024-05-07,2026-11-28,78,2012-01-01,Requirements related to complying with good manufacturing practices,,0,Estimated recovery: TBD
+ANDA213784|G40cea7786a,2025-12-09,2026-09-16,28,2025-09-18,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+ANDA213784|G63da250bca,2025-12-09,2026-09-16,28,2025-09-18,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+ANDA213784|Gc845ca9de2,2025-12-09,2026-09-16,28,2025-09-18,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+ANDA213784|Gf9a9d9c325,2025-12-09,2026-09-16,28,2025-09-18,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+ANDA213902|G5fc3a69873,2026-04-27,2026-11-28,40,2020-04-07,Discontinuation of the manufacture of the drug,,0,Distributed by Sagent Pharmaceuticals; Discontinuation of the manufacture of the drug
+ANDA214050|G14003bfc0e,2025-12-09,2026-02-12,6,2023-03-24,Demand increase for the drug,,0,1 to 3 months
+ANDA214134|G1d10d49978,2024-05-07,2026-01-21,29,2023-07-14,Shortage of an active ingredient,,0,Available Q4 2025
+ANDA214134|G4a511673d5,2024-05-07,2026-01-21,29,2023-07-14,Shortage of an active ingredient,,0,Available Q4 2025
+ANDA214134|G51d417f55e,2024-05-07,2026-01-21,29,2023-07-14,Shortage of an active ingredient,,0,Available Q4 2025
+ANDA214134|G56715a999b,2024-05-07,2026-01-21,29,2023-07-14,Shortage of an active ingredient,,0,Available Q4 2025
+ANDA214134|Ge530fa3cf8,2024-05-07,2026-01-21,29,2023-07-14,Shortage of an active ingredient,,0,Available Q4 2025
+ANDA214134|Gf28e2d7ccb,2024-05-07,2026-01-21,29,2023-07-14,Shortage of an active ingredient,,0,Available Q4 2025
+ANDA214484|G3f4637b1b6,2024-05-07,2026-03-23,34,2023-07-14,Shortage of an active ingredient,,0,Additional supply anticipated in Q1 2026
+ANDA214484|G3f4637b1b6,2026-06-29,2026-06-29,1,2023-07-14,Other,,0,Estimated recovery: TBD
+ANDA214484|G3f4637b1b6,2026-09-16,2026-09-20,3,2023-07-14,Other,,0,Estimated recovery: TBD
+ANDA214484|G3f4637b1b6,2026-10-23,2026-11-28,6,2023-07-14,Other,,0,Estimated recovery: January 2027
+ANDA214484|G9744b1d3be,2024-05-07,2026-03-23,34,2023-07-14,Shortage of an active ingredient,,0,Additional supply anticipated in Q1 2026
+ANDA214484|G9744b1d3be,2026-06-22,2026-11-28,32,2023-07-14,Other,,0,Estimated recovery: January 2027
+ANDA214484|Ga8cc0d835e,2024-05-07,2026-03-23,34,2023-07-14,Shortage of an active ingredient,,0,Additional supply anticipated in Q1 2026
+ANDA214484|Ga8cc0d835e,2026-06-22,2026-11-28,32,2023-07-14,Other,,0,Estimated recovery: January 2027
+ANDA214484|Gdbb16fba17,2024-05-07,2026-03-23,34,2023-07-14,Shortage of an active ingredient,,0,Additional supply anticipated in Q1 2026
+ANDA214484|Gdbb16fba17,2026-06-22,2026-11-28,32,2023-07-14,Other,,0,Estimated recovery: January 2027
+ANDA214484|Gdde0f73739,2024-05-07,2026-03-23,34,2023-07-14,Shortage of an active ingredient,,0,Additional supply anticipated in Q1 2026
+ANDA214484|Gdde0f73739,2026-06-22,2026-11-28,32,2023-07-14,Other,,0,Estimated recovery: January 2027
+ANDA214484|Gee69fc5c64,2024-05-07,2026-03-23,34,2023-07-14,Shortage of an active ingredient,,0,Additional supply anticipated in Q1 2026
+ANDA214484|Gee69fc5c64,2026-06-22,2026-11-28,32,2023-07-14,Other,,0,Estimated recovery: January 2027
+ANDA214484|Gf103462e50,2026-06-22,2026-06-22,1,2023-07-14,Other,,0,Estimated recovery: TBD
+ANDA214484|Gf103462e50,2026-07-06,2026-07-19,3,2023-07-14,Other,,0,Estimated recovery: TBD
+ANDA214484|Gf103462e50,2026-09-21,2026-10-26,21,2023-07-14,Other,,0,Estimated Recovery: TBD
+ANDA214547|G3f4637b1b6,2024-05-07,2024-09-29,7,2023-07-14,Shortage of an active ingredient,,0,Resupply Late September 2024
+ANDA214547|G9744b1d3be,2024-05-07,2025-01-08,11,2023-07-14,Shortage of an active ingredient,,0,Resupply November 2024
+ANDA214547|Ga8cc0d835e,2024-05-07,2025-01-08,11,2023-07-14,Shortage of an active ingredient,,0,Resupply November 2024
+ANDA214547|Gdbb16fba17,2024-05-07,2025-01-08,11,2023-07-14,Shortage of an active ingredient,,0,Resupply November 2024
+ANDA214547|Gdde0f73739,2024-05-07,2024-07-18,6,2023-07-14,Shortage of an active ingredient,,0,
+ANDA214547|Gee69fc5c64,2024-05-07,2025-01-08,11,2023-07-14,Shortage of an active ingredient,,0,Resupply November 2024
+ANDA214547|Gf103462e50,2024-05-07,2025-01-08,11,2023-07-14,Shortage of an active ingredient,,0,Resupply November 2024
+ANDA214568|G07d59c5f90,2026-05-18,2026-11-28,37,2026-05-14,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA214623|Geaae47c624,2026-09-16,2026-11-28,27,2026-08-31,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+ANDA214805|G6492a5a113,2026-05-18,2026-11-28,37,2016-02-03,Other,,0,Estimated recovery: TBD
+ANDA215061|G1d7c10b1bd,2026-07-06,2026-11-28,30,2026-06-30,To Be Discontinued,,0,"Discontinuance of single dose vials, the other two Imaging Bulk Package(IBP) strengths are to remain in supply: the IBP strengths (18.1416 g/30 mL and 39.3068 g/65 mL); Marketed by Fresenius Kabi, USA"
+ANDA215066|G8ca11769b0,2025-06-08,2025-07-03,3,2020-12-22,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA215066|G8ca11769b0,2025-12-09,2026-11-28,54,2020-12-22,Demand increase for the drug,,0,On backorder. Recovery: TBD. Check wholesalers for inventory
+ANDA215304|G4d4294be81,2026-06-01,2026-11-28,35,2026-05-21,To Be Discontinued,,0,"Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug"
+ANDA215330|G3f4637b1b6,2024-05-07,2024-06-12,4,2023-07-14,Shortage of an active ingredient,,0,
+ANDA215330|G3f4637b1b6,2024-11-02,2024-12-01,3,2023-07-14,Shortage of an active ingredient,,0,Resupply by late November 2024
+ANDA215330|G3f4637b1b6,2026-06-29,2026-11-28,31,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA215330|G9744b1d3be,2024-05-07,2024-07-18,6,2023-07-14,Shortage of an active ingredient,,0,
+ANDA215330|G9744b1d3be,2024-11-02,2025-01-08,4,2023-07-14,Shortage of an active ingredient,,0,Resupply December 2024
+ANDA215330|G9744b1d3be,2026-06-29,2026-11-28,31,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA215330|Ga8cc0d835e,2024-05-07,2024-07-18,6,2024-01-11,Shortage of an active ingredient,,0,
+ANDA215330|Ga8cc0d835e,2024-11-02,2025-01-08,4,2024-01-11,Shortage of an active ingredient,,0,Resupply by late December 2024
+ANDA215330|Ga8cc0d835e,2026-05-11,2026-11-28,38,2024-01-11,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA215330|Gdbb16fba17,2024-05-07,2025-01-08,11,2023-07-14,Shortage of an active ingredient,,0,Resupply December 2024
+ANDA215330|Gdbb16fba17,2026-05-11,2026-11-28,38,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA215330|Gdde0f73739,2024-05-07,2024-06-12,4,2023-07-14,Shortage of an active ingredient,,0,
+ANDA215330|Gee69fc5c64,2024-05-07,2024-07-18,6,2023-07-14,Shortage of an active ingredient,,0,
+ANDA215330|Gee69fc5c64,2025-02-02,2025-02-11,3,2023-07-14,Shortage of an active ingredient,,0,
+ANDA215330|Gf103462e50,2024-05-07,2024-06-12,4,2023-07-14,Shortage of an active ingredient,,0,
+ANDA215330|Gf103462e50,2026-06-29,2026-11-28,31,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA215364|Gbdde3eb954,2025-01-08,2025-06-11,12,2017-12-13,Discontinuation of the manufacture of the drug,,0,Supply shortage
+ANDA215565|G2640c13ab0,2026-11-28,2026-11-28,1,2022-10-12,Demand increase for the drug,,0,Estimated recovery: December 2026
+ANDA215565|G4700fb329b,2026-03-23,2026-06-29,15,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: June 2026
+ANDA215565|G4700fb329b,2026-11-15,2026-11-28,3,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA215565|Geee507f6e9,2026-03-16,2026-04-13,5,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA215771|G2640c13ab0,2024-05-07,2025-03-18,20,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: March 2025
+ANDA215771|G2640c13ab0,2026-06-01,2026-11-28,35,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: December 2026
+ANDA215771|G4700fb329b,2026-06-01,2026-11-28,35,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: November 2026
+ANDA215771|G9b9b28d67f,2026-06-01,2026-11-28,35,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: November 2026
+ANDA215771|Gca1c7f201a,2026-06-01,2026-11-28,35,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: November 2026
+ANDA215771|Ge86e4d9769,2026-06-01,2026-11-28,35,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: November 2026
+ANDA215771|Ged60755f10,2026-06-01,2026-11-28,35,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: November 2026
+ANDA215771|Geee507f6e9,2024-05-07,2025-03-18,20,2022-10-12,Shortage of an active ingredient,,0,Estimated availability: March 2025
+ANDA215771|Geee507f6e9,2026-06-01,2026-11-28,35,2022-10-12,Shortage of an active ingredient,,0,Estimated recovery: December 2026
+ANDA215802|G3f4637b1b6,2024-05-07,2026-03-02,32,2023-07-14,Shortage of an active ingredient,,0,Unavailable
+ANDA215802|G3f4637b1b6,2026-10-23,2026-10-26,3,2023-07-14,Other,,0,Estimated recovery: October 2026
+ANDA215802|G9744b1d3be,2024-05-07,2026-03-02,32,2023-07-14,Shortage of an active ingredient,,0,Limited Availability
+ANDA215802|G9744b1d3be,2026-10-23,2026-10-26,3,2023-07-14,Other,,0,Estimated recovery: October 2026
+ANDA215802|Ga8cc0d835e,2024-05-07,2026-03-16,33,2023-07-14,Shortage of an active ingredient,,0,Unavailable
+ANDA215802|Gdbb16fba17,2024-05-07,2025-08-03,24,2023-07-14,Shortage of an active ingredient,,0,Limited Availability
+ANDA215802|Gdbb16fba17,2025-12-16,2026-01-21,4,2023-07-14,Other,,0,Limited Availability
+ANDA215802|Gdde0f73739,2024-05-07,2026-02-12,30,2023-07-14,Shortage of an active ingredient,,0,Unavailable
+ANDA215802|Gdde0f73739,2026-05-25,2026-06-15,4,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: June 2026
+ANDA215802|Gee69fc5c64,2024-05-07,2025-12-16,26,2023-09-20,Shortage of an active ingredient,,0,Limited Availability
+ANDA215802|Gf103462e50,2024-05-07,2026-03-02,32,2023-07-14,Shortage of an active ingredient,,0,Limited Availability
+ANDA215802|Gf103462e50,2026-04-20,2026-05-18,5,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA215802|Gf103462e50,2026-10-23,2026-10-26,3,2023-07-14,Other,,0,Estimated recovery: October 2026
+ANDA216039|G251081468f,2026-05-11,2026-11-28,38,2018-02-20,Discontinuation of the manufacture of the drug,,0,Meitheal Pharmaceuticals is distributor/labeler
+ANDA216039|Gf6c472e5d1,2026-05-11,2026-11-28,38,2018-02-20,Discontinuation of the manufacture of the drug,,0,Meitheal Pharmaceuticals is distributor/labeler
+ANDA216266|G3f4637b1b6,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,On allocation
+ANDA216266|G9744b1d3be,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,On allocation
+ANDA216266|Ga8cc0d835e,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,On allocation
+ANDA216266|Gdbb16fba17,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,On allocation
+ANDA216266|Gdde0f73739,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,On allocation
+ANDA216266|Gee69fc5c64,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,On allocation
+ANDA216266|Gf103462e50,2024-05-07,2026-11-28,78,2023-07-14,Shortage of an active ingredient,,0,On allocation
+ANDA216434|Gbdde3eb954,2024-05-07,2024-05-07,1,2018-01-31,Delay in shipping of the drug,,0,Backordered. Next release June 2024; Check wholesaler inventory
+ANDA216944|G3f4637b1b6,2024-05-07,2025-02-21,17,2023-11-01,Shortage of an active ingredient,,0,Next resupply TBD; limited inventory
+ANDA216944|G3f4637b1b6,2025-06-08,2025-07-03,3,2023-11-01,Other,,0,"Limited quantity available, next resupply in June 2025"
+ANDA216944|G3f4637b1b6,2026-05-11,2026-05-18,2,2023-11-01,Shortage of an active ingredient,,0,Next resupply: TBD
+ANDA216944|G9744b1d3be,2024-05-07,2025-07-03,23,2023-11-01,Shortage of an active ingredient,,0,Next resupply June 2025; no available inventory
+ANDA216944|G9744b1d3be,2026-05-11,2026-05-18,2,2023-11-01,Shortage of an active ingredient,,0,Next resupply: TBD
+ANDA216944|G9744b1d3be,2026-06-29,2026-07-19,4,2023-11-01,Delay in shipping of the drug,,0,Estimated recovery: Early September 2026
+ANDA216944|Ga8cc0d835e,2024-05-07,2025-08-03,24,2023-11-01,Shortage of an active ingredient,,0,"Limited quantity available, next resupply in late July 2025"
+ANDA216944|Ga8cc0d835e,2026-05-11,2026-05-18,2,2023-11-01,Shortage of an active ingredient,,0,Next resupply: TBD
+ANDA216944|Ga8cc0d835e,2026-06-29,2026-07-13,3,2023-11-01,Delay in shipping of the drug,,0,Estimated recovery: July 2026
+ANDA216944|Gdbb16fba17,2024-05-07,2025-07-03,23,2023-11-01,Shortage of an active ingredient,,0,Next resupply June 2025; no available inventory
+ANDA216944|Gdbb16fba17,2026-05-11,2026-05-18,2,2023-11-01,Shortage of an active ingredient,,0,Next resupply: TBD
+ANDA216944|Gdbb16fba17,2026-06-29,2026-07-19,4,2023-11-01,Delay in shipping of the drug,,0,Estimated recovery: Late October 2026
+ANDA216944|Gdde0f73739,2024-05-07,2025-02-21,17,2023-11-01,Shortage of an active ingredient,,0,Next resupply TBD; limited inventory
+ANDA216944|Gdde0f73739,2025-06-08,2025-07-03,3,2023-11-01,Other,,0,"Limited quantity available, next resupply in June 2025"
+ANDA216944|Gdde0f73739,2026-05-11,2026-05-18,2,2023-11-01,Shortage of an active ingredient,,0,Next resupply: TBD
+ANDA216944|Gee69fc5c64,2024-05-07,2025-08-03,24,2023-11-01,Shortage of an active ingredient,,0,"Limited quantity available, next resupply in late July 2025"
+ANDA216944|Gee69fc5c64,2026-05-11,2026-05-18,2,2023-11-01,Shortage of an active ingredient,,0,Next resupply: TBD
+ANDA216944|Gee69fc5c64,2026-06-29,2026-07-13,3,2023-11-01,Delay in shipping of the drug,,0,Estimated recovery: July 2026
+ANDA216944|Gf103462e50,2024-05-07,2025-02-21,17,2023-11-01,Shortage of an active ingredient,,0,Next resupply TBD; limited inventory
+ANDA216944|Gf103462e50,2025-06-08,2025-07-03,3,2023-11-01,Other,,0,"Limited quantity available, next resupply in June 2025"
+ANDA216944|Gf103462e50,2026-05-11,2026-05-18,2,2023-11-01,Shortage of an active ingredient,,0,Next resupply: TBD
+ANDA216944|Gf103462e50,2026-09-16,2026-10-17,21,2023-11-01,Delay in shipping of the drug,,0,Estimated recovery: 9/25/26
+ANDA217598|Ged48c9bbbf,2025-12-09,2026-02-24,7,2018-05-03,Demand increase for the drug,,0,Next release March 2026.
+ANDA217598|Ged48c9bbbf,2026-09-16,2026-10-10,18,2018-05-03,Demand increase for the drug,,0,Next release September 2026. Check wholesalers for inventory.
+ANDA217598|Ged48c9bbbf,2026-11-28,2026-11-28,1,2018-05-03,Demand increase for the drug,,0,Next release December 2026. Check wholesalers for inventory.
+ANDA217792|Gf6c472e5d1,2026-11-15,2026-11-28,3,2018-02-20,Other,,0,Estimated recovery: June 2027
+ANDA217796|G6685d4eb39,2024-06-08,2024-07-18,4,2020-01-01,Demand increase for the drug,,0,Backordered. Next release July 2024; Check wholesalers for inventory
+ANDA217796|G6685d4eb39,2025-01-08,2025-01-08,1,2020-01-01,Demand increase for the drug,,0,Backordered. Next release December 2024. Check wholesalers for inventory.
+ANDA217845|G10b2a772fa,2026-06-01,2026-11-28,35,2026-05-27,To Be Discontinued,,0,Accord is transitioning to the 5-pack configuration (NDC 16729-710-53).
+ANDA218306|G1d10d49978,2025-06-08,2025-07-03,3,2023-07-14,Shortage of an active ingredient,,0,Limited supply
+ANDA218306|G1d10d49978,2026-06-15,2026-06-15,1,2023-07-14,Shortage of an active ingredient,,0,Limited supply from Manufacturers
+ANDA218306|G4a511673d5,2025-06-08,2025-07-03,3,2023-07-14,Shortage of an active ingredient,,0,Limited supply
+ANDA218306|G4a511673d5,2026-06-15,2026-06-15,1,2023-07-14,Shortage of an active ingredient,,0,Limited supply from Manufacturers
+ANDA218306|G51d417f55e,2025-06-08,2025-07-03,3,2023-07-14,Shortage of an active ingredient,,0,Limited supply
+ANDA218306|G51d417f55e,2026-06-15,2026-06-15,1,2023-07-14,Shortage of an active ingredient,,0,Limited supply from Manufacturers
+ANDA218306|G56715a999b,2025-06-08,2025-07-03,3,2023-07-14,Shortage of an active ingredient,,0,Limited supply
+ANDA218306|G56715a999b,2026-06-15,2026-06-15,1,2023-07-14,Shortage of an active ingredient,,0,Limited supply from Manufacturers
+ANDA218306|Ge530fa3cf8,2025-06-08,2025-07-03,3,2023-07-14,Shortage of an active ingredient,,0,Limited supply
+ANDA218306|Ge530fa3cf8,2026-06-15,2026-06-15,1,2023-07-14,Shortage of an active ingredient,,0,Limited supply from Manufacturers
+ANDA218306|Gf28e2d7ccb,2025-06-08,2025-07-03,3,2023-07-14,Shortage of an active ingredient,,0,Limited supply
+ANDA218306|Gf28e2d7ccb,2026-06-15,2026-06-15,1,2023-07-14,Shortage of an active ingredient,,0,Limited supply from Manufacturers
+ANDA218604|G3f4637b1b6,2025-06-11,2026-11-28,57,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA218604|G9744b1d3be,2025-06-11,2026-11-28,57,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA218604|Ga8cc0d835e,2025-06-11,2026-11-28,57,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA218604|Gdbb16fba17,2025-06-11,2026-11-28,57,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA218604|Gdde0f73739,2025-06-11,2026-11-28,57,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA218604|Gee69fc5c64,2025-06-11,2026-11-28,57,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+ANDA218604|Gf103462e50,2025-06-11,2026-11-28,57,2023-07-14,Shortage of an active ingredient,,0,Estimated recovery: TBD
+BLA020563|Gc4e91ff2b6,2024-05-07,2025-03-18,20,2024-03-27,To Be Discontinued,,0,Alternatives include 10 mL vial and KwikPen presentations of Humalog and Insulin Lispro Injection
+BLA020563|Gc4e91ff2b6,2025-12-09,2026-11-28,54,2025-10-24,To Be Discontinued,,0,"A business decision was made to discontinue manufacture of the drug. Distribution projected to end June 2027. If patients or prescribers have any questions, the Lilly Answers Center (1-800-545-5979) is available Monday through Friday from 9am to 8pm for assistance."
+BLA020986|G39dac905db,2025-08-03,2026-07-19,28,2025-07-21,To Be Discontinued,,0,"Unbranded Insulin Aspart 10 mL vial will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025."
+BLA021017|Ged97213ea8,2026-09-16,2026-11-28,27,2026-09-01,To Be Discontinued,,0,"A business decision was made to discontinue manufacture of the drug. Distribution projected to end June 2027. If patients or prescribers have any questions, the Lilly Answers Center (1-800-545-5979) is available Monday through Friday from 9am to 8pm for assistance."
+BLA021148|G10e9778577,2024-05-07,2024-07-18,6,2023-01-06,Delay in shipping of the drug,,0,Intermittent supply until end of Q2 2024
+BLA021148|G1a523c8d5a,2026-03-16,2026-10-26,43,2025-11-14,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+BLA021172|Gdb6ac5db12,2025-08-03,2026-07-19,28,2025-07-21,To Be Discontinued,,0,"Unbranded Insulin Aspart Protamine and Insulin Aspart Mix 70/30 10 mL vial will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025."
+BLA103964|G1498a62eae,2025-02-02,2026-06-01,32,2025-01-24,Shortage of an active ingredient,,0,"Pegasys availability will become more limited through Q4 2025. Product replenishment is expected sometime in 2026 and before May 31, 2026."
+BLA103964|Gf6f86fc183,2025-02-02,2026-07-19,39,2025-01-24,Shortage of an active ingredient,,0,Product replenishment timeline to be confirmed sometime in Q1 2027 or earlier.
+BLA125294|G7b53e851fa,2025-07-03,2026-06-08,23,2025-06-13,To Be Discontinued,,0,
+BLA125469|G0e7d2d7f7a,2024-05-07,2024-07-18,6,2022-12-15,Demand increase for the drug,,0,Limited availability through July 2024.
+BLA125469|G5526b7f8af,2024-05-07,2024-07-18,6,2022-12-15,Demand increase for the drug,,0,Limited availability through Q3 2024.
+BLA125469|Gc81829d6b5,2024-05-07,2024-05-15,2,2022-12-15,Demand increase for the drug,,0,Limited availability through May 2024.
+BLA203314|G3c56c170c0,2025-08-03,2026-07-19,28,2025-07-21,To Be Discontinued,,0,"Unbranded Insulin Degludec 3 mL U-200 FlexTouch® will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025."
+BLA203314|Gd04e049260,2025-08-03,2026-07-19,28,2025-07-21,To Be Discontinued,,0,"Unbranded Insulin Degludec 10 mL vial will continue to be shipped to wholesalers while supplies last, up until the discontinuation dates. Full discontinuation will occur on December 31, 2025."
+BLA761046|G094b3b487b,2025-01-08,2025-12-16,16,2024-12-23,To Be Discontinued,,0,"To be discontinued on January 31, 2025"
+BLA761071|G50e283034e,2025-06-08,2026-11-28,58,2025-04-14,To Be Discontinued,,0,Equivalent Sandoz format is available.
+BLA761109|Gc4e91ff2b6,2025-12-09,2026-10-23,49,2025-10-24,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+BLA761215|G9b4ed06872,2026-09-16,2026-11-28,27,2026-09-01,To Be Discontinued,,0,"A business decision was made to discontinue manufacture of the drug. Distribution projected to end June 2027. If patients or prescribers have any questions, the Lilly Answers Center (1-800-545-5979) is available Monday through Friday from 9am to 8pm for assistance."
+BLA761261|G4d6060ee05,2026-11-16,2026-11-16,1,2026-11-16,Demand increase for the drug,,0,Estimated availability: mid-January 2027; See the following site for additional information from Sanofi: https://www.sanofi.com/en/our-science/therapeutic-areas/rare-diseases/supply-update
+BLA761279|Gc4f09252b7,2026-01-14,2026-11-28,52,2025-12-22,To Be Discontinued,,0,A business decision was made to discontinue. Distribution will end April 2026. The 200 mg/2 mL injection presentation (NDC 0002-3116-11) will remain.
+NDA006488|Gd3067b606c,2024-05-15,2024-05-15,1,2016-10-14,Demand increase for the drug,,0,Backordered. Next release May 2024.
+NDA006488|Gd3067b606c,2026-09-16,2026-11-28,27,2016-10-14,Demand increase for the drug,,0,Next release November 2026. Check wholesalers for inventory.
+NDA006488|Gdde0ddb5cc,2024-05-07,2026-11-28,78,2012-02-22,Demand increase for the drug,,0,Estimated recovery: TBD
+NDA009435|G90b9fdc0d6,2024-05-15,2024-06-12,3,2021-05-17,Demand increase for the drug,,0,Backordered. Next release June 2024.
+NDA009866|G3cf397b6a8,2024-11-25,2025-01-08,3,2023-03-24,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: December 2024
+NDA009866|G3cf397b6a8,2025-06-08,2025-08-03,4,2023-03-24,Other,,0,Limited Supply Available. Next Delivery: July 2025; Estimated Recovery: September 2025
+NDA009866|Gc2829a342f,2025-06-08,2025-08-03,4,2023-03-24,Other,,0,Limited Supply Available. Next Delivery: July 2025; Estimated Recovery: September 2025
+NDA011757|Gbbe55b4dbb,2026-11-15,2026-11-16,2,2021-12-15,Demand increase for the drug,,0,Next Delivery: November 2026; Estimated Recovery: December 2026
+NDA011839|G0c5bde23ce,2026-11-28,2026-11-28,1,2026-11-19,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA011839|G51e1cb1012,2026-09-16,2026-11-28,27,2026-08-31,To Be Discontinued,,0,Discontinuation of the manufacture of the drug; Withdrawal from sale expected early October 2026.
+NDA011839|G9852495ea7,2026-09-16,2026-11-28,27,2026-08-31,To Be Discontinued,,0,Discontinuation of the manufacture of the drug; Withdrawal from sale expected September 2026.
+NDA011856|G0a254f324a,2024-11-02,2025-08-03,17,2024-10-10,To Be Discontinued,,0,
+NDA011870|Gb7e41e3777,2026-02-12,2026-11-28,49,2026-02-10,To Be Discontinued,,0,
+NDA011961|G53bbd87b2c,2026-04-20,2026-06-01,7,2026-04-16,Other,,0,Target availability: May 2026; Delay in shipping of the drug
+NDA011961|G53bbd87b2c,2026-07-19,2026-11-28,28,2026-04-16,Other,,0,Estimated recovery: TBD
+NDA012151|G12d70103b9,2026-11-28,2026-11-28,1,2026-11-20,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+NDA012342|G407ca61989,2025-12-09,2026-10-17,48,2025-10-21,To Be Discontinued,,0,Supply is expected to be depleted by 12/31/2025.
+NDA016366|Gf4d2101512,2024-11-02,2025-03-18,13,2021-12-10,Other,,0,On Allocation
+NDA016367|Gd836a3b0b8,2024-11-02,2025-03-18,13,2022-02-14,Other,,0,On Allocation
+NDA016367|Gd836a3b0b8,2026-05-18,2026-05-18,1,2022-02-14,Other,,0,"On Allocation. ICU Medical acquired these products from Hospira, a Pfizer company. For questions or inquiries regarding these Hospira labeled products, please contact ICU Medical. Legacy Hospira NDC 0409-7922-02"
+NDA016679|Gafb6e043b3,2024-11-02,2025-02-21,10,2024-10-11,Delay in shipping of the drug,,0,Limited/insufficient supply for usual ordering
+NDA016682|Gb228225308,2024-11-02,2025-02-21,10,2024-10-11,Delay in shipping of the drug,,0,Limited/insufficient supply for usual ordering
+NDA016694|Gd2d4eb1caf,2024-11-02,2025-02-21,10,2022-03-01,Delay in shipping of the drug,,0,"On allocation, Recovery TBD"
+NDA016812|Gb77c54d596,2024-05-07,2025-01-08,11,2018-02-20,Shortage of an active ingredient,,0,Recovery: TBD
+NDA016812|Gd2282327d7,2024-05-07,2024-05-15,2,2018-02-20,Shortage of an active ingredient,,0,Recovery: TBD
+NDA016812|Gdf3a26b240,2024-05-07,2025-03-18,20,2018-02-20,Shortage of an active ingredient,,0,Recovery: TBD
+NDA016964|G80f790dbcc,2024-05-07,2024-09-29,7,2018-02-20,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: September 2024; Estimated Recovery: December 2024
+NDA016964|Gfc1fa8e3ff,2024-05-15,2024-09-29,6,2018-02-20,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: September 2024; Estimated Recovery: December 2024
+NDA017243|G51f41acea0,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|G5e41db4d54,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|G75ebf42475,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|G779844c51d,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|G798c65a0cd,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|G941e6497dd,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|Gafedd68f7d,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|Gbb6611eb6c,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|Gd0b53a9593,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|Gd6220af647,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|Gd9b46b6d38,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|Gebad1f6322,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017243|Gfcb8e245f4,2024-11-02,2024-11-02,1,2024-10-21,Shortage of an active ingredient,,0,Availability starting November 10th
+NDA017427|Gd4f0cbc010,2024-05-15,2025-03-18,19,2023-04-28,Demand increase for the drug,,0,On allocation; Recovery Q2 2025
+NDA017428|Gba88976428,2024-05-15,2025-03-18,19,2023-04-28,Demand increase for the drug,,0,On allocation; Recovery Q2 2025
+NDA017428|Gba88976428,2026-02-12,2026-07-19,22,2023-04-28,Demand increase for the drug,,0,Estimated availability: August 2026
+NDA017512|G0e83c22243,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA017512|G16570a3d73,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA017512|G6962e33ad7,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA017512|Ga3391bf231,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA017512|Gcd7cd190b4,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA017512|Gd03ff73979,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA017532|G0637a8ca4a,2026-09-16,2026-11-28,27,2026-08-10,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA017532|G301a1dfc26,2026-09-16,2026-11-28,27,2026-08-10,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA017532|Gba22b2cf68,2026-09-16,2026-11-28,27,2026-08-10,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA017533|G6969d2bf99,2026-10-15,2026-10-26,6,2023-03-10,Other,,0,Estimated duration February 2027. Manufacturing delays. Marketed by H2-Pharma.
+NDA017538|G3d2a06d076,2024-05-07,2024-11-02,8,2023-12-27,Shortage of an active ingredient,,0,
+NDA017538|G3d2a06d076,2024-12-01,2026-11-28,69,2023-12-27,Shortage of an active ingredient,,0,On allocation
+NDA017563|G93513d3930,2024-05-07,2024-11-02,8,2023-03-30,Discontinuation of the manufacture of the drug,,0,Supply expected to exhaust December 2023
+NDA017584|G259bc08c3b,2024-11-02,2024-11-02,1,2012-02-22,Demand increase for the drug,,0,Backordered. Next release October 2024. Check wholesalers for inventory.
+NDA017584|G259bc08c3b,2025-02-11,2025-03-18,6,2012-02-22,Demand increase for the drug,,0,Backordered. Next release March 2025. Check wholesaler for inventory.
+NDA017584|G259bc08c3b,2026-09-16,2026-11-28,27,2012-02-22,Demand increase for the drug,,0,Next release January 2027. Check wholesalers for inventory.
+NDA017641|Gb228225308,2024-11-02,2025-03-18,13,2024-10-11,Other,,0,On allocation
+NDA018080|Gd2d4eb1caf,2024-11-02,2025-03-18,13,2022-03-01,Other,,0,On Allocation
+NDA018080|Gd2d4eb1caf,2026-05-18,2026-05-18,1,2022-03-01,Other,,0,"On Allocation. ICU Medical acquired these products from Hospira, a Pfizer company. For questions or inquiries regarding these Hospira labeled products, please contact ICU Medical. Legacy Hospira NDC 0409-7930-02"
+NDA018080|Gd2d4eb1caf,2026-11-15,2026-11-28,3,2022-03-01,Demand increase for the drug,,0,"On Allocation. Estimated Recovery: TBD. This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical."
+NDA018132|Gcc7675e58e,2025-06-08,2025-08-03,4,2017-11-06,Other,,0,Limited Supply Available. Next Delivery and Estimated Recovery: December 2025
+NDA018132|Gcc7675e58e,2026-11-15,2026-11-28,3,2017-11-06,Other,,0,Next Delivery: February 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay
+NDA018140|G41596ba3e6,2024-06-08,2024-06-08,1,2018-09-05,Demand increase for the drug,,0,Additional lots are scheduled to be manufactured. Product will be made available as it is released.
+NDA018140|G41596ba3e6,2024-09-29,2024-09-29,1,2018-05-03,Demand increase for the drug,,0,Additional lots are scheduled to be manufactured. Product will be made available as it is released.
+NDA018140|G41596ba3e6,2025-06-08,2026-11-28,58,2018-05-03,Other,,0,Estimated recovery: TBD
+NDA018140|Ged48c9bbbf,2024-05-07,2026-11-28,78,2018-09-05,Demand increase for the drug,,0,Additional lots are scheduled to be manufactured. Product will be made available as it is released.
+NDA018227|G4715a4d387,2025-01-17,2025-03-18,9,2022-10-05,Other,,0,Next Delivery: February 2025; Estimated Recovery: June 2025
+NDA018227|G4715a4d387,2026-10-23,2026-10-26,3,2022-10-05,Other,,0,Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA018304|Gafc3273640,2024-05-07,2024-06-12,4,2018-02-20,Delay in shipping of the drug,,0,Next release Q3-2024. Not available to order at this time.
+NDA018304|Gceb54cdb4b,2024-05-07,2024-06-12,4,2018-02-20,Delay in shipping of the drug,,0,Next release Q3-2024. Not available to order at this time.
+NDA018304|Gceb54cdb4b,2024-09-29,2024-09-29,1,2018-02-20,Demand increase for the drug,,0,Backordered. Next release September 2024. Check wholesaler for inventory.
+NDA018461|G002ea81c36,2024-09-29,2025-02-21,11,2017-10-25,Delay in shipping of the drug,,0,Recovery December 2024
+NDA018461|Gf0af28bbe1,2024-09-29,2025-02-21,11,2017-10-25,Delay in shipping of the drug,,0,Recovery November 2024
+NDA018561|G582e68e3fa,2024-11-02,2025-03-18,13,2024-10-11,Other,,0,On allocation
+NDA018561|G582e68e3fa,2026-05-18,2026-05-18,1,2024-10-11,Other,,0,"On allocation. ICU Medical acquired these products from Hospira, a Pfizer company. For questions or inquiries regarding these Hospira labeled products, please contact ICU Medical. Legacy Hospira NDC 0409-7918-19"
+NDA018565|G1d9c3f468c,2026-02-12,2026-03-02,3,2017-11-03,Demand increase for the drug,,0,Additional lots will be available in the February 2026 timeframe. Product will be made available as it is released.
+NDA018565|G3f8c6ead95,2024-11-02,2025-01-17,5,2017-11-03,Demand increase for the drug,,0,Additional lots will be available in the December 2024 timeframe. Product will be made available as it is released.
+NDA018565|G3f8c6ead95,2026-03-16,2026-06-15,14,2017-11-03,Shortage of an active ingredient,,0,Product temporarily on backorder.
+NDA018565|G95e7ca11b0,2026-03-16,2026-06-15,14,2017-11-03,Demand increase for the drug,,0,Product temporarily on backorder. Additional lots will be available in the May 2026 timeframe.
+NDA018565|G95e7ca11b0,2026-09-21,2026-11-28,24,2017-11-03,Demand increase for the drug,,0,Additional lots will be available in the November 2026 timeframe. Product will be made available as it is released.
+NDA018609|G1ff16d2b57,2025-02-26,2025-03-18,3,2017-11-14,Demand increase for the drug,,0,Product code AHB0953U replaces code 2B0953
+NDA018609|G1ff16d2b57,2025-12-09,2025-12-09,1,2017-11-14,Discontinuation of the manufacture of the drug,,0,Product Discontinued - Product code AHB0953U replaced by Product Code 2B0953
+NDA018609|G1ff16d2b57,2026-01-14,2026-01-21,3,2017-11-14,Shortage of an inactive ingredient component,,0,Product Discontinued - Product code AHB0953U replaced by Product Code 2B0953
+NDA018609|G1ff16d2b57,2026-03-16,2026-03-23,2,2017-11-14,Shortage of an inactive ingredient component,,0,Estimated recovery: April 2026
+NDA018609|G1ff16d2b57,2026-05-25,2026-07-06,7,2017-11-14,Demand increase for the drug,,0,Estimated recovery: August 2026
+NDA018657|Ga36c7bd8ad,2025-02-26,2025-03-18,3,2022-01-13,Delay in shipping of the drug,,0,Recovery April
+NDA018701|G012890b398,2025-06-08,2026-04-06,16,2025-04-07,To Be Discontinued,,0,Marketed by Patriot Pharmaceuticals LLC; Last batch expiration date 5/31/2025
+NDA018701|G02b22805a6,2025-06-08,2026-04-06,16,2025-04-07,To Be Discontinued,,0,Marketed by Patriot Pharmaceuticals LLC; Last batch expiration date 10/31/2025
+NDA018714|G9e003be57f,2024-05-07,2025-02-26,18,2024-03-05,To Be Discontinued,,0,
+NDA018738|G9d7377f2a4,2026-05-11,2026-11-28,38,2026-05-08,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA018800|Gf4d2101512,2024-11-25,2024-12-01,2,2021-12-08,Demand increase for the drug,,0,Next Delivery and Estimated Recovery: December 2024
+NDA018801|G4e7757886a,2024-11-02,2025-01-17,5,2021-11-23,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: January 2025; Estimated Recovery: March 2025
+NDA018802|G4e7757886a,2024-11-25,2025-02-26,10,2021-12-03,Other,,0,Limited Supply Available. Next Delivery: January 2025; Estimated Recovery: March 2025
+NDA018802|G4e7757886a,2025-06-11,2026-07-19,30,2021-12-03,Other,,0,Limited Supply Available. Next Delivery: July 2026; Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA018803|Gf4d2101512,2024-11-02,2025-02-26,11,2018-06-21,Other,,0,Limited Supply Available. Next Delivery: January 2025; Estimated Recovery: March 2025
+NDA018826|Gf2ecff0f6b,2024-05-07,2024-12-01,10,2017-11-06,Demand increase for the drug,,0,Next Delivery: November 2024; Estimated Recovery: December 2024
+NDA018826|Gf2ecff0f6b,2025-01-17,2025-02-26,7,2017-11-06,Other,,0,Limited Supply Available. Next Delivery: October 2025; Estimated Recovery: December 2025
+NDA018826|Gf2ecff0f6b,2025-06-08,2026-02-12,10,2017-11-06,Other,,0,Discontinuation of the manufacture of the drug
+NDA018832|Gab21834bd6,2026-02-24,2026-11-28,48,2026-02-19,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA018877|Gdbdeeef3f3,2026-02-24,2026-11-28,48,2026-02-19,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA018883|G28545182f5,2024-06-08,2025-03-18,18,2024-06-04,To Be Discontinued,,0,"As part of Fresenius Medical Care North America’s (FMCNA) overall strategy to replace DELFLEX PVC with Biofine, we are temporarily discontinuing the DELFLEX 5L product in a PVC Container."
+NDA018883|G3346ee2d97,2024-06-08,2025-03-18,18,2024-06-04,To Be Discontinued,,0,"As part of Fresenius Medical Care North America’s (FMCNA) overall strategy to replace DELFLEX PVC with Biofine, we are temporarily discontinuing the DELFLEX 5L product in a PVC Container."
+NDA018892|Ga140814970,2024-05-07,2024-07-18,6,2021-09-01,Delay in shipping of the drug,,0,Next Delivery: July 2024; Estimated Recovery: September 2024
+NDA018893|G984781b62f,2024-05-07,2024-05-15,2,2016-02-03,Delay in shipping of the drug,,0,Next Delivery: September 2024; Estimated Recovery: December 2024; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+NDA018893|G984781b62f,2024-07-16,2024-07-18,2,2016-02-03,Demand increase for the drug,,0,Next Delivery: December 2024; Estimated Recovery: March 2025
+NDA018896|G35b551c30e,2024-05-07,2024-05-15,2,2019-06-10,Delay in shipping of the drug,,0,Next Delivery: May 2024; Estimated Recovery: June 2024; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+NDA018896|Gfca6fb0be9,2024-05-07,2024-09-29,7,2019-06-10,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: November 2024; Estimated Recovery: December 2024
+NDA018897|G01e1183354,2024-05-07,2025-03-18,20,2020-01-01,Demand increase for the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: June 2025
+NDA018902|G5fc3a69873,2025-02-20,2025-02-26,3,2020-04-07,Demand increase for the drug,,0,Backordered. Next release March 2025. Check wholesaler for inventory.
+NDA018931|Ge4a541f07a,2025-01-08,2025-02-21,7,2020-12-08,Demand increase for the drug,,0,Recovery Q1 2025
+NDA018931|Ge4a541f07a,2025-03-17,2025-03-18,2,2020-12-08,Demand increase for the drug,,0,Recovery March 2025
+NDA018936|G0825a64eca,2024-11-02,2025-08-03,17,2024-10-03,To Be Discontinued,,0,
+NDA018936|G7f90b6de22,2024-11-02,2025-08-03,17,2024-10-03,To Be Discontinued,,0,
+NDA018936|Ge96dd0f195,2024-11-02,2025-08-03,17,2024-10-03,To Be Discontinued,,0,
+NDA019034|G1d8b96590a,2024-05-07,2024-06-12,4,2017-10-31,Delay in shipping of the drug,,0,Backordered. Next release June 2024; Check wholesalers for inventory
+NDA019034|G1d8b96590a,2025-01-17,2025-02-26,7,2017-10-31,Demand increase for the drug,,0,Backordered. Next release not available at this time. Check wholesaler for inventory.
+NDA019034|G1d8b96590a,2025-12-09,2025-12-09,1,2017-10-31,Other,,0,Next release not available at this time. Check wholesalers for inventory.
+NDA019034|G59e2dd4b10,2025-06-08,2026-06-15,26,2017-11-01,Other,,0,Next release June 2026. Check wholesalers for inventory.
+NDA019034|G6295fd2312,2024-09-29,2025-08-03,18,2017-10-31,Demand increase for the drug,,0,Backordered. Next release August 2025. Check wholesalers for inventory.
+NDA019034|G6295fd2312,2025-12-16,2026-10-10,44,2017-10-31,Other,,0,Next release October 2026. Check wholesalers for inventory.
+NDA019034|G6295fd2312,2026-11-15,2026-11-28,3,2017-10-31,Other,,0,Next release November 2026. Check wholesalers for inventory.
+NDA019034|Ge2f017318b,2025-12-09,2025-12-09,1,2017-11-01,Other,,0,Next release December 2025. Check wholesalers for inventory.
+NDA019034|Ge2f017318b,2026-03-02,2026-06-08,14,2017-11-01,Other,,0,Next release June 2026. Check wholesalers for inventory.
+NDA019034|Ge2f017318b,2026-06-22,2026-11-16,31,2017-11-01,Other,,0,Next release November 2026. Check wholesalers for inventory.
+NDA019034|Gf98385ea58,2024-09-29,2025-02-26,12,2017-10-31,Demand increase for the drug,,0,Backordered. Next release February 2025; Check wholesalers for inventory
+NDA019034|Gf98385ea58,2026-02-12,2026-04-06,7,2017-10-31,Other,,0,Next release March 2026. Check wholesalers for inventory.
+NDA019034|Gf98385ea58,2026-04-27,2026-10-10,31,2017-10-31,Other,,0,Next release not available at this time. Check wholesalers for inventory.
+NDA019034|Gf98385ea58,2026-11-28,2026-11-28,1,2017-10-31,Other,,0,Next release not available at this time. Check wholesalers for inventory.
+NDA019039|Gfe8698639c,2024-05-07,2026-11-28,78,2023-12-27,Shortage of an active ingredient,,0,Estimated recovery: TBD
+NDA019123|G54f52dd10e,2025-08-03,2026-07-19,28,2025-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug product
+NDA019123|Ge33136fee3,2025-08-03,2026-07-19,28,2025-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug product
+NDA019398|G70134f23ae,2024-05-07,2026-11-28,78,2020-12-08,Shortage of an active ingredient,,0,"Estimated recovery: TBD. This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical."
+NDA019445|G24924a55f0,2024-05-07,2024-09-29,7,2022-02-07,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery and Estimated Recovery: September 2024
+NDA019445|Gc319ee88c7,2024-05-07,2024-12-01,10,2022-01-13,Delay in shipping of the drug,,0,Next Delivery: October 2024; Estimated Recovery: March 2025
+NDA019445|Gc319ee88c7,2026-10-15,2026-11-28,9,2022-01-13,Other,,0,Next Delivery: November 2026; Estimated Recovery: September 2027; Shortage per Manufacturer: Manufacturing Delay
+NDA019465|Gf4d2101512,2024-11-25,2025-01-17,4,2021-12-10,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: January 2025; Estimated Recovery: March 2025
+NDA019465|Gf4d2101512,2026-02-12,2026-11-28,49,2025-12-03,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA019466|Gd836a3b0b8,2024-11-25,2025-01-17,4,2022-02-14,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: January 2025; Estimated Recovery: March 2025
+NDA019466|Gd836a3b0b8,2025-12-09,2026-02-12,6,2022-02-14,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA019492|G594c501f38,2024-05-07,2026-11-28,78,2020-12-08,Shortage of an active ingredient,,0,"Estimated recovery: TBD. This product is distributed by ICU Medical. For questions regarding this product, please contact ICU Medical."
+NDA019763|G6165b10906,2026-06-22,2026-07-19,5,2026-06-12,Requirements related to complying with good manufacturing practices,,0,Estimated recovery: August 2026
+NDA019845|Ge40b964f3d,2024-07-16,2025-06-11,18,2024-07-02,To Be Discontinued,,0,"Novartis has made a business decision to permanently discontinue BETOPTIC S® (betaxolol hydrochloride ophthalmic suspension), 0.25% as base. Discontinuation of the product is not due to manufacturing, product quality, safety, or efficacy concerns."
+NDA019893|G582e68e3fa,2024-11-02,2025-03-18,13,2024-10-11,Other,,0,On allocation
+NDA019893|G582e68e3fa,2026-05-18,2026-05-18,1,2024-10-11,Other,,0,"On allocation. ICU Medical acquired these products from Hospira, a Pfizer company. For questions or inquiries regarding these Hospira labeled products, please contact ICU Medical. Legacy Hospira NDC 0409-7120-07"
+NDA019953|G1ff16d2b57,2026-04-13,2026-05-04,4,2017-11-14,Requirements related to complying with good manufacturing practices,,0,Estimated recovery: TBD
+NDA019953|G1ff16d2b57,2026-09-16,2026-11-28,27,2017-11-14,Other,,0,Estimated recovery: late Q1 2027; Manufacturing delays
+NDA019970|G2f51cb602d,2025-07-03,2025-08-03,2,2023-10-06,Demand increase for the drug,,0,Recovery in September 2025
+NDA019970|G39f7241683,2025-06-08,2025-08-03,4,2023-10-06,Demand increase for the drug,,0,Recovery in August 2025
+NDA019970|Gdcf72540df,2025-06-08,2025-08-03,4,2023-10-06,Demand increase for the drug,,0,Recovery in August 2025
+NDA020015|G025a988f78,2024-11-02,2025-03-18,13,2020-12-08,Other,,0,On allocation
+NDA020015|G025a988f78,2026-05-18,2026-05-18,1,2020-12-08,Other,,0,"On Allocation. ICU Medical acquired these products from Hospira, a Pfizer company. For questions or inquiries regarding these Hospira labeled products, please contact ICU Medical. Legacy Hospira NDC 0409-7172-17"
+NDA020041|Gfd1f3ac8b9,2024-11-02,2025-03-18,13,2020-12-08,Other,,0,On allocation
+NDA020041|Gfd1f3ac8b9,2026-05-18,2026-05-18,1,2020-12-08,Shortage of an active ingredient,,0,"ICU Medical acquired these products from Hospira, a Pfizer company. For questions or inquiries regarding these Hospira labeled products, please contact ICU Medical. Legacy Hospira NDC 0409-7171-17"
+NDA020047|G582e68e3fa,2024-11-02,2025-03-17,12,2024-10-11,Delay in shipping of the drug,,0,On allocation
+NDA020047|G582e68e3fa,2026-06-08,2026-10-17,28,2024-10-11,Other,,0,Estimated recovery: September 2026
+NDA020049|G77b39e750a,2026-09-16,2026-11-28,27,2026-09-16,To Be Discontinued,,0,"Product is anticipated to be available until December 31, 2027"
+NDA020049|Ga03d3d5b40,2026-09-16,2026-11-28,27,2026-09-16,To Be Discontinued,,0,"Product is anticipated to be available until December 31, 2027"
+NDA020083|G795481e66f,2026-03-02,2026-11-28,47,2026-02-27,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020122|G3880f8ae65,2026-09-16,2026-11-28,27,2026-08-27,Other,,0,Next Delivery and Estimated Recovery: December 2028
+NDA020163|G6962e33ad7,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA020163|Ga3391bf231,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA020164|G25800da270,2026-10-23,2026-11-28,6,2026-10-20,To Be Discontinued,,0,Discontinuation of the manufacture of the drug for the U.S. market. This decision is not related to product safety or quality concerns. FDA-approved generic enoxaparin products and other treatment options are available. Remaining inventory may continue to be available through wholesalers and other distribution channels until existing supplies are depleted. Availability may vary by presentation wit
+NDA020164|G8e7fa35f18,2026-10-23,2026-11-28,6,2026-10-20,To Be Discontinued,,0,Discontinuation of the manufacture of the drug for the U.S. market. This decision is not related to product safety or quality concerns. FDA-approved generic enoxaparin products and other treatment options are available. Remaining inventory may continue to be available through wholesalers and other distribution channels until existing supplies are depleted. Availability may vary by presentation wit
+NDA020171|G273744f894,2024-05-07,2025-03-18,20,2024-03-21,To Be Discontinued,,0,"As part of Fresenius Medical Care North America’s (FMCNA) overall strategy to replace DELFLEX PVC with Biofine, we are temporarily discontinuing the DELFLEX 5L product in a PVC Container."
+NDA020171|G273744f894,2026-03-16,2026-11-28,46,2026-03-10,To Be Discontinued,,0,"The NDC codes are being discontinued, to be replaced with NDC labeler code #46163."
+NDA020171|G2772ecf9fc,2024-05-07,2025-03-18,20,2024-03-21,To Be Discontinued,,0,"As part of Fresenius Medical Care North America’s (FMCNA) overall strategy to replace DELFLEX PVC with Biofine, we are temporarily discontinuing the DELFLEX 5L product in a PVC Container."
+NDA020171|G2772ecf9fc,2026-03-16,2026-11-28,46,2026-03-10,To Be Discontinued,,0,"The NDC codes are being discontinued, to be replaced with NDC labeler code #46163."
+NDA020171|G638af0fc10,2024-05-07,2024-09-29,7,2024-03-21,To Be Discontinued,,0,"As part of Fresenius Medical Care North America’s (FMCNA) overall strategy to replace DELFLEX PVC with Biofine, we are temporarily discontinuing the DELFLEX 5L product in a PVC Container."
+NDA020171|G638af0fc10,2026-03-16,2026-11-28,46,2026-03-10,To Be Discontinued,,0,"The NDC codes are being discontinued, to be replaced with NDC labeler code #46163."
+NDA020183|G0e83c22243,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA020183|G16570a3d73,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA020183|Gd03ff73979,2026-09-16,2026-11-28,27,2026-08-03,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA020237|G56643a4e1e,2025-12-09,2026-09-18,29,2025-09-19,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+NDA020237|G73f60a8d11,2025-12-09,2026-09-18,29,2025-09-19,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+NDA020255|G2cae03ea0d,2024-05-15,2025-06-11,21,2017-11-06,Delay in shipping of the drug,,0,On allocation; Recovery June 2025
+NDA020255|G57c5471565,2024-05-07,2024-07-18,6,2017-11-06,Delay in shipping of the drug,,0,Recovery July 2024
+NDA020329|Gc7667785a3,2024-09-29,2026-03-16,27,2024-08-05,To Be Discontinued,,0,Supply expected to exhaust early April 2025
+NDA020404|G186f4b0a7a,2025-02-02,2026-01-21,17,2025-02-04,To Be Discontinued,,0,
+NDA020471|Gcf361e3cc8,2025-06-08,2026-03-30,15,2025-04-01,To Be Discontinued,,0,
+NDA020504|G576e2ca011,2025-12-09,2026-11-16,53,2025-11-19,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA020533|G4fd6b12456,2025-12-09,2025-12-09,1,2018-03-23,Demand increase for the drug,,0,Not available at this time.
+NDA020564|Gc6a3f5dd42,2026-10-23,2026-11-28,6,2026-10-19,To Be Discontinued,,0,"The anticipated date that ViiV will cease distribution of the products is approximately April 15, 2027; Discontinuation of the manufacture of the drug"
+NDA020564|Gff53dd323e,2026-10-23,2026-11-28,6,2026-10-19,To Be Discontinued,,0,"The anticipated date that ViiV will cease distribution of the products is approximately April 15, 2027; Discontinuation of the manufacture of the drug"
+NDA020596|Gba2255a0a8,2026-11-16,2026-11-28,2,2026-11-16,To Be Discontinued,,0,"The anticipated date that ViiV will cease distribution of the product is approximately May 14, 2027."
+NDA020626|Ga2aed5c667,2025-12-09,2026-07-19,27,2025-09-08,To Be Discontinued,,0,"This product discontinuation is a business-related decision. The anticipated date that Prasco will cease distribution of the product is approximately March 16, 2026."
+NDA020626|Gdb46ed0c3d,2025-12-09,2026-07-19,27,2025-09-08,To Be Discontinued,,0,"This product discontinuation is a business-related decision. The anticipated date that Prasco will cease distribution of the product is approximately February 28, 2026."
+NDA020630|Gcd4bd86324,2024-06-08,2024-07-18,4,2022-06-28,Delay in shipping of the drug,,0,Next supply in August 2024.
+NDA020630|Gcd4bd86324,2024-11-02,2024-11-02,1,2022-06-28,Demand increase for the drug,,0,Next supply in October 2024.
+NDA020675|G79b4c66fe4,2024-05-07,2024-06-12,4,2023-06-23,To Be Discontinued,,0,
+NDA020675|Gf374736c3b,2024-05-07,2024-06-12,4,2023-06-23,To Be Discontinued,,0,
+NDA020701|G89401caa45,2026-03-30,2026-11-28,44,2026-03-27,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020712|G51cfbc0bcc,2026-01-14,2026-11-28,52,2025-12-19,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020712|G6911c25ff3,2026-01-14,2026-11-28,52,2025-12-19,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020712|Gfb1c7f923d,2026-01-14,2026-11-28,52,2025-12-19,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020771|Ge71bd67b4e,2025-03-17,2026-02-24,13,2025-02-26,To Be Discontinued,,0,
+NDA020805|Geba4a99a81,2026-11-15,2026-11-28,3,2026-10-30,To Be Discontinued,,0,Discontinuation of the manufacturing of NDC 66758-087-70. Authorized generic is available under new NDC 0781-6218-70
+NDA020830|Gb1e1bb3262,2025-12-09,2026-11-16,53,2025-11-17,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020849|G13a2b2a171,2025-01-08,2025-02-26,8,2020-12-08,Demand increase for the drug,,0,Recovery March 2025
+NDA020892|G8a6d22f1ee,2026-11-15,2026-11-28,3,2026-11-13,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020905|G00e06c9432,2026-06-15,2026-11-28,33,2026-06-08,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020905|G84ddf2d6a7,2026-06-15,2026-11-28,33,2026-06-08,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020905|Gedb6011bc4,2026-06-15,2026-11-28,33,2026-06-08,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020931|Gb188538d87,2024-05-07,2025-03-18,20,2024-04-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020931|Gd157b697cb,2024-05-07,2025-03-18,20,2024-04-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020931|Ge654e2bb4f,2024-05-07,2025-03-18,20,2024-04-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA020978|Ga6d1bea651,2026-11-16,2026-11-28,2,2026-11-16,To Be Discontinued,,0,"The anticipated date that ViiV will cease distribution of the product is approximately May 14, 2027."
+NDA021038|G1e2d643ca7,2025-12-16,2026-04-20,13,2020-04-10,Other,,0,Next Delivery: April 2026; Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA021087|Gc2ab185424,2025-08-03,2026-07-06,26,2025-07-08,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021130|Gf518955dd2,2024-05-07,2025-03-18,20,2023-08-03,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+NDA021146|Gc78047fd3d,2024-05-07,2024-06-12,4,2012-01-01,Delay in shipping of the drug,,0,Next Delivery: May 2024; Estimated Recovery: June 2024; Shortage per Manufacturer: Manufacturing Delay
+NDA021146|Gc78047fd3d,2025-12-09,2026-11-28,54,2012-01-01,Other,,0,Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA021171|Ge08a62237c,2025-06-08,2026-04-13,17,2025-05-30,Other,,0,Next Delivery and Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA021171|Ge08a62237c,2026-04-27,2026-07-19,13,2025-05-30,Other,,0,Next Delivery: August 2026; Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA021171|Ge26170305b,2025-06-08,2025-08-03,4,2025-05-30,Other,,0,Next Delivery: October 2025; Estimated Recovery: December 2025
+NDA021192|G434f6509e2,2026-02-12,2026-11-28,49,2026-01-27,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021227|G28b7963d25,2024-07-16,2025-06-11,18,2024-06-27,To Be Discontinued,,0,
+NDA021227|G2a80d7f487,2024-09-29,2025-08-03,18,2024-09-26,To Be Discontinued,,0,"To be discontinued on October 31, 2024"
+NDA021246|G65bff119b1,2026-11-28,2026-11-28,1,2026-11-20,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021251|G6d40c24617,2026-09-16,2026-11-28,27,2026-07-24,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021254|G89a7ba73d6,2026-09-16,2026-11-28,27,2026-07-27,To Be Discontinued,,0,"The anticipated date that GSK will cease distribution of the presentation is approximately December 31, 2026. The 120 dose presentation of this product will still be available."
+NDA021254|G94854a1fbf,2026-09-16,2026-11-28,27,2026-07-27,To Be Discontinued,,0,"The anticipated date that GSK will cease distribution of the presentation is approximately December 31, 2026. The 120 dose presentation of this product will still be available."
+NDA021254|Gc89cf49d3a,2026-09-16,2026-11-28,27,2026-07-27,To Be Discontinued,,0,"The anticipated date that GSK will cease distribution of the presentation is approximately December 31, 2026. The 120 dose presentation of this product will still be available."
+NDA021266|Gf80e49741e,2024-05-07,2024-05-07,1,2022-11-14,To Be Discontinued,,0,Discontinuation of the manufacture of the drug; Supply expected to exhaust late June 2023
+NDA021267|Ga22529d6ba,2025-12-09,2026-10-15,46,2025-10-16,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021290|G287566988c,2025-06-11,2026-06-08,24,2025-06-09,To Be Discontinued,,0,
+NDA021290|G311351fd30,2025-06-11,2026-06-08,24,2025-06-09,To Be Discontinued,,0,
+NDA021332|Gedfe72cee2,2025-12-09,2026-10-26,51,2025-10-27,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+NDA021359|G5dcc754c77,2026-04-20,2026-11-28,41,2026-04-14,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021409|Gd615b55da9,2025-06-08,2026-03-23,14,2025-03-24,To Be Discontinued,,0,
+NDA021411|G10c0ca1fe8,2024-11-02,2025-08-03,17,2024-10-22,To Be Discontinued,,0,Business decision to discontinue
+NDA021411|G37123db35d,2024-11-02,2025-08-03,17,2024-10-22,To Be Discontinued,,0,Business decision to discontinue
+NDA021411|G62c16bc108,2024-11-02,2025-08-03,17,2024-10-22,To Be Discontinued,,0,Business decision to discontinue
+NDA021411|G6dea85c0c2,2024-11-02,2025-08-03,17,2024-10-22,To Be Discontinued,,0,Business decision to discontinue
+NDA021411|G808d8c85f2,2024-11-02,2025-08-03,17,2024-10-22,To Be Discontinued,,0,Business decision to discontinue
+NDA021411|Gbd3fa3fb3c,2024-11-02,2025-08-03,17,2024-10-22,To Be Discontinued,,0,Business decision to discontinue
+NDA021411|Gcd26d2d0f0,2024-11-02,2025-08-03,17,2024-10-22,To Be Discontinued,,0,Business decision to discontinue
+NDA021462|G90dfaab945,2025-12-09,2026-10-15,46,2025-10-16,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021468|G4db50f40e0,2024-05-07,2025-01-17,12,2024-02-06,To Be Discontinued,,0,30 Apr 2024; Branded FOSRENOL will continue to be available
+NDA021468|Gbe1ebd5979,2024-05-07,2025-01-17,12,2024-02-06,To Be Discontinued,,0,30 Apr 2024; Branded FOSRENOL will continue to be available
+NDA021468|Gda81cdb6d6,2024-05-07,2025-01-17,12,2024-02-06,To Be Discontinued,,0,30 Apr 2024; Branded FOSRENOL will continue to be available
+NDA021487|Gb43ea93e8b,2024-11-25,2025-08-03,16,2024-11-21,To Be Discontinued,,0,
+NDA021487|Ge4902512cd,2024-11-25,2025-08-03,16,2024-11-21,To Be Discontinued,,0,
+NDA021500|G9facccfb37,2026-06-22,2026-11-28,32,2026-06-17,To Be Discontinued,,0,Product expected to be available until March 2027
+NDA021514|G51f26b61df,2025-03-17,2025-12-16,8,2025-02-28,Shortage of an active ingredient,,0,Estimated availability TBD
+NDA021514|G532f4ca48e,2025-03-17,2025-12-16,8,2025-02-28,Shortage of an active ingredient,,0,Estimated availability TBD
+NDA021514|G6d7fd08a9b,2025-03-17,2025-08-03,6,2025-02-28,Shortage of an active ingredient,,0,Estimated availability: end October 2025. Distributed by Padagis US LLC
+NDA021514|G9468877565,2025-03-17,2025-12-16,8,2025-02-28,Shortage of an active ingredient,,0,Estimated availability TBD
+NDA021514|G9a96dbdda5,2025-03-17,2025-03-18,2,2025-02-28,Shortage of an active ingredient,,0,Available to patients until approximately the week of March 17th. Estimated availability: end of May 2025. Distributed by Padagis US LLC
+NDA021514|Ga09f69b6a9,2025-03-17,2025-08-03,6,2025-02-28,Shortage of an active ingredient,,0,Estimated availability: early September 2025. Distributed by Padagis US LLC
+NDA021514|Gc0ba7a4e73,2025-03-17,2025-12-16,8,2025-02-28,Shortage of an active ingredient,,0,Estimated availability TBD
+NDA021514|Gd5ec29a9d2,2025-03-17,2025-08-03,6,2025-02-28,Shortage of an active ingredient,,0,Estimated availability: early September 2025. Distributed by Padagis US LLC
+NDA021567|G7e60d7a5e2,2025-06-08,2026-06-01,24,2025-06-04,To Be Discontinued,,0,Permanent discontinuation
+NDA021567|Gf692cfac0f,2025-06-08,2026-06-01,24,2025-06-04,To Be Discontinued,,0,Permanent discontinuation
+NDA021569|G74964422ab,2024-05-07,2024-06-08,3,2018-06-21,Delay in shipping of the drug,,0,Sodium Chloride Injection in RFID presentation is not available and the plan is to discontinue this presentation from sales
+NDA021606|G3593cfb700,2025-12-09,2026-10-06,42,2025-10-07,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021606|G3f8277c9bf,2025-12-09,2026-10-06,42,2025-10-07,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021642|Gbeb252f3d1,2024-07-16,2025-07-03,19,2024-07-12,To Be Discontinued,,0,
+NDA021773|G9a8d04fdea,2024-11-02,2025-08-03,17,2024-10-25,To Be Discontinued,,0,
+NDA021782|G61c145c29a,2026-03-23,2026-11-28,45,2026-03-19,To Be Discontinued,,0,Product is expected to be available through February 2027.
+NDA021856|G875bba7037,2025-02-02,2026-01-21,17,2025-01-22,To Be Discontinued,,0,Anticipate continued distribution to wholesalers until March 2026
+NDA021856|Gd12baa9188,2025-02-02,2026-01-21,17,2025-01-22,To Be Discontinued,,0,Anticipate continued distribution to wholesalers until March 2026
+NDA021896|Ge4ba405dd1,2026-06-22,2026-11-28,32,2026-06-17,To Be Discontinued,,0,Product expected to be available until March 2027
+NDA021906|G21f69eed8e,2026-09-16,2026-11-28,27,2026-07-24,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA021906|G442215341f,2026-09-16,2026-11-28,27,2026-07-24,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA022000|Gff8f65dc3a,2024-05-07,2025-01-17,12,2024-02-06,To Be Discontinued,,0,The brand LIALDA will continue to be available
+NDA022003|G43eea3e49c,2024-05-07,2024-11-02,8,2023-11-15,Discontinuation of the manufacture of the drug,,0,"To be discontinued on December 18th, 2023."
+NDA022041|G87d1dda65d,2024-11-25,2026-05-25,35,2024-11-04,Requirements related to complying with good manufacturing practices,,0,"Cyanokit is available to order. To address the drug shortage, BTG International Inc (a SERB Pharmaceuticals company) coordinated with the U.S. Food and Drug Administration (FDA) to make the following impacted batches available to U.S. patients during this period of shortage."
+NDA022041|G87d1dda65d,2026-09-16,2026-11-28,27,2024-11-04,Other,,0,"Cyanokit is available to order. To address the drug shortage, BTG International Inc (a SERB Pharmaceuticals company) coordinated with the U.S. Food and Drug Administration (FDA) to make the following impacted batches available to U.S. patients during this period of shortage."
+NDA022048|Gb9d26ca843,2025-03-17,2026-07-19,33,2021-09-27,Requirements related to complying with good manufacturing practices,,0,Estimated duration: 12 months
+NDA022187|G8e49f2d8e2,2026-05-04,2026-11-28,39,2026-04-28,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA022234|Gb8749e667d,2025-01-17,2026-06-22,36,2025-01-15,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA022249|G370bbae83c,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,A business decision has been made to discontinue manufacture of the drug.
+NDA022311|Gfd41263a2d,2026-03-16,2026-11-28,46,2026-03-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA022332|Ge5252265ce,2026-11-15,2026-11-28,3,2026-11-05,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA022341|G07d59c5f90,2024-05-07,2024-07-18,6,2023-07-18,Delay in shipping of the drug,,0,Estimated shortage duration TBD
+NDA022417|G4e2c599127,2026-09-16,2026-11-28,27,2026-07-24,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA022468|Ge42c3ad33d,2024-05-07,2025-03-18,20,2024-03-21,To Be Discontinued,,0,
+NDA050141|Gc84bcc5af1,2024-05-07,2024-06-12,4,2023-04-26,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: May 2024; Estimated Recovery: December 2024
+NDA050141|Gc84bcc5af1,2025-08-03,2026-01-21,6,2023-04-26,Demand increase for the drug,,0,Next Delivery: January 2026
+NDA050141|Gc84bcc5af1,2026-02-24,2026-11-28,48,2023-04-26,Other,,0,Limited Supply Available. Next Delivery: November 2026; Estimated Recovery: September 2027; Shortage per Manufacturer: Manufacturing Delay
+NDA050162|G0c9abc3c35,2026-03-02,2026-11-28,47,2026-02-25,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA050162|G513ede52e0,2026-03-02,2026-11-28,47,2026-02-25,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA050162|Gcb3325bfd4,2026-03-02,2026-11-28,47,2026-02-25,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA050317|G79564df8dc,2026-03-02,2026-11-28,47,2026-02-25,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA050441|G2b404f0806,2025-07-03,2025-08-03,2,2023-03-21,Other,,0,Next Delivery: July 2025; Estimated Recovery: September 2025
+NDA050441|G2b404f0806,2026-06-08,2026-06-08,1,2023-03-21,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+NDA050441|G2b404f0806,2026-10-23,2026-11-28,6,2023-03-21,Other,,0,Discontinuation of the manufacture of the drug
+NDA050587|G933d77b53d,2026-01-14,2026-11-28,52,2026-01-08,To Be Discontinued,,0,To be discontinued approximately 11/30/2026
+NDA050710|G6356a5aa2a,2024-05-07,2024-07-18,6,2023-09-28,To Be Discontinued,,0,
+NDA050711|G88034fb827,2026-04-13,2026-11-28,42,2026-04-09,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA050733|G4f42bcc086,2026-01-20,2026-11-28,51,2026-01-20,To Be Discontinued,,0,Discontinuation of the manufacture of the drug.
+NDA050734|G25a46750aa,2025-02-11,2026-01-21,15,2025-02-06,To Be Discontinued,,0,Replaced with NDC 0013-2576-05
+NDA050742|Gc2a441b8b7,2026-09-29,2026-11-28,18,2026-09-29,To Be Discontinued,,0,Product will be discontinued on 10/31/2026
+NDA050784|G7eecc0c54c,2026-04-13,2026-11-28,42,2026-04-09,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA050817|G68b33ef96b,2026-11-15,2026-11-28,3,2026-10-30,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA200403|G3542000f4d,2025-03-17,2025-03-18,2,2017-11-01,Other,,0,Limited Supply Available. Next Delivery: April 2025; Estimated Recovery: June 2025
+NDA200403|G3542000f4d,2026-01-14,2026-05-04,14,2017-11-01,Other,,0,Limited Supply Available. Next Delivery: August and Estimated Recovery: September 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA200403|G3542000f4d,2026-05-25,2026-11-28,36,2017-11-01,Other,,0,Next Delivery and Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA200403|G59e2dd4b10,2024-05-07,2024-05-15,2,2017-10-31,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: April 2024; Estimated Recovery: June 2024; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+NDA200403|G59e2dd4b10,2024-07-16,2024-07-18,2,2017-10-31,Demand increase for the drug,,0,Limited Supply Available. Next Delivery: August 2024; Estimated Recovery: December 2024
+NDA200403|G59e2dd4b10,2024-11-02,2025-01-08,4,2017-10-31,Other,,0,Next Delivery: December 2024; Estimated Recovery: March 2025
+NDA200403|G59e2dd4b10,2025-03-18,2025-03-18,1,2017-10-31,Other,,0,Next Delivery: April 2025; Estimated Recovery: June 2025
+NDA200403|G59e2dd4b10,2025-12-09,2026-05-25,19,2017-10-31,Other,,0,Next Delivery: May 2026; Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA200403|G6295fd2312,2024-06-08,2024-12-01,8,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: October 2024; Estimated Recovery: March 2025
+NDA200403|G6295fd2312,2025-12-09,2026-05-04,16,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: April 2026; Estimated Recovery: March 2027; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+NDA200403|G6295fd2312,2026-05-25,2026-05-25,1,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: May 2026; Estimated Recovery: March 2027; Check Wholesaler for Availability Shortage per Manufacturer: Manufacturing Delay
+NDA200403|G6295fd2312,2026-11-15,2026-11-28,3,2017-10-31,Other,,0,Limited Supply Available. Next Delivery and Estimated Recovery: December 2026
+NDA200403|Gf98385ea58,2024-09-29,2024-12-01,4,2017-10-31,Other,,0,Next Delivery: November 2024; Estimated Recovery: December 2024
+NDA200403|Gf98385ea58,2025-03-18,2025-03-18,1,2017-10-31,Other,,0,Limited Supply Available. Next Delivery and Estimated Recovery: March 2025
+NDA200403|Gf98385ea58,2026-03-16,2026-05-04,8,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: May 2026; Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA200403|Gf98385ea58,2026-05-25,2026-05-25,1,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: May 2026; Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA200795|G5e7b757e6b,2025-12-09,2026-07-19,27,2025-09-11,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA202236|G6348bd1d1d,2025-12-09,2026-07-19,27,2025-09-04,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA202515|G64b146f20a,2024-06-08,2025-03-18,18,2017-10-31,Other,,0,Next Delivery: April 2025; Estimated Recovery: June 2025
+NDA202515|G64b146f20a,2026-09-25,2026-11-28,20,2017-10-31,Other,,0,Next Delivery and Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay
+NDA202515|Ga8add1ccba,2024-07-16,2024-07-18,2,2017-10-31,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: July 2024; Estimated Recovery: December 2024
+NDA202515|Ga8add1ccba,2025-02-02,2025-07-03,11,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: June 2025; Estimated Recovery: December 2025
+NDA202515|Ga8add1ccba,2025-12-09,2026-05-04,16,2017-10-31,Other,,0,Limited Supply Available. Next Delivery: April 2026; Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA202515|Ga8add1ccba,2026-05-25,2026-05-25,1,2017-10-31,Other,,0,Limited Supply Available. Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA202515|Gacd9d9e4dc,2024-07-16,2024-07-18,2,2017-10-31,Delay in shipping of the drug,,0,Limited Supply Available. Next Delivery: November 2024; Estimated Recovery: December 2024
+NDA202515|Gacd9d9e4dc,2025-01-17,2025-03-18,9,2017-10-31,Other,,0,Next Delivery: March 2025; Estimated Recovery: June 2025
+NDA202515|Gacd9d9e4dc,2025-12-09,2026-05-04,16,2017-10-31,Other,,0,Discontinuation of the manufacture of the drug
+NDA202515|Gacd9d9e4dc,2026-05-25,2026-05-25,1,2017-10-31,Other,,0,Limited Supply Available. Estimated Recovery: June 2026; Shortage per Manufacturer: Manufacturing Delay
+NDA203094|G936c4ff72d,2025-12-09,2026-10-06,42,2025-10-07,To Be Discontinued,,0,Gilead plans to sell through the end of February 2026. Discontinuation of the manufacture of the drug due to business reasons.
+NDA203284|Ga108e988bf,2026-09-16,2026-11-28,27,2026-09-01,To Be Discontinued,,0,Discontinuation in the manufacturing of the drug product
+NDA203629|G363af88b31,2026-01-14,2026-11-28,52,2026-01-12,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA204223|G95e7ca11b0,2024-05-07,2024-05-15,2,2017-10-31,Delay in shipping of the drug,,0,Next release not available at this time.
+NDA204223|G95e7ca11b0,2024-11-02,2025-01-08,4,2017-10-31,Demand increase for the drug,,0,Backordered. Next release October 2024. Check wholesalers for inventory.
+NDA204223|G95e7ca11b0,2025-02-20,2025-07-03,8,2017-10-31,Demand increase for the drug,,0,Backordered. Next release July 2025. Check wholesaler for inventory.
+NDA204223|G95e7ca11b0,2025-12-09,2026-07-19,27,2017-10-31,Other,,0,Next release August 2026.
+NDA204223|Ga8add1ccba,2025-06-08,2025-08-03,4,2017-10-31,Other,,0,Backordered. Next release July 2025. Check wholesalers for inventory.
+NDA204223|Ga8add1ccba,2025-12-16,2026-02-24,6,2017-10-31,Other,,0,Next release not available at this time. Check wholesalers for inventory.
+NDA204223|Ga8add1ccba,2026-03-30,2026-04-06,2,2017-10-31,Demand increase for the drug,,0,Next release April 2026. Check wholesalers for inventory.
+NDA204223|Ga8add1ccba,2026-06-15,2026-10-10,24,2017-10-31,Other,,0,Next release September 2026. Check wholesalers for inventory.
+NDA204223|Gacd9d9e4dc,2025-03-17,2025-03-18,2,2017-10-31,Demand increase for the drug,,0,Backordered. Next release March 2025. Check wholesalers for inventory.
+NDA204223|Gacd9d9e4dc,2025-12-09,2025-12-16,2,2017-10-31,Other,,0,Backordered. Next release January 2026. Check wholesalers for inventory.
+NDA204223|Gacd9d9e4dc,2026-03-30,2026-05-25,9,2017-10-31,Other,,0,Next release May 2026. Check wholesalers for inventory.
+NDA204223|Gacd9d9e4dc,2026-09-16,2026-10-10,18,2017-10-31,Other,,0,Next release October 2026. Check wholesalers for inventory.
+NDA204223|Gb318a7b4e6,2024-11-02,2026-11-28,71,2017-10-31,Demand increase for the drug,,0,Estimated recovery: TBD
+NDA205053|G343721903e,2024-09-29,2025-07-03,17,2024-07-22,To Be Discontinued,,0,
+NDA205122|G001d36a74d,2025-06-08,2026-04-20,18,2025-04-24,To Be Discontinued,,0,Upsher-Smith will continue to provide their generic Topiramate Extended-release Capsules.
+NDA205122|G250ea2c6d6,2025-06-08,2026-04-20,18,2025-04-24,To Be Discontinued,,0,Upsher-Smith will continue to provide their generic Topiramate Extended-release Capsules.
+NDA205122|G3bb9aa28bb,2025-06-08,2026-04-20,18,2025-04-24,To Be Discontinued,,0,Upsher-Smith will continue to provide their generic Topiramate Extended-release Capsules.
+NDA205122|Ga0664dc738,2025-06-08,2026-04-20,18,2025-04-24,To Be Discontinued,,0,Upsher-Smith will continue to provide their generic Topiramate Extended-release Capsules.
+NDA205122|Gebd953da74,2025-06-08,2026-04-20,18,2025-04-24,To Be Discontinued,,0,Upsher-Smith will continue to provide their generic Topiramate Extended-release Capsules.
+NDA205572|Gabf7040f16,2025-12-09,2026-10-26,51,2025-10-29,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA205580|Gccf8a97e19,2026-11-15,2026-11-28,3,2026-11-13,To Be Discontinued,,0,A business decision was made to discontinue manufacture of the drug.
+NDA205596|Gcf49c96c05,2025-12-09,2026-11-28,54,2025-12-02,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA205636|G563c1f2f95,2024-05-07,2025-03-18,20,2024-04-30,To Be Discontinued,,0,
+NDA205858|G3fda53a3c1,2026-04-13,2026-11-28,42,2026-04-07,To Be Discontinued,,0,Discontinuation in the manufacturing of the drug
+NDA205858|G51c1c3d6c4,2026-04-13,2026-11-28,42,2026-04-07,To Be Discontinued,,0,Discontinuation in the manufacturing of the drug
+NDA206110|G28b7963d25,2026-01-14,2026-11-28,52,2026-01-12,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA206143|Gb06a90f63b,2026-03-30,2026-11-28,44,2026-03-24,To Be Discontinued,,0,Discontinuation of the manufacture of the drug product
+NDA206143|Gc866a36c20,2026-03-30,2026-11-28,44,2026-03-24,To Be Discontinued,,0,Discontinuation of the manufacture of the drug product
+NDA206321|G07d59c5f90,2024-05-07,2025-03-18,20,2023-07-18,Demand increase for the drug,,0,Estimated shortage duration TBD
+NDA206321|G07d59c5f90,2026-09-16,2026-11-28,27,2023-07-18,Discontinuation of the manufacture of the drug,,0,Product will be available until discontinuation in January 2027; Discontinuation of the manufacture of the drug
+NDA206352|Gfef480e58e,2025-06-08,2026-06-01,24,2025-06-04,To Be Discontinued,,0,Permanent discontinuation
+NDA206353|G9744afea41,2025-12-09,2026-10-26,51,2025-11-03,To Be Discontinued,,0,The global Cease Manufacture date for EVOTAZ® currently is estimated to begin April 2026.
+NDA207103|G45c0314c41,2026-04-27,2026-11-28,40,2026-04-22,To Be Discontinued,,0,Discontinuation of the manufacturing of the capsule presentation. 100 mg Tablet NDC 0069-0486-03 will continue to be manufactured.
+NDA207103|G7182559624,2026-04-27,2026-11-28,40,2026-04-22,To Be Discontinued,,0,Discontinuation of the manufacturing of the capsule presentation. 75 mg Tablet NDC 0069-0284-03 will continue to be manufactured.
+NDA207131|Gc53e3735ef,2026-11-15,2026-11-28,3,2026-10-30,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA207865|Gdb6c3d6777,2026-04-13,2026-11-28,42,2026-04-08,To Be Discontinued,,0,To be discontinued in approximately early-September 2026.
+NDA208083|G18e6c46cae,2024-05-07,2024-05-07,1,2023-03-21,Delay in shipping of the drug,,0,Recovery April 2024
+NDA208083|G18e6c46cae,2025-12-09,2026-02-12,6,2023-03-21,Demand increase for the drug,,0,Estimated recovery: March 2026
+NDA208083|G18e6c46cae,2026-03-16,2026-07-19,19,2023-03-21,Demand increase for the drug,,0,Estimated recovery: July 2026
+NDA208083|Gc611ebe104,2024-05-07,2024-07-18,6,2023-03-21,Delay in shipping of the drug,,0,
+NDA208083|Gc611ebe104,2025-02-26,2025-03-18,3,2023-03-21,Delay in shipping of the drug,,0,Recovery: early March 2025
+NDA208083|Gc611ebe104,2025-12-09,2026-06-01,20,2023-03-21,Demand increase for the drug,,0,Estimated recovery: May 2026
+NDA208083|Gc611ebe104,2026-11-15,2026-11-28,3,2023-03-21,Other,,0,Estimated recovery: November 2026
+NDA208083|Gddb7125c98,2025-07-03,2025-08-03,2,2023-03-21,Demand increase for the drug,,0,Estimated recovery: September 2025
+NDA208083|Gddb7125c98,2026-02-24,2026-06-01,14,2023-03-21,Demand increase for the drug,,0,Estimated recovery: May 2026
+NDA208216|G904e7131c0,2024-11-02,2024-12-01,3,2020-12-22,Demand increase for the drug,,0,Estimated recovery October 2024
+NDA208216|G904e7131c0,2025-02-02,2026-11-28,66,2020-12-22,Other,,0,Estimated recovery: TBD
+NDA208261|Gcaf533789d,2025-12-09,2026-10-16,47,2025-10-17,To Be Discontinued,,0,"To be discontinued December 1, 2025"
+NDA208799|G5680d19fd2,2025-07-03,2026-06-08,23,2025-06-13,To Be Discontinued,,0,
+NDA208799|G91e89a7d2b,2025-07-03,2026-06-08,23,2025-06-13,To Be Discontinued,,0,
+NDA208799|Gff3ffc6d7e,2025-07-03,2026-06-08,23,2025-06-13,To Be Discontinued,,0,
+NDA209080|Gb62dc3d6e8,2024-05-07,2026-11-16,77,2024-01-26,Requirements related to complying with good manufacturing practices,,0,Estimated recovery: TBD
+NDA209260|G70bb467fec,2024-09-29,2024-09-29,1,2012-01-01,Other,,0,2 month dating available on request. Next release September 2024.
+NDA209260|G70bb467fec,2026-10-15,2026-11-28,9,2012-01-01,Other,,0,Next release November 2026. Check wholesalers for inventory.
+NDA209512|G63d2a950b3,2026-09-16,2026-11-28,27,2026-07-24,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA209964|G4db78befe8,2026-03-30,2026-11-28,44,2026-03-24,To Be Discontinued,,0,Discontinuation of the manufacture of the drug product
+NDA210326|Ga900603b95,2026-09-16,2026-11-28,27,2026-08-14,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA210868|Gdbd36721a1,2026-06-22,2026-11-28,32,2026-06-15,To Be Discontinued,,0,Supply expected to exhaust 6/30/2026; NDC 0069-0227-01 25 mg; 30 tablets bottle with a child-resistant closure will continue to be manufactured; Discontinuation of the manufacture of this presentation
+NDA211280|G0513f640af,2025-12-09,2026-10-26,51,2025-11-03,To Be Discontinued,,0,"A business decision was made to discontinue manufacture of the 50 mg and 100 mg tablets. Distribution will end on May 31, 2026."
+NDA211280|Gb665f8915d,2025-12-09,2026-10-26,51,2025-11-03,To Be Discontinued,,0,"A business decision was made to discontinue manufacture of the 50 mg and 100 mg tablets. Distribution will end on May 31, 2026."
+NDA211288|G782687920a,2026-06-15,2026-11-28,33,2026-06-08,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA211288|Ga12a61fc9c,2026-06-15,2026-11-28,33,2026-06-08,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA211288|Ga20ea10dce,2026-06-15,2026-11-28,33,2026-06-08,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA211363|G23e9d12bb1,2024-05-07,2024-07-18,6,2012-04-27,Demand increase for the drug,,0,Available on allocation
+NDA211651|G1b27dfb702,2025-01-17,2025-12-16,15,2025-01-13,To Be Discontinued,,0,Supply expected to exhaust late February 2025 Replaced with Soft Gel NDC 0069-0353-30
+NDA211651|G60d01f6c51,2025-01-17,2025-12-16,15,2025-01-13,To Be Discontinued,,0,Supply expected to exhaust late February 2025 Replaced with Soft Gel NDC 0069-0546-30
+NDA211651|G96db58866f,2025-01-17,2025-12-16,15,2025-01-13,To Be Discontinued,,0,Supply expected to exhaust late February 2025 Replaced with Soft Gel NDC 0069-0757-30
+NDA211723|G59c1a79d9a,2026-03-30,2026-11-28,44,2026-03-27,To Be Discontinued,,0,Discontinuation of the manufacture of the drug product
+NDA211996|G83b947efb0,2025-12-09,2026-07-19,27,2025-09-29,To Be Discontinued,,0,Discontinuation of the manufacture of the drug upon exhausted supply/stop sale in December 2025.
+NDA212161|G60d66977ab,2026-09-16,2026-09-26,9,2025-09-29,To Be Discontinued,,0,Discontinuation of the manufacture of the drug upon exhausted supply/stop sale in December 2025.
+NDA212819|Gf1f60e34de,2026-09-16,2026-11-28,27,2026-09-09,To Be Discontinued,,0,To be discontinued on or near late September 2026.
+NDA213051|G4b5b9b99aa,2026-06-08,2026-11-28,34,2026-06-04,To Be Discontinued,,0,Discontinuation of the manufacture of the drug. These products will be replaced by Ozempic (semaglutide) tablets.
+NDA213051|G4cfa59f64e,2026-06-08,2026-11-28,34,2026-06-04,To Be Discontinued,,0,Discontinuation of the manufacture of the drug. These products will be replaced by Ozempic (semaglutide) tablets.
+NDA213051|G8da04381a8,2026-06-08,2026-11-28,34,2026-06-04,To Be Discontinued,,0,Discontinuation of the manufacture of the drug. These products will be replaced by Ozempic (semaglutide) tablets.
+NDA213137|G3e2cd7deb6,2024-09-29,2025-08-03,18,2024-09-27,To Be Discontinued,,0,
+NDA213137|G4003a0b119,2024-09-29,2025-08-03,18,2024-09-27,To Be Discontinued,,0,
+NDA214652|Gf4de353381,2024-05-07,2026-11-28,78,2012-01-01,Requirements related to complying with good manufacturing practices,,0,Estimated availability: December 2026
+NDA214657|G2f40670f42,2025-12-09,2026-10-09,44,2025-10-10,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA215256|G3be53c64cb,2024-05-07,2024-07-18,6,2022-03-31,Demand increase for the drug,,0,Estimated shortage duration TBD
+NDA215256|G67df84da82,2024-05-07,2024-09-29,7,2022-08-23,Demand increase for the drug,,0,Estimated shortage duration TBD
+NDA215256|Gb02135585c,2024-05-07,2024-07-18,6,2022-03-31,Demand increase for the drug,,0,Estimated shortage duration TBD
+NDA215559|Gde09f89a31,2026-09-16,2026-11-28,27,2026-08-31,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+NDA215859|G6c23e59364,2026-09-18,2026-11-28,26,2026-09-18,To Be Discontinued,,0,Business Decision
+NDA215866|G18e561abeb,2024-05-07,2024-07-18,6,2022-12-15,Demand increase for the drug,,0,Limited availability through July 2024.
+NDA215866|G2b1b3e5907,2024-05-07,2024-06-12,4,2022-12-15,Demand increase for the drug,,0,Limited availability through Q2 2024.
+NDA215866|G4601c31667,2024-05-07,2024-07-18,6,2022-12-15,Demand increase for the drug,,0,Limited availability through July 2024.
+NDA215866|Gb65ffd2b62,2024-05-07,2024-05-15,2,2022-12-15,Demand increase for the drug,,0,Limited availability through Q2 2024.
+NDA215866|Gf179c8bfc5,2024-05-07,2024-05-15,2,2022-12-15,Demand increase for the drug,,0,Limited availability through Q2 2024.
+NDA216018|Gd2fc158f37,2024-09-29,2025-08-03,18,2024-09-20,To Be Discontinued,,0,
+NDA216117|G021657bac1,2025-06-08,2025-08-03,4,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+NDA216117|G07f4cb464c,2025-06-08,2025-08-03,4,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+NDA216117|G09b54189b6,2025-06-08,2025-08-03,4,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+NDA216117|G4c691532a3,2025-06-08,2025-08-03,4,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+NDA216117|G74a3f82010,2025-06-08,2025-08-03,4,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+NDA216117|Gcbb0528ab8,2025-06-08,2025-08-03,4,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+NDA216117|Ged048eac04,2025-06-08,2025-08-03,4,2023-07-26,Demand increase for the drug,,0,Allocation to current contracted customers
+NDA216157|G2e61089162,2024-09-29,2025-08-03,18,2024-09-27,To Be Discontinued,,0,
+NDA216951|G3a7f8a49a2,2024-11-25,2025-08-03,16,2024-11-21,To Be Discontinued,,0,Discontinuing for Business Reasons.
+NDA216951|G3d02166683,2024-11-25,2025-08-03,16,2024-11-21,To Be Discontinued,,0,Discontinuing for Business Reasons.
+NDA216951|G77fda7fd2a,2024-11-25,2025-08-03,16,2024-11-21,To Be Discontinued,,0,Discontinuing for Business Reasons.
+NDA216951|G9821233cb7,2024-11-25,2025-08-03,16,2024-11-21,To Be Discontinued,,0,Discontinuing for Business Reasons.
+NDA216951|Ga84fea31af,2024-11-25,2025-08-03,16,2024-11-21,To Be Discontinued,,0,Discontinuing for Business Reasons.
+NDA217472|G6084aef718,2026-10-15,2026-10-26,6,2023-02-15,Delay in shipping of the drug,,0,Next release November 2026. Check wholesalers for inventory.
+NDA217806|G18e561abeb,2024-05-07,2024-07-18,6,2022-12-15,Demand increase for the drug,,0,Limited availability through July 2024.
+NDA217806|G2b1b3e5907,2024-05-07,2024-06-12,4,2022-12-15,Demand increase for the drug,,0,Limited availability through Q2 2024.
+NDA217806|G4601c31667,2024-05-07,2024-07-18,6,2022-12-15,Demand increase for the drug,,0,Limited availability through July 2024.
+NDA217806|Gb65ffd2b62,2024-05-07,2024-05-15,2,2022-12-15,Demand increase for the drug,,0,Limited availability through Q2 2024.
+NDA217806|Gf179c8bfc5,2024-05-07,2024-05-15,2,2022-12-15,Demand increase for the drug,,0,Limited availability through Q2 2024.
+NDA217812|Gf98385ea58,2026-06-22,2026-11-28,32,2017-11-01,Demand increase for the drug,,0,Product temporarily on backorder. Additional lots will be available in the November 2026 timeframe.
+UNAPPROVED:BAUSCH LOMB INCORP|Gdc96d911b4,2024-05-07,2024-12-01,10,2023-12-06,Discontinuation of the manufacture of the drug,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:E Z EM CANADA|Gc48f12be4d,2024-05-07,2025-03-18,20,2024-03-26,To Be Discontinued,,0,Discontinued due to business reasons.
+UNAPPROVED:EDW|Gb62dc3d6e8,2026-11-28,2026-11-28,1,2024-01-26,Other,,0,Estimated recovery: TBD
+UNAPPROVED:MEDEXUS|Gad53f29838,2024-05-07,2026-07-19,51,2021-05-04,Delay in shipping of the drug,,0,Estimated recovery: TBD
+UNAPPROVED:PADAGIS|G24acec2250,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PADAGIS|G2d0e81185f,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PADAGIS|G41bea4cbac,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PADAGIS|G56836ee868,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PADAGIS|G6549259ffa,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PADAGIS|Gabb56f0551,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PADAGIS|Gb6d321e7f0,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PADAGIS|Gcbfad931fc,2024-05-07,2024-06-12,4,2022-08-03,Regulatory delay,,0,Currently out of stock. Estimated availability July 2024
+UNAPPROVED:PADAGIS|Gcbfad931fc,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PADAGIS|Gde62f2b972,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PADAGIS|Ge1aad74d58,2026-09-16,2026-11-28,27,2026-07-23,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PAR HEALTH|G1d51fe3b6d,2025-12-09,2026-10-26,51,2025-10-31,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PAR HEALTH|G2a0d14bd4b,2025-12-09,2026-10-26,51,2025-10-31,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PAR HEALTH|G366b89feed,2025-12-09,2026-10-26,51,2025-10-31,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:PAR HEALTH|Gdf64059c53,2025-12-09,2026-10-26,51,2025-10-31,To Be Discontinued,,0,Discontinuation of the manufacture of the drug
+UNAPPROVED:STERIMAX|G070ff48a49,2025-01-17,2025-02-26,7,2015-02-17,Demand increase for the drug,,0,Shortage duration is unkown at this time
+UNAPPROVED:STERIMAX|G50e5a5a868,2025-01-17,2025-02-26,7,2015-02-17,Demand increase for the drug,,0,Shortage duration is uknown at this time
+UNAPPROVED:TEVA|G53ba8a94c9,2024-11-02,2025-08-03,17,2024-10-15,To Be Discontinued,,0,

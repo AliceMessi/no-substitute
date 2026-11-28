@@ -8,7 +8,7 @@ import { loadSeed, createIndexes } from "./load.js";
 import * as Q from "./queries.js";
 
 // Bump when the seed or the load statements change: a new store name forces a reload.
-const DATA_VERSION = "2026-11-28a";
+const DATA_VERSION = "2026-11-28b";
 let db;
 let storage = "memory";
 
@@ -63,7 +63,7 @@ self.onmessage = (ev) => {
   try {
     await init({ module_or_path: wasmUrl });
     const t0 = performance.now();
-    const info = await openStore(["IT"]);
+    const info = await openStore(["IT", "US"]);
     const counts = exec("MATCH (n) RETURN labels(n)[0] AS label, count(*) AS n ORDER BY label");
     post({ type: "ready", info, counts, ms: performance.now() - t0 });
   } catch (err) {

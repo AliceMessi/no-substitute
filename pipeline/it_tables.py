@@ -20,9 +20,15 @@ import io
 import re
 import sys
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 IMPORT_RE = re.compile(r"importazion|importat|confezioni estere|analogo autorizzato all.estero", re.I)
+
+
+# Two snapshots further apart than this never count as consecutive: an episode
+# is not stretched across a hole in the archive (e.g. Jan-Aug 2026).
+MAX_GAP = 35
 
 
 def read_class_lists(folder):
@@ -120,7 +126,7 @@ def main():
             ss = sorted(days)
             run = [ss[0]]
             for s in ss[1:] + [None]:
-                if s is not None and idx[s] == idx[run[-1]] + 1:
+                if s is not None and idx[s] == idx[run[-1]] + 1 and (date.fromisoformat(s) - date.fromisoformat(run[-1])).days <= MAX_GAP:
                     run.append(s)
                     continue
                 rows = [days[x] for x in run]

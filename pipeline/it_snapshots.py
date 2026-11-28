@@ -1,6 +1,10 @@
 """Italy, step 1: flatten every AIFA shortage-list snapshot into one CSV.
 
-Usage: python -I pipeline/it_snapshots.py <archive_dir> <out.csv>
+Usage: python -I pipeline/it_snapshots.py <archive_dir> <out.csv> [live_dir]
+
+live_dir holds dated copies of AIFA's current list (elenco_YYYYMMDD.csv): the
+ones we save ourselves plus Internet Archive captures of the same URL. They
+extend the archive (which ends on 30/12/2025) to today.
 
 Input: AIFA "Elenco dei farmaci carenti" yearly archives 2018-2025
 (https://www.aifa.gov.it/en/farmaci-carenti, CC BY 4.0). Each archive holds
@@ -138,6 +142,25 @@ def main():
             if recs and (snap not in best or len(recs) > len(best[snap][0])):
                 best[snap] = (recs, f"{zp.name}:{name}")
         print(f"{zp.name}: {len(best)} snapshots so far", flush=True)
+    if len(sys.argv) > 3:
+        for lp in sorted(Path(sys.argv[3]).glob("elenco_*.csv")):
+            m = re.search(r"elenco_(\d{4})(\d{2})(\d{2})", lp.name)
+            snap = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+            text = lp.read_bytes().decode("cp1252", errors="replace")
+            rows = list(csv.reader(io.StringIO(text), delimiter=";"))
+            hi = next(i for i, r in enumerate(rows) if any(head_key(c) == "aic" for c in r))
+            colmap = {i: head_key(c) for i, c in enumerate(rows[hi]) if head_key(c)}
+            recs = []
+            for r in rows[hi + 1:]:
+                rec = {}
+                for i, k in colmap.items():
+                    if i < len(r) and k not in rec:
+                        rec[k] = r[i]
+                if rec.get("aic"):
+                    recs.append(rec)
+            if snap not in best or len(recs) > len(best[snap][0]):
+                best[snap] = (recs, f"live:{lp.name}")
+        print(f"live lists: {len(best)} snapshots so far", flush=True)
     n_rows = 0
     with open(out, "w", newline="", encoding="utf-8") as f, open(out + ".sources.csv", "w", newline="", encoding="utf-8") as fs:
         w = csv.writer(f)
