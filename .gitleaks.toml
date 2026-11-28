@@ -1,0 +1,8 @@
+# Public open-data tables: drug names such as "Piperacillina/tazobactam" or
+# "210MG-POLVERE" trip the generic-api-key rule. Only data files are allowlisted.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "medicine names in public AIFA/FDA tables"
+paths = ['''web/public/seed-[a-z]+\.json''', '''data/(it|us)/[a-z]+\.csv''']
