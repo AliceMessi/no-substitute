@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>No Substitute</title>
+  <meta name="description" content="When a medicine is short and the official list says an equivalent exists, is one actually on the shelf? Italy (AIFA) and US (FDA) drug shortages as one Relate graph." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='9' width='26' height='14' rx='7' fill='%230b5d55'/%3E%3Crect x='16' y='9' width='13' height='14' rx='7' fill='%23f2efe6'/%3E%3Cpath d='M6 26 26 6' stroke='%23c2410c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="9" width="26" height="14" rx="7" class="l"/><rect x="16" y="9" width="13" height="14" rx="7" class="r"/><path d="M6 26 26 6" class="x"/></svg>
+      <div>
+        <h1>No Substitute</h1>
+        <p class="tag">When a medicine is short and the official list says an equivalent exists, is one actually on the shelf?</p>
+      </div>
+    </div>
+    <div class="country" role="radiogroup" aria-label="Country">
+      <button role="radio" data-country="IT" aria-checked="true">Italy · AIFA</button>
+      <button role="radio" data-country="US" aria-checked="false">United States · FDA</button>
+    </div>
+  </header>
+
+  <div id="boot" class="boot" role="status">
+    <div class="spinner" aria-hidden="true"></div>
+    <p id="bootText">Starting Relate (WebAssembly)…</p>
+    <p class="muted">First visit loads the graph into your browser's private storage (about 10 s). Later visits open it instantly.</p>
+  </div>
+
+  <main id="app" hidden>
+    <section id="hero" class="hero" aria-label="Key findings"></section>
+
+    <nav class="tabs" role="tablist" aria-label="Views">
+      <button role="tab" data-tab="check" aria-selected="true">Check a medicine</button>
+      <button role="tab" data-tab="atlas">Blackout atlas</button>
+      <button role="tab" data-tab="suppliers">Why suppliers matter</button>
+      <button role="tab" data-tab="cypher">Cypher</button>
+    </nav>
+    <section id="tab-check" class="panel" role="tabpanel"></section>
+    <section id="tab-atlas" class="panel" role="tabpanel" hidden></section>
+    <section id="tab-suppliers" class="panel" role="tabpanel" hidden></section>
+    <section id="tab-cypher" class="panel" role="tabpanel" hidden></section>
+  </main>
+
+  <footer class="foot">
+    <p class="warn"><strong>Not medical advice.</strong> This tool reads public shortage lists. Switching between medicines, strengths or forms is a decision for the prescriber and the pharmacist.</p>
+    <p><strong>Data:</strong> AIFA shortage list archives 2018–2025 (twice-weekly), transparency (equivalence) lists 2021–2026 and class A/H lists, CC BY 4.0 — past transparency lists are Internet Archive captures of AIFA's official URL. US: FDA drug shortages, NDC Directory and Orange Book via openFDA (CC0); shortage history from Internet Archive captures of FDA's list; ATC classes via NLM RxNav.</p>
+    <p id="engine" class="engine"></p>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
