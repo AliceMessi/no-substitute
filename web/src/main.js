@@ -273,18 +273,29 @@ async function renderAtlas() {
 
 // ------------------------------------------------------------------ suppliers
 async function renderSuppliers() {
-  const span = state.country === "IT" ? { from: 2022, to: 2025 } : { from: 2024, to: 2026 };
-  const rows = (await named("HOLDER_GRADIENT", span)).filter((r) => r.bucket !== "1");
-  const ms = lastMs;
-  const max = Math.max(...rows.map((r) => r.withBlackout / r.groupYears));
-  $("#tab-suppliers").innerHTML = `
-    <h2>The more companies hold a group, the less often it goes dark</h2>
-    <p class="lead">Share of group-years (${span.from}–${span.to}) in which the whole group was short at some point, by how many different companies held its packs that year.</p>
-    <div class="bars">${rows.map((r) => {
+  const spans = { IT: { from: 2022, to: 2025, label: "Italy · AIFA" }, US: { from: 2024, to: 2026, label: "United States · FDA" } };
+  const countries = Object.keys(spans).filter((c) => state.snapshots[c]);
+  const data = {};
+  let ms = 0;
+  for (const c of countries) {
+    data[c] = (await call("named", { name: "HOLDER_GRADIENT", params: { country: c, from: spans[c].from, to: spans[c].to } })).filter((r) => r.bucket !== "1");
+    ms += lastMs;
+  }
+  const col = (c) => {
+    const rows = data[c];
+    const max = Math.max(...rows.map((r) => r.withBlackout / r.groupYears), 1e-9);
+    return `<section class="gcol"><h3>${esc(spans[c].label)} <small>${spans[c].from}–${spans[c].to}</small></h3><div class="bars">${rows.map((r) => {
       const v = r.withBlackout / r.groupYears;
-      return `<div class="bar"><span class="lab">${esc(r.bucket)} holders</span><span class="track"><i style="width:${(100 * v) / max}%"></i></span><span class="val">${(100 * v).toFixed(2)}% <small>${r.withBlackout} of ${r.groupYears}</small></span></div>`;
-    }).join("")}</div>
-    <p class="muted">Groups held by a single company are left out: with one holder, "the group" is one product. Query ran in ${ms.toFixed(0)} ms.</p>`;
+      return `<div class="bar"><span class="lab">${esc(r.bucket)} holders</span><span class="track"><i style="width:${(100 * v) / max}%"></i></span><span class="val">${(100 * v).toFixed(2)}% <small>${r.withBlackout} of ${r.groupYears.toLocaleString("en")}</small></span></div>`;
+    }).join("")}</div></section>`;
+  };
+  $("#tab-suppliers").innerHTML = `
+    <h2>Different medicines, same fragility</h2>
+    <p class="lead">Share of group-years in which the whole equivalence group was short at some point, by how many different companies held its packs that year. Italy's blackouts are mostly tablets and hospital products, the US ones sterile injectables; the same Cypher query gives the same answer in both.</p>
+    <div class="gcols">${countries.map(col).join("")}</div>
+    ${countries.length < 2 ? `<p class="muted">Switch to the other country once to add it to this comparison.</p>` : ""}
+    <p class="muted">Groups held by a single company are left out: with one holder, "the group" is one product. Group-years are counted with the holders listed that year. Queries ran in ${ms.toFixed(0)} ms.</p>
+    <details class="cy"><summary>The Cypher behind this chart</summary><pre>${esc(Q.HOLDER_GRADIENT.trim())}</pre></details>`;
 }
 
 // ------------------------------------------------------------------ cypher console
