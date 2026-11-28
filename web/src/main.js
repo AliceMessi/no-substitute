@@ -29,6 +29,7 @@ const $ = (s, el = document) => el.querySelector(s);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmt = (iso) => iso ? new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "";
 const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(b > 200 ? 1 : 0)}%` : "–");
+const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 const title = (s) => String(s || "").toLowerCase().replace(/(^|[\s(/-])\p{L}/gu, (m) => m.toUpperCase());
 
 const state = { country: "IT", tab: "check", aic: null, date: null, snapshots: {}, lastList: {}, query: "" };
@@ -216,10 +217,10 @@ async function renderAnswer() {
           ${s.grp ? `<ul class="packs">${s.siblings.map((x) => `<li class="${x.short ? "bad" : "ok"}"><span class="dot"></span>${esc(x.name)} <span class="muted">${esc(x.holder || "")}</span> <b>${x.short ? "short" : "available"}</b></li>`).join("") || `<li class="muted">No other pack in the group: a single source.</li>`}</ul>` : `<p class="muted">Not in any equivalence group.</p>`}
         </section>
         <section><h3><span class="rung">2</span> Same substance, other strength or form <small>ask the prescriber</small></h3>
-          ${sameSub.length ? sameSub.map((a) => `<p><b>${a.packs}</b> packs of ${esc(title(a.substance))} not short, e.g. ${a.examples.map(esc).join(", ")}</p>`).join("") : `<p class="muted">None available.</p>`}
+          ${sameSub.length ? sameSub.map((a) => `<p><b>${a.packs}</b> ${a.packs === 1 ? "pack" : "packs"} of ${esc(title(a.substance))} not short, e.g. ${a.examples.map(esc).join(", ")}</p>`).join("") : `<p class="muted">None available.</p>`}
         </section>
         <section><h3><span class="rung">3</span> Same therapeutic class <small>ATC ${esc(alts[0]?.atcClass || "")} · a clinical decision</small></h3>
-          ${otherSub.length ? `<ul class="alts">${otherSub.map((a) => `<li><b>${esc(title(a.substance))}</b> <span class="muted">${esc(a.atc)}</span> · ${a.packs} packs not short</li>`).join("")}</ul>` : `<p class="muted">None available.</p>`}
+          ${otherSub.length ? `<ul class="alts">${otherSub.map((a) => `<li><b>${esc(title(a.substance))}</b> <span class="muted">${esc(a.atc)}</span> · ${plural(a.packs, "pack")} not short</li>`).join("")}</ul>` : `<p class="muted">None available.</p>`}
         </section>
         <section><h3><span class="rung">4</span> Import <small>official advice</small></h3>
           <p>${s.packShort ? (s.importAdvice ? "The official advice for this shortage authorises importing an equivalent medicine from abroad." : "The official advice for this shortage does not mention importing.") : "—"}</p>

@@ -1,0 +1,30 @@
+{
+  "model": "haiku",
+  "questions": 30,
+  "conditions": {
+    "A_no_data": {
+      "correct": 0,
+      "accuracy": 0.0,
+      "unknown": 30,
+      "correct_on_blackouts": 0,
+      "blackout_questions": 15,
+      "cost_usd": 0.0645
+    },
+    "B_official_row": {
+      "correct": 0,
+      "accuracy": 0.0,
+      "unknown": 30,
+      "correct_on_blackouts": 0,
+      "blackout_questions": 15,
+      "cost_usd": 0.0645
+    },
+    "C_graph_mcp": {
+      "correct": 30,
+      "accuracy": 1.0,
+      "unknown": 0,
+      "correct_on_blackouts": 15,
+      "blackout_questions": 15,
+      "cost_usd": 0.1437
+    }
+  }
+}
