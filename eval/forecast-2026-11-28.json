@@ -1,0 +1,709 @@
+{
+  "baseline_new": [
+    {
+      "group": "FEA",
+      "holders": 1,
+      "packs": [
+        "031995018",
+        "034576013",
+        "034693010"
+      ],
+      "reference": "36 UNITA' (500+5) MG - USO ORALE",
+      "short_frac": 0.333,
+      "substance": "Metformina + Glibenclamide"
+    },
+    {
+      "group": "50D",
+      "holders": 1,
+      "packs": [
+        "034179046",
+        "034179085"
+      ],
+      "reference": "200 DOSI 100 MCG - USO RESPIRATORIO AEROSOL EXTRAFINE",
+      "short_frac": 0.0,
+      "substance": "Beclometasone"
+    },
+    {
+      "group": "EVA",
+      "holders": 1,
+      "packs": [
+        "023639026",
+        "023639040"
+      ],
+      "reference": "30 GRAMMI 500 MCG/G - USO DERMATOLOGICO UNGUENTO",
+      "short_frac": 0.0,
+      "substance": "Clobetasolo"
+    },
+    {
+      "group": "GYI",
+      "holders": 1,
+      "packs": [
+        "041553013",
+        "041578016"
+      ],
+      "reference": "30 UNITA' 0,1ML 50 MCG/ML + 5 MG/ML - USO OFTALMICO SOLUZIONE",
+      "short_frac": 0.0,
+      "substance": "Latanoprost + Timololo"
+    },
+    {
+      "group": "HJA",
+      "holders": 1,
+      "packs": [
+        "034995011",
+        "034996013"
+      ],
+      "reference": "3 UNITA' 12,5 MG - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Almotriptan"
+    },
+    {
+      "group": "MLY",
+      "holders": 1,
+      "packs": [
+        "044899021",
+        "044900025"
+      ],
+      "reference": "30 UNITA' 0,1ML 40MCG/ML + 5MG/ML - USO OFTALMICO SOLUZIONE MONODOSE",
+      "short_frac": 0.0,
+      "substance": "Travoprost + Timololo"
+    },
+    {
+      "group": "MWT",
+      "holders": 1,
+      "packs": [
+        "042223139",
+        "043474117"
+      ],
+      "reference": "3 UNITA' 50.000UI - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Colecalciferolo"
+    },
+    {
+      "group": "OAU",
+      "holders": 1,
+      "packs": [
+        "051599088",
+        "051679090"
+      ],
+      "reference": "28 UNITA' (5+10) MG - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Nebivololo + Amlodipina"
+    },
+    {
+      "group": "OAV",
+      "holders": 1,
+      "packs": [
+        "051599037",
+        "051679037"
+      ],
+      "reference": "28 UNITA' (5+5) MG - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Nebivololo + Amlodipina"
+    },
+    {
+      "group": "PWA",
+      "holders": 1,
+      "packs": [
+        "035313055",
+        "035313156"
+      ],
+      "reference": "28 UNITA' (10+325) MG - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Ossicodone (oxicodone) cloridrato/paracetamolo"
+    },
+    {
+      "group": "PWB",
+      "holders": 1,
+      "packs": [
+        "035313081",
+        "035313182"
+      ],
+      "reference": "28 UNITA' (20+325) MG - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Ossicodone (oxicodone) cloridrato/paracetamolo"
+    },
+    {
+      "group": "PWC",
+      "holders": 1,
+      "packs": [
+        "035313028",
+        "035313129"
+      ],
+      "reference": "28 UNITA' (5+325) MG - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Ossicodone (oxicodone) cloridrato/paracetamolo"
+    },
+    {
+      "group": "37A",
+      "holders": 2,
+      "packs": [
+        "024278107",
+        "027626023",
+        "027626062"
+      ],
+      "reference": "5 ML 0,25% - USO OFTALMICO SOLUZIONE",
+      "short_frac": 0.0,
+      "substance": "Timololo"
+    },
+    {
+      "group": "38B",
+      "holders": 2,
+      "packs": [
+        "026372058",
+        "026510053",
+        "034721050"
+      ],
+      "reference": "10 UNITA' 400 MG - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Acido clodronico"
+    },
+    {
+      "group": "AQD",
+      "holders": 2,
+      "packs": [
+        "034899017",
+        "034899043",
+        "034932018"
+      ],
+      "reference": "60 UNITA' 600 MG + 400 UI - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Calcio carbonato + Colecalciferolo"
+    },
+    {
+      "group": "B5A",
+      "holders": 2,
+      "packs": [
+        "031220027",
+        "031842026",
+        "032773032"
+      ],
+      "reference": "30 UNITA' 100 MG - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Aceclofenac"
+    },
+    {
+      "group": "DGA",
+      "holders": 2,
+      "packs": [
+        "028253019",
+        "028253021",
+        "037726015"
+      ],
+      "reference": "30 G 0,005% - USO DERMATOLOGICO",
+      "short_frac": 0.0,
+      "substance": "Calcipotriolo"
+    },
+    {
+      "group": "DNA",
+      "holders": 2,
+      "packs": [
+        "028304018",
+        "042353019",
+        "048388019"
+      ],
+      "reference": "50 UNITA' 300 MG - USO ORALE",
+      "short_frac": 0.333,
+      "substance": "Oxcarbazepina"
+    },
+    {
+      "group": "DNB",
+      "holders": 2,
+      "packs": [
+        "028304020",
+        "042353021",
+        "048388021"
+      ],
+      "reference": "50 UNITA' 600 MG - USO ORALE",
+      "short_frac": 0.333,
+      "substance": "Oxcarbazepina"
+    },
+    {
+      "group": "I2B",
+      "holders": 2,
+      "packs": [
+        "037778038",
+        "037789031",
+        "037798030"
+      ],
+      "reference": "120 DOSI (100+6) MCG - USO RESPIRATORIO POLVERE",
+      "short_frac": 0.333,
+      "substance": "Beclometasone/Formoterolo"
+    },
+    {
+      "group": "JED",
+      "holders": 2,
+      "packs": [
+        "042223103",
+        "043474081",
+        "044774089"
+      ],
+      "reference": "25.000 UNITA'/2,5 ML 10ML - USO ORALE",
+      "short_frac": 0.333,
+      "substance": "Colecalciferolo"
+    },
+    {
+      "group": "P1C",
+      "holders": 2,
+      "packs": [
+        "037685056",
+        "037697051",
+        "049922026"
+      ],
+      "reference": "30 UNITA' 300 MG RILASCIO MODIFICATO - USO ORALE",
+      "short_frac": 0.333,
+      "substance": "Bupropione"
+    },
+    {
+      "group": "RQB",
+      "holders": 2,
+      "packs": [
+        "038922011",
+        "049972019",
+        "049972033"
+      ],
+      "reference": "30 UNITA' 100 MG - USO ORALE",
+      "short_frac": 0.0,
+      "substance": "Sapropterina"
+    },
+    {
+      "group": "TXA",
+      "holders": 2,
+      "packs": [
+        "042306035",
+        "042313039",
+        "050802026"
+      ],
+      "reference": "30 UNITA' 44 MCG - USO RESPIRATORIO",
+      "short_frac": 0.0,
+      "substance": "Glicopirronio"
+    },
+    {
+      "group": "02I",
+      "holders": 2,
+      "packs": [
+        "026416305",
+        "027130069"
+      ],
+      "reference": "28 UNITA' 1 G - USO RETTALE",
+      "short_frac": 0.0,
+      "substance": "Mesalazina"
+    }
+  ],
+  "equivalence_list": "2026-11-16",
+  "frozen_on": "2026-11-28",
+  "new": [
+    {
+      "group": "FVG",
+      "holders": 8,
+      "packs": [
+        "032944136",
+        "040433144",
+        "041195645",
+        "041966045",
+        "043057088",
+        "043695170",
+        "043696259",
+        "043697174"
+      ],
+      "reference": "60 UNITA' 200 MG - USO ORALE RILASCIO PROLUNGATO",
+      "short_frac": 0.875,
+      "substance": "Quetiapina"
+    },
+    {
+      "group": "FVI",
+      "holders": 8,
+      "packs": [
+        "032944151",
+        "040433308",
+        "041195823",
+        "041966146",
+        "043057153",
+        "043695295",
+        "043696436",
+        "043697299"
+      ],
+      "reference": "60 UNITA' 400 MG - USO ORALE RILASCIO PROLUNGATO",
+      "short_frac": 0.875,
+      "substance": "Quetiapina"
+    },
+    {
+      "group": "28B",
+      "holders": 5,
+      "packs": [
+        "023181035",
+        "029456050",
+        "033062050",
+        "033727025",
+        "036053015"
+      ],
+      "reference": "21 UNITA' 100 MG - USO ORALE",
+      "short_frac": 0.8,
+      "substance": "Diclofenac"
+    },
+    {
+      "group": "F0A",
+      "holders": 4,
+      "packs": [
+        "034506016",
+        "041140017",
+        "043569019",
+        "049113018"
+      ],
+      "reference": "28 UNITA' 100 MG - USO ORALE",
+      "short_frac": 0.75,
+      "substance": "Lamivudina"
+    },
+    {
+      "group": "F8B",
+      "holders": 4,
+      "packs": [
+        "039649076",
+        "039761313",
+        "041333194",
+        "042082077"
+      ],
+      "reference": "5 UNITA' 140 MG - USO ORALE",
+      "short_frac": 0.75,
+      "substance": "Temozolomide"
+    },
+    {
+      "group": "F8E",
+      "holders": 4,
+      "packs": [
+        "039649114",
+        "039761352",
+        "041333232",
+        "042082115"
+      ],
+      "reference": "5 UNITA' 250 MG - USO ORALE",
+      "short_frac": 0.75,
+      "substance": "Temozolomide"
+    },
+    {
+      "group": "RDA",
+      "holders": 4,
+      "packs": [
+        "034078028",
+        "040904029",
+        "041673043",
+        "041787019"
+      ],
+      "reference": "56 UNITA' 1,5 MG - USO ORALE",
+      "short_frac": 0.75,
+      "substance": "Rivastigmina"
+    },
+    {
+      "group": "RDC",
+      "holders": 4,
+      "packs": [
+        "034078081",
+        "040904106",
+        "041673169",
+        "041787033"
+      ],
+      "reference": "56 UNITA' 4,5 MG - USO ORALE",
+      "short_frac": 0.75,
+      "substance": "Rivastigmina"
+    },
+    {
+      "group": "FVH",
+      "holders": 8,
+      "packs": [
+        "032944148",
+        "040433221",
+        "041195708",
+        "041966096",
+        "043057126",
+        "043695232",
+        "043696347",
+        "043697236"
+      ],
+      "reference": "60 UNITA' 300 MG - USO ORALE RILASCIO PROLUNGATO",
+      "short_frac": 0.75,
+      "substance": "Quetiapina"
+    },
+    {
+      "group": "14I",
+      "holders": 3,
+      "packs": [
+        "025275049",
+        "025278072",
+        "042274062"
+      ],
+      "reference": "36 UNITA' 200 MG - USO ORALE",
+      "short_frac": 0.667,
+      "substance": "Diltiazem"
+    },
+    {
+      "group": "CIU",
+      "holders": 3,
+      "packs": [
+        "038660039",
+        "047697038",
+        "047963032"
+      ],
+      "reference": "4 UNITA' 200 MCG - USO ORALE",
+      "short_frac": 0.667,
+      "substance": "Fentanil"
+    },
+    {
+      "group": "I9C",
+      "holders": 3,
+      "packs": [
+        "035583210",
+        "040426025",
+        "048000032"
+      ],
+      "reference": "30 UNITA' (5+6,25) MG - USO ORALE",
+      "short_frac": 0.667,
+      "substance": "Bisoprololo + Idroclorotiazide"
+    },
+    {
+      "group": "KMA",
+      "holders": 3,
+      "packs": [
+        "039589039",
+        "046652044",
+        "048278030"
+      ],
+      "reference": "60 UNITA' 400 MG - USO ORALE",
+      "short_frac": 0.667,
+      "substance": "Dronedarone"
+    },
+    {
+      "group": "LGH",
+      "holders": 3,
+      "packs": [
+        "038660027",
+        "047697026",
+        "047963020"
+      ],
+      "reference": "28 UNITA' 100 MCG - USO ORALE",
+      "short_frac": 0.667,
+      "substance": "Fentanil"
+    },
+    {
+      "group": "LGI",
+      "holders": 3,
+      "packs": [
+        "038660041",
+        "047697040",
+        "047963044"
+      ],
+      "reference": "28 UNITA' 200 MCG - USO ORALE",
+      "short_frac": 0.667,
+      "substance": "Fentanil"
+    },
+    {
+      "group": "LGJ",
+      "holders": 3,
+      "packs": [
+        "038660066",
+        "047697065",
+        "047963069"
+      ],
+      "reference": "28 UNITA' 400 MCG - USO ORALE",
+      "short_frac": 0.667,
+      "substance": "Fentanil"
+    },
+    {
+      "group": "SKA",
+      "holders": 3,
+      "packs": [
+        "036688012",
+        "044251027",
+        "046035010"
+      ],
+      "reference": "112 UNITA' 25 MG - USO ORALE",
+      "short_frac": 0.667,
+      "substance": "Tetrabenazina"
+    },
+    {
+      "group": "AXD",
+      "holders": 9,
+      "packs": [
+        "036063055",
+        "036197022",
+        "036451058",
+        "046286011",
+        "046287013",
+        "046288015",
+        "046289017",
+        "047171018",
+        "049970015"
+      ],
+      "reference": "10 MG/ML 60 ML - USO ORALE",
+      "short_frac": 0.667,
+      "substance": "Paroxetina"
+    },
+    {
+      "group": "FVF",
+      "holders": 9,
+      "packs": [
+        "032944124",
+        "040433068",
+        "041195761",
+        "041966223",
+        "043057037",
+        "043695055",
+        "043696083",
+        "043697059",
+        "050787023"
+      ],
+      "reference": "60 UNITA' 50 MG - USO ORALE RILASCIO PROLUNGATO",
+      "short_frac": 0.667,
+      "substance": "Quetiapina"
+    },
+    {
+      "group": "05E",
+      "holders": 5,
+      "packs": [
+        "025200041",
+        "026760013",
+        "029558044",
+        "032025037",
+        "033684034"
+      ],
+      "reference": "30 UNITA' 60 MG - USO ORALE",
+      "short_frac": 0.6,
+      "substance": "Isosorbide mononitrato"
+    },
+    {
+      "group": "AVA",
+      "holders": 5,
+      "packs": [
+        "024280012",
+        "035102019",
+        "035237015",
+        "035238031",
+        "035297199"
+      ],
+      "reference": "30 UNITA' 0,25 MCG - USO ORALE",
+      "short_frac": 0.6,
+      "substance": "Calcitriolo"
+    },
+    {
+      "group": "AVB",
+      "holders": 5,
+      "packs": [
+        "024280024",
+        "035102021",
+        "035237027",
+        "035238043",
+        "035297389"
+      ],
+      "reference": "30 UNITA' 0,50 MCG - USO ORALE",
+      "short_frac": 0.6,
+      "substance": "Calcitriolo"
+    },
+    {
+      "group": "P9A",
+      "holders": 5,
+      "packs": [
+        "034436016",
+        "040580019",
+        "042077026",
+        "043000013",
+        "046817019"
+      ],
+      "reference": "5 UNITA' 400 MG - USO ORALE",
+      "short_frac": 0.6,
+      "substance": "Moxifloxacina"
+    },
+    {
+      "group": "08D",
+      "holders": 2,
+      "packs": [
+        "029036062",
+        "035054028"
+      ],
+      "reference": "100 UNITA' 100 MG - USO ORALE",
+      "short_frac": 0.5,
+      "substance": "Metoprololo"
+    },
+    {
+      "group": "18K",
+      "holders": 2,
+      "packs": [
+        "023097013",
+        "045674025"
+      ],
+      "reference": "12 UNITA' 500 MG - USO ORALE",
+      "short_frac": 0.5,
+      "substance": "Amoxicillina"
+    }
+  ],
+  "persist": [
+    {
+      "group": "41A",
+      "holders": 2,
+      "packs": [
+        "030650016",
+        "030780011"
+      ],
+      "reference": "5 UNITA' 0,5 MG - USO PARENTERALE",
+      "substance": "Adrenalina"
+    },
+    {
+      "group": "58B",
+      "holders": 2,
+      "packs": [
+        "020602049",
+        "051471011"
+      ],
+      "reference": "30 UNITA' 200 MG - USO ORALE (RP)",
+      "substance": "Carbamazepina"
+    },
+    {
+      "group": "58E",
+      "holders": 2,
+      "packs": [
+        "020602052",
+        "051471062"
+      ],
+      "reference": "30 UNITA' 400 MG - USO ORALE (RILASCIO PROLUNGATO)",
+      "substance": "Carbamazepina"
+    },
+    {
+      "group": "L5A",
+      "holders": 2,
+      "packs": [
+        "036170013",
+        "047143019"
+      ],
+      "reference": "28 UNITA' (1+2) MG - USO ORALE",
+      "substance": "Estradiolo + Drospirenone"
+    },
+    {
+      "group": "FVJ",
+      "holders": 8,
+      "packs": [
+        "032944163",
+        "040433474",
+        "041195583",
+        "041966375",
+        "043057052",
+        "043695117",
+        "043696160",
+        "043697111"
+      ],
+      "reference": "60 UNITA' 150 MG - USO ORALE RILASCIO PROLUNGATO",
+      "substance": "Quetiapina"
+    },
+    {
+      "group": "BST",
+      "holders": 4,
+      "packs": [
+        "035628320",
+        "042626022",
+        "042796159",
+        "042809210"
+      ],
+      "reference": "28 UNITA' 50 MG - USO ORALE",
+      "substance": "Voriconazolo"
+    }
+  ],
+  "rule": "graph: share of the group's packs on the shortage list, then fewer holders (same rule as eval/holdout.py)",
+  "state_from_snapshot": "2026-11-27",
+  "window": "every AIFA shortage list published from 2026-12-01 to 2026-12-10 inclusive"
+}
