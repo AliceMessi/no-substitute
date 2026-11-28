@@ -13,6 +13,7 @@ Graph (every Pack, Group, Shortage owner and Snapshot carries country = "IT" or 
   (:Snapshot {date, country})  -- publication dates, to read "consecutive"
 """
 import csv
+import json
 import sys
 import time
 from pathlib import Path
@@ -20,6 +21,16 @@ from pathlib import Path
 import relate
 
 BATCH = 2000
+ROUTES = json.loads((Path(__file__).resolve().parent.parent / "queries" / "routes.json").read_text(encoding="utf-8"))["routes"]
+
+
+def route_of(*texts):
+    """Route of administration from free text (same rule as web/src/load.js)."""
+    t = " " + " ".join(x or "" for x in texts).upper() + " "
+    for route, keys in ROUTES:
+        if any(k in t for k in keys):
+            return route
+    return None
 
 
 def atc_levels(code):
@@ -78,9 +89,9 @@ def main():
 
         run(db, """UNWIND $rows AS r
                    MERGE (p:Pack {country: $c, aic: r.aic})
-                   SET p.name = r.name, p.form = r.form, p.class = r.class, p.substance = r.substance
+                   SET p.name = r.name, p.form = r.form, p.class = r.class, p.substance = r.substance, p.route = r.route
                    MERGE (h:Holder {name: r.holder}) MERGE (p)-[:HELD_BY]->(h)""",
-            [r for r in packs if r["holder"]], "packs + holders", country)
+            [dict(r, route=route_of(r["form"], r["name"])) for r in packs if r["holder"]], "packs + holders", country)
         run(db, "UNWIND $rows AS r MATCH (p:Pack {country: $c, aic: r.aic}), (a:ATC {code: r.atc}) MERGE (p)-[:IN_ATC]->(a)",
             [{"aic": r["aic"], "atc": r["atc"].strip().upper()} for r in packs if r["atc"].strip()], "pack atc", country)
 

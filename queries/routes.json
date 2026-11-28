@@ -1,0 +1,12 @@
+{
+  "_doc": "Route of administration from a pack's form/name text (Italian and US wording). First matching route wins; order matters. Shared by pipeline/load_relate.py and web/src/load.js.",
+  "routes": [
+    ["parenteral", ["INIETT", "INFUS", "INTRAVEN", "INTRAMUSC", "SUBCUTAN", "SOTTOCUT", "PARENTERAL", "INJECT", "INJ ", "SIRING", "PENNA", "FLACONCINO", " SC ", " IM ", " EV ", "FIALA", "FIALE", "INTRAVITREAL", "INTRATHECAL", "EPIDURAL"]],
+    ["inhalation", ["INALAZ", "INHAL", "AEROSOL", "NEBULI", "RESPIRAT"]],
+    ["ophthalmic", ["OFTALM", "COLLIRIO", "OPHTHALMIC"]],
+    ["nasal", ["NASAL"]],
+    ["rectal-vaginal", ["SUPPOST", "RETTAL", "RECTAL", "VAGIN", "OVULI", "CLISMA", "ENEMA"]],
+    ["cutaneous", ["CREMA", "POMATA", "UNGUENTO", " GEL", "CUTANE", "TOPICAL", "SHAMPOO", "CEROTT", "TRANSDERM", "PATCH", "LOZIONE", "LOTION", "OINTMENT", "CREAM"]],
+    ["oral", ["COMPRESS", "CPR", "CAPSUL", "CPS", "ORAL", "SCIROPP", "GOCCE", "BUSTIN", "GRANUL", "TABLET", "CAPSULE", "SYRUP", "SUBLINGUAL", "BUCCAL", "MASTICAB", "OROD"]]
+  ]
+}

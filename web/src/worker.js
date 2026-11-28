@@ -8,7 +8,7 @@ import { loadSeed, createIndexes } from "./load.js";
 import * as Q from "./queries.js";
 
 // Bump when the seed or the load statements change: a new store name forces a reload.
-const DATA_VERSION = "2026-11-28b";
+const DATA_VERSION = "2026-11-28c";
 let db;
 let storage = "memory";
 

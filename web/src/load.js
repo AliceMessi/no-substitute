@@ -2,7 +2,16 @@
 // Mirrors pipeline/load_relate.py statement for statement; tests compare the
 // node counts of both, so the browser graph is the CLI graph.
 
+import routesDoc from "../../queries/routes.json" with { type: "json" };
+
 const BATCH = 2000;
+
+// Route of administration from free text (same rule as pipeline/load_relate.py).
+export function routeOf(...texts) {
+  const t = " " + texts.map((x) => x || "").join(" ").toUpperCase() + " ";
+  for (const [route, keys] of routesDoc.routes) if (keys.some((k) => t.includes(k))) return route;
+  return null;
+}
 
 function atcLevels(code) {
   const c = (code || "").trim().toUpperCase();
@@ -33,8 +42,8 @@ export function loadSeed(exec, seed, onProgress = () => {}) {
     [...atc].filter(([, p]) => p).map(([code, parent]) => ({ code, parent })), "atc parents");
   run(`UNWIND $rows AS r
        MERGE (p:Pack {country: $c, aic: r.aic})
-       SET p.name = r.name, p.form = r.form, p.class = r.class, p.substance = r.substance
-       MERGE (h:Holder {name: r.holder}) MERGE (p)-[:HELD_BY]->(h)`, t.packs.filter((r) => r.holder), "packs");
+       SET p.name = r.name, p.form = r.form, p.class = r.class, p.substance = r.substance, p.route = r.route
+       MERGE (h:Holder {name: r.holder}) MERGE (p)-[:HELD_BY]->(h)`, t.packs.filter((r) => r.holder).map((r) => ({ ...r, route: routeOf(r.form, r.name) })), "packs");
   run("UNWIND $rows AS r MATCH (p:Pack {country: $c, aic: r.aic}), (a:ATC {code: r.atc}) MERGE (p)-[:IN_ATC]->(a)",
     t.packs.filter((r) => r.atc.trim()).map((r) => ({ aic: r.aic, atc: r.atc.trim().toUpperCase() })), "pack atc");
   run(`UNWIND $rows AS r
