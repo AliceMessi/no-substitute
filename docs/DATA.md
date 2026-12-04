@@ -27,6 +27,16 @@ Raw downloads are not committed: the yearly AIFA archives alone are about 350 MB
 | `us/wayback_csv/` | History of FDA's shortage CSV | Internet Archive captures of `https://www.accessdata.fda.gov/scripts/drugshortages/Drugshortages.cfm` |
 | `us/rxnav_cache/` | ATC classes per ingredient | NLM RxNav RxClass API, cached; `--no-fetch` re-runs from the cache |
 
+**Italian rules** (`pipeline/it_rules.py`, shared by every step and the evaluations):
+- **Short:** the pack is on the list and its shortage has started (start date on or before the snapshot, or no start date). About 11.5% of rows announce a shortage for a later date; they do not count.
+- **Strict tier:** no pack of the group has a reason saying rationed (*contingentat*), intermittent (*discontinu*) or reduced availability (*ridotta disp*).
+- **Withdrawn for good:** *definitiva* or *permanente*; an episode in which every pack is withdrawn for good on every snapshot is a market exit and is left out.
+- **Membership:** one interval per stretch of transparency lists that contain the pack, ending the day before the first list that drops it. Before the first list (19 Oct 2021) the first list is used, in a separate interval with `source = transparency_backfill`.
+- **Consecutive:** two snapshots more than 35 days apart never belong to one episode.
+
 **US definitions** (`pipeline/us_tables.py`):
-- **Supply unit:** an application (NDA/ANDA/BLA) within an equivalence group, which is (substances, strength per unit, dosage-form family, route family).
-- **Short:** the unit has listed packs and none of them is Available (`--wide`: Limited counts as short).
+- **Group:** (RxNorm ingredients, strength per unit, dosage-form family, route family). Ingredients come from RxNav (cached), else from the substance name without salt or hydrate words; dextrose and glucose are one name. A plain SOLUTION, EMULSION or SUSPENSION given parenterally joins the INJECTION family.
+- **Supply unit:** an application (NDA/ANDA/BLA) within a group.
+- **Short:** the unit has listed packs and none of them is Available (`--wide`: Limited counts as short). **Strict tier:** every listed pack Unavailable or To Be Discontinued.
+- **Guard:** a group is not dark on a snapshot when FDA lists an Available pack under the same generic name that is not matched to the NDC Directory, or is matched to a group with the same strength.
+- **Consecutive:** as in Italy, never more than 35 days apart.

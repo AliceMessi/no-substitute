@@ -1,6 +1,8 @@
 # No Substitute: plan (28/11/2026)
 
-**Question:** when a medicine is short and the official list says "an equivalent exists", does any equivalent actually exist on the shelf that day?
+> **Historical.** This is the plan written on 28 Nov 2026, before the independent review. The numbers below are early drafts and some definitions changed (started shortages only, two tiers, dated membership intervals, US ingredient groups). The current numbers and definitions are in the README and `docs/DATA.md`.
+
+**Question:** when a medicine is short and the official list says "an equivalent exists", is any interchangeable pack still off the shortage list that day?
 
 **Answer it gives:** a graph of packs, equivalence groups (dated), holders and the active-substance and ATC hierarchy, for Italy (AIFA) and the US (FDA). The same Cypher runs on both.
 

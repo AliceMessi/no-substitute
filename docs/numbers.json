@@ -1,16 +1,24 @@
 {
   "IT": {
     "headline": {
-      "episodes": 124,
-      "groups": 83,
-      "flagSi": 10607,
-      "flagNo": 300,
+      "episodes": 109,
+      "groups": 76,
+      "flagSi": 8621,
+      "flagNo": 226,
       "longest": 834,
-      "over90": 46,
-      "snapshots": 655,
+      "over90": 37,
+      "multiHolder": 109,
+      "multiHolderGroups": 76,
+      "datedList": 91,
+      "datedListGroups": 67,
+      "strictEpisodes": 55,
+      "strictGroups": 43,
+      "strictLongest": 834,
+      "strictOver90": 17,
+      "snapshots": 656,
       "since": "2018-01-17",
-      "until": "2026-11-27",
-      "flagSiPct": 97.2
+      "until": "2026-12-01",
+      "flagSiPct": 97.4
     },
     "holderGradient": {
       "years": [
@@ -23,47 +31,162 @@
         "pct": 0.0
       },
       "2": {
-        "groupYears": 744,
-        "withBlackout": 53,
-        "pct": 7.12
+        "groupYears": 745,
+        "withBlackout": 46,
+        "pct": 6.17
       },
       "3-4": {
-        "groupYears": 838,
-        "withBlackout": 31,
-        "pct": 3.7
+        "groupYears": 833,
+        "withBlackout": 26,
+        "pct": 3.12
       },
       "5+": {
-        "groupYears": 2196,
-        "withBlackout": 19,
-        "pct": 0.87
+        "groupYears": 2205,
+        "withBlackout": 17,
+        "pct": 0.77
+      }
+    },
+    "packsByHolders": {
+      "2 packs, 1 holders": {
+        "groupYears": 15,
+        "withBlackout": 0,
+        "pct": 0.0
+      },
+      "2 packs, 2 holders": {
+        "groupYears": 698,
+        "withBlackout": 45,
+        "pct": 6.4
+      },
+      "3-4 packs, 1 holders": {
+        "groupYears": 4,
+        "withBlackout": 0,
+        "pct": 0.0
+      },
+      "3-4 packs, 2 holders": {
+        "groupYears": 47,
+        "withBlackout": 1,
+        "pct": 2.1
+      },
+      "3-4 packs, 3-4 holders": {
+        "groupYears": 764,
+        "withBlackout": 26,
+        "pct": 3.4
+      },
+      "5+ packs, 3-4 holders": {
+        "groupYears": 69,
+        "withBlackout": 0,
+        "pct": 0.0
+      },
+      "5+ packs, 5+ holders": {
+        "groupYears": 2205,
+        "withBlackout": 17,
+        "pct": 0.8
       }
     },
     "longest": [
       {
         "substance": "Eparina calcica",
+        "reference": "10 UNITA' 12500 UI - USO PARENTERALE",
         "days": 834,
         "first": "2022-03-04"
       },
       {
         "substance": "Carbamazepina",
+        "reference": "30 UNITA' 200 MG - USO ORALE (RP)",
         "days": 796,
         "first": "2023-10-27"
       },
       {
         "substance": "Carbamazepina",
-        "days": 796,
-        "first": "2023-10-27"
+        "reference": "30 UNITA' 400 MG - USO ORALE (RILASCIO PROLUNGATO)",
+        "days": 792,
+        "first": "2023-10-31"
       }
-    ]
+    ],
+    "strictLongest": [
+      {
+        "substance": "Eparina calcica",
+        "reference": "10 UNITA' 12500 UI - USO PARENTERALE",
+        "days": 834,
+        "first": "2022-03-04"
+      },
+      {
+        "substance": "Piperacillina",
+        "reference": "1 UNITA' 2000 MG - USO PARENTERALE",
+        "days": 590,
+        "first": "2023-08-01"
+      },
+      {
+        "substance": "Frovatriptan",
+        "reference": "2 UNITA' 2,5 MG - USO ORALE",
+        "days": 372,
+        "first": "2023-03-03"
+      }
+    ],
+    "episodes": {
+      "singleSnapshot": 4,
+      "upTo14Days": 14,
+      "singleHolder": 0,
+      "archiveGaps": [
+        [
+          "2025-12-30",
+          "2026-09-21"
+        ]
+      ],
+      "endAtGap": 12,
+      "darkBothSidesOfGap": [
+        [
+          "58B",
+          "Carbamazepina"
+        ],
+        [
+          "58E",
+          "Carbamazepina"
+        ]
+      ],
+      "darkOnLast": {
+        "date": "2026-12-01",
+        "groups": [
+          [
+            "Carbamazepina",
+            "30 UNITA' 200 MG - USO ORALE (RP)"
+          ],
+          [
+            "Carbamazepina",
+            "30 UNITA' 400 MG - USO ORALE (RILASCIO PROLUNGATO)"
+          ],
+          [
+            "Estradiolo + Drospirenone",
+            "28 UNITA' (1+2) MG - USO ORALE"
+          ],
+          [
+            "Quetiapina",
+            "60 UNITA' 150 MG - USO ORALE RILASCIO PROLUNGATO"
+          ],
+          [
+            "Voriconazolo",
+            "28 UNITA' 50 MG - USO ORALE"
+          ]
+        ]
+      }
+    }
   },
   "US": {
     "headline": {
-      "episodes": 32,
-      "groups": 23,
+      "episodes": 26,
+      "groups": 18,
       "flagSi": 0,
       "flagNo": 0,
-      "longest": 136,
-      "over90": 5,
+      "longest": 78,
+      "over90": 0,
+      "multiHolder": 20,
+      "multiHolderGroups": 12,
+      "datedList": 26,
+      "datedListGroups": 18,
+      "strictEpisodes": 15,
+      "strictGroups": 10,
+      "strictLongest": 74,
+      "strictOver90": 0,
       "snapshots": 78,
       "since": "2024-05-07",
       "until": "2026-11-28",
@@ -75,146 +198,295 @@
         2026
       ],
       "1": {
-        "groupYears": 165,
-        "withBlackout": 11,
-        "pct": 6.67
+        "groupYears": 147,
+        "withBlackout": 5,
+        "pct": 3.4
       },
       "2": {
-        "groupYears": 2752,
+        "groupYears": 2664,
         "withBlackout": 15,
-        "pct": 0.55
+        "pct": 0.56
       },
       "3-4": {
-        "groupYears": 2965,
-        "withBlackout": 7,
-        "pct": 0.24
+        "groupYears": 2954,
+        "withBlackout": 5,
+        "pct": 0.17
       },
       "5+": {
-        "groupYears": 4418,
+        "groupYears": 4469,
+        "withBlackout": 0,
+        "pct": 0.0
+      }
+    },
+    "packsByHolders": {
+      "2 packs, 1 holders": {
+        "groupYears": 132,
+        "withBlackout": 5,
+        "pct": 3.8
+      },
+      "2 packs, 2 holders": {
+        "groupYears": 2586,
+        "withBlackout": 12,
+        "pct": 0.5
+      },
+      "3-4 packs, 1 holders": {
+        "groupYears": 15,
+        "withBlackout": 0,
+        "pct": 0.0
+      },
+      "3-4 packs, 2 holders": {
+        "groupYears": 78,
+        "withBlackout": 3,
+        "pct": 3.8
+      },
+      "3-4 packs, 3-4 holders": {
+        "groupYears": 2847,
+        "withBlackout": 5,
+        "pct": 0.2
+      },
+      "5+ packs, 3-4 holders": {
+        "groupYears": 107,
+        "withBlackout": 0,
+        "pct": 0.0
+      },
+      "5+ packs, 5+ holders": {
+        "groupYears": 4469,
         "withBlackout": 0,
         "pct": 0.0
       }
     },
     "longest": [
       {
-        "substance": "DEXTROSE MONOHYDRATE",
-        "days": 136,
-        "first": "2024-11-02"
+        "substance": "LORAZEPAM",
+        "reference": "LORAZEPAM 2 mg/mL INJ SOLUTION PARENTERAL",
+        "days": 78,
+        "first": "2025-12-09"
       },
       {
-        "substance": "CLINDAMYCIN PHOSPHATE",
-        "days": 126,
-        "first": "2026-03-16"
+        "substance": "EPINEPHRINE + LIDOCAINE",
+        "reference": "EPINEPHRINE + LIDOCAINE 0.005 mg/mL + 5 mg/mL INJ SOLUTION PARENTERAL",
+        "days": 74,
+        "first": "2026-09-16"
       },
       {
-        "substance": "EPINEPHRINE + LIDOCAINE HYDROCHLORIDE",
-        "days": 126,
-        "first": "2026-03-16"
+        "substance": "TIRZEPATIDE",
+        "reference": "TIRZEPATIDE 30 mg/mL INJ SOLUTION PARENTERAL",
+        "days": 73,
+        "first": "2024-05-07"
       }
-    ]
+    ],
+    "strictLongest": [
+      {
+        "substance": "EPINEPHRINE + LIDOCAINE",
+        "reference": "EPINEPHRINE + LIDOCAINE 0.005 mg/mL + 5 mg/mL INJ SOLUTION PARENTERAL",
+        "days": 74,
+        "first": "2026-09-16"
+      },
+      {
+        "substance": "MEPERIDINE",
+        "reference": "MEPERIDINE 50 mg/mL INJ SOLUTION PARENTERAL",
+        "days": 57,
+        "first": "2025-06-08"
+      },
+      {
+        "substance": "MEPERIDINE",
+        "reference": "MEPERIDINE 25 mg/mL INJ SOLUTION PARENTERAL",
+        "days": 57,
+        "first": "2025-06-08"
+      }
+    ],
+    "episodes": {
+      "singleSnapshot": 4,
+      "upTo14Days": 9,
+      "singleHolder": 6,
+      "archiveGaps": [
+        [
+          "2024-07-18",
+          "2024-09-29"
+        ],
+        [
+          "2024-12-01",
+          "2025-01-08"
+        ],
+        [
+          "2025-03-18",
+          "2025-06-08"
+        ],
+        [
+          "2025-08-03",
+          "2025-12-09"
+        ],
+        [
+          "2026-07-19",
+          "2026-09-16"
+        ]
+      ],
+      "endAtGap": 7,
+      "darkBothSidesOfGap": [
+        [
+          "Gac41d71b7e",
+          "DOPAMINE"
+        ],
+        [
+          "Ge8615e97ce",
+          "PROPRANOLOL"
+        ],
+        [
+          "Ged48c9bbbf",
+          "LORAZEPAM"
+        ]
+      ],
+      "darkOnLast": {
+        "date": "2026-11-28",
+        "groups": [
+          [
+            "DOPAMINE",
+            "DOPAMINE 40 mg/mL INJ SOLUTION PARENTERAL"
+          ],
+          [
+            "EPINEPHRINE + LIDOCAINE",
+            "EPINEPHRINE + LIDOCAINE 0.005 mg/mL + 5 mg/mL INJ SOLUTION PARENTERAL"
+          ],
+          [
+            "PROPRANOLOL",
+            "PROPRANOLOL 1 mg/mL INJ SOLUTION PARENTERAL"
+          ]
+        ]
+      }
+    }
   },
   "nodes": {
     "ATC": 3121,
-    "Blackout": 160,
-    "Group": 11711,
-    "Holder": 2667,
-    "Pack": 44088,
-    "Shortage": 23190,
-    "Snapshot": 733,
-    "Substance": 3923
+    "Blackout": 140,
+    "Group": 11342,
+    "Holder": 2668,
+    "Pack": 43992,
+    "Shortage": 23554,
+    "Snapshot": 734,
+    "StrictBlackout": 75,
+    "Substance": 3666
   },
   "holdout": {
     "2022": {
       "split": "development",
       "groups": 729,
-      "positives": 8,
+      "positives": 6,
+      "new_positives": 5,
       "size": {
-        "auc": 0.734,
+        "auc": 0.743,
         "precision@25": 0.0,
         "auc_new_only": 0.706,
         "precision@25_new_only": 0.0
       },
       "holders": {
-        "auc": 0.717,
+        "auc": 0.728,
         "precision@25": 0.0,
-        "auc_new_only": 0.688,
+        "auc_new_only": 0.689,
         "precision@25_new_only": 0.0
       },
       "graph": {
-        "auc": 0.91,
-        "precision@25": 0.2,
-        "auc_new_only": 0.898,
-        "precision@25_new_only": 0.16
+        "auc": 0.911,
+        "precision@25": 0.16,
+        "auc_new_only": 0.893,
+        "precision@25_new_only": 0.12
       }
     },
     "2023": {
       "split": "development",
       "groups": 853,
-      "positives": 31,
+      "positives": 26,
+      "new_positives": 24,
       "size": {
-        "auc": 0.772,
+        "auc": 0.781,
         "precision@25": 0.04,
-        "auc_new_only": 0.771,
+        "auc_new_only": 0.775,
         "precision@25_new_only": 0.04
       },
       "holders": {
-        "auc": 0.757,
+        "auc": 0.767,
         "precision@25": 0.04,
-        "auc_new_only": 0.757,
+        "auc_new_only": 0.762,
         "precision@25_new_only": 0.04
       },
       "graph": {
-        "auc": 0.818,
-        "precision@25": 0.36,
-        "auc_new_only": 0.791,
+        "auc": 0.789,
+        "precision@25": 0.28,
+        "auc_new_only": 0.771,
         "precision@25_new_only": 0.2
       }
     },
     "2024": {
       "split": "hold-out",
       "groups": 940,
-      "positives": 28,
+      "positives": 25,
+      "new_positives": 14,
       "size": {
-        "auc": 0.791,
-        "precision@25": 0.04,
-        "auc_new_only": 0.803,
-        "precision@25_new_only": 0.04
+        "auc": 0.793,
+        "precision@25": 0.0,
+        "auc_new_only": 0.817,
+        "precision@25_new_only": 0.0
       },
       "holders": {
-        "auc": 0.786,
-        "precision@25": 0.04,
-        "auc_new_only": 0.802,
-        "precision@25_new_only": 0.04
+        "auc": 0.783,
+        "precision@25": 0.0,
+        "auc_new_only": 0.807,
+        "precision@25_new_only": 0.0
       },
       "graph": {
-        "auc": 0.908,
-        "precision@25": 0.64,
-        "auc_new_only": 0.839,
-        "precision@25_new_only": 0.16
+        "auc": 0.912,
+        "precision@25": 0.56,
+        "auc_new_only": 0.843,
+        "precision@25_new_only": 0.12
       }
     },
     "2025": {
       "split": "hold-out",
       "groups": 972,
-      "positives": 30,
+      "positives": 27,
+      "new_positives": 17,
       "size": {
         "auc": 0.783,
         "precision@25": 0.08,
-        "auc_new_only": 0.717,
-        "precision@25_new_only": 0.04
+        "auc_new_only": 0.72,
+        "precision@25_new_only": 0.08
       },
       "holders": {
-        "auc": 0.772,
+        "auc": 0.773,
         "precision@25": 0.08,
-        "auc_new_only": 0.707,
-        "precision@25_new_only": 0.04
+        "auc_new_only": 0.711,
+        "precision@25_new_only": 0.08
       },
       "graph": {
-        "auc": 0.847,
-        "precision@25": 0.6,
-        "auc_new_only": 0.745,
-        "precision@25_new_only": 0.16
+        "auc": 0.817,
+        "precision@25": 0.48,
+        "auc_new_only": 0.709,
+        "precision@25_new_only": 0.12
       }
+    }
+  },
+  "agentEval": {
+    "model": "haiku",
+    "questions": 30,
+    "A_no_data": {
+      "correct": 0,
+      "unknown": 30,
+      "correct_on_blackouts": 0,
+      "blackout_questions": 15,
+      "cost_usd": 0.0821
+    },
+    "B_official_row": {
+      "correct": 0,
+      "unknown": 30,
+      "correct_on_blackouts": 0,
+      "blackout_questions": 15,
+      "cost_usd": 0.0799
+    },
+    "C_graph_mcp": {
+      "correct": 30,
+      "unknown": 0,
+      "correct_on_blackouts": 15,
+      "blackout_questions": 15,
+      "cost_usd": 0.1759
     }
   },
   "forecastSha256": "931c71ea3e94a4e17f4ac1818b31e17107e41a0ffd26667fcef5f9fa1705b7d5"
