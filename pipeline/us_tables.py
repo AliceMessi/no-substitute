@@ -15,9 +15,12 @@ Inputs in <raw/us> (all public, see docs/PLAN.md for licences):
                                           useful to reproduce its numbers: it splits identical strengths in two groups)
 
 How the US maps onto the Italian tables:
-  group   equivalence group = (active substances, strength per unit, dosage-form family, route family) from the
-          NDC Directory. Code = "G" + first 10 hex digits of sha1("substances|strength|form|route"); the readable
-          text is in groups.reference.
+  group   equivalence group = (active ingredients, strength per unit, dosage-form family, route family) from the
+          NDC Directory. Ingredients are read at the RxNorm ingredient level, so that salts and hydrates of one
+          molecule fall together (see ingredient_key: "DEXTROSE MONOHYDRATE", "DEXTROSE, UNSPECIFIED FORM" and
+          "DEXTROSE" are one ingredient). A plain SOLUTION, EMULSION or SUSPENSION given by a parenteral route is the
+          same family as the INJECTION form. Code = "G" + first 10 hex digits of sha1("ingredients|strength|form|
+          route"); the readable text is in groups.reference.
   aic     supply unit = one application inside one group: "<APPLICATION>|<GROUP CODE>", e.g. "ANDA075826|G0123456789".
           APPLICATION is the NDC Directory application number (NDA/ANDA/BLA + digits; an authorised generic shares
           the NDA of its brand; repackagers collapse into their source application). Unapproved drugs have no
@@ -34,10 +37,13 @@ To Be Discontinued / Resolved; the vocabulary is standard only from 2024-05-07, 
   unit SHORT  on a snapshot = it has listed packs, none is A, and at least one is U or D.
               A unit with no pack on the list is available.
   group BLACKOUT on a snapshot = 2+ units marketed that day (NDC marketing dates) and every one of them is SHORT,
-              unless FDA lists an Available pack under the same generic name that we could not match to the
-              NDC Directory (guard). "Consecutive" means consecutive snapshots we have: captures are irregular.
-  composition all_temporary / some_permanent / all_permanent (every unit only To Be Discontinued: a market
-              exit, excluded by the queries), as in Italy.
+              unless FDA lists, under the same generic name, an Available pack that we could not match to the
+              NDC Directory or that we matched to a group with the same strength (guard). "Consecutive" means
+              consecutive snapshots we have (captures are irregular), never more than MAX_GAP days apart.
+  strict tier blackouts_strict.csv: every listed pack of every unit is Unavailable or To Be Discontinued
+              (no Available and no Limited Availability pack): "none even limited".
+  composition all_temporary / some_permanent / all_permanent (every unit only To Be Discontinued on every
+              snapshot of the episode: a market exit, excluded by the queries), as in Italy.
 """
 import csv
 import hashlib
@@ -63,6 +69,8 @@ MASS_UNITS = "--raw-units" not in sys.argv  # --raw-units keeps the units as wri
 RXNAV = "https://rxnav.nlm.nih.gov/REST/"
 RXNAV_GAP = 0.22  # seconds between two requests, over all threads: under 5 per second
 RXNAV_THREADS = 4
+# Two snapshots further apart than this never count as consecutive (as in Italy, pipeline/it_rules.py).
+MAX_GAP = 35
 
 
 # ---------- names and keys ----------
@@ -130,6 +138,41 @@ def strengths(nums, units):
     return out
 
 
+# Salt and hydrate words that RxNorm drops at the ingredient (IN) level. Esters (propionate, decanoate,
+# cypionate...) are not here: they are different products.
+SALT_WORDS = {"HYDROCHLORIDE", "DIHYDROCHLORIDE", "HCL", "HYDROBROMIDE", "SULFATE", "BISULFATE", "PHOSPHATE",
+              "SODIUM", "DISODIUM", "POTASSIUM", "CALCIUM", "MAGNESIUM", "ACETATE", "CITRATE", "TARTRATE", "BITARTRATE",
+              "MALEATE", "FUMARATE", "SUCCINATE", "MESYLATE", "BESYLATE", "TOSYLATE", "HYCLATE", "LACTATE",
+              "GLUCONATE", "BROMIDE", "CHLORIDE", "NITRATE", "MONOHYDRATE", "DIHYDRATE", "TRIHYDRATE", "HEMIHYDRATE",
+              "SESQUIHYDRATE", "PENTAHYDRATE", "HEPTAHYDRATE", "ANHYDROUS"}
+# RxNorm names this ingredient "glucose"; FDA and the NDC Directory say "dextrose", and RxClass does not resolve
+# "dextrose" by name. One spelling for both.
+SYNONYMS = {"GLUCOSE": "DEXTROSE"}
+
+
+def strip_salt(name):
+    """'CLINDAMYCIN PHOSPHATE' -> 'CLINDAMYCIN'; 'DEXTROSE, UNSPECIFIED FORM' -> 'DEXTROSE'. Trailing salt words go only
+    when the name does not start with one: 'SODIUM CHLORIDE' and 'POTASSIUM CHLORIDE' stay as they are."""
+    n = re.sub(r",?\s*UNSPECIFIED(\s+FORM)?\s*$", "", name.upper()).strip()
+    words = n.split()
+    if words and words[0] not in SALT_WORDS:
+        while len(words) > 1 and words[-1] in SALT_WORDS:
+            words.pop()
+    return " ".join(words)
+
+
+def ingredient_key(name, rx):
+    """Substance name as listed -> RxNorm ingredient name (upper case). The ingredient comes from RxNav (RxClass,
+    cached; with --no-fetch only the cache is read) for the name as listed, then for the name without its salt;
+    when RxNav has neither, the name without its salt is the key."""
+    stripped = strip_salt(name)
+    for cand in (name, stripped):
+        found = rx.ingredient_name(cand) if rx else None
+        if found:
+            return SYNONYMS.get(found.upper(), found.upper())
+    return SYNONYMS.get(stripped, stripped)
+
+
 def group_code(key):
     return "G" + hashlib.sha1("|".join(key).encode("utf-8")).hexdigest()[:10]
 
@@ -169,20 +212,31 @@ def read_orange_book(path):
     return out
 
 
-def read_ndc(path, orange):
-    """-> prod (product NDC -> (group key, application)), units ((key, application) -> dict)."""
-    prod, units = {}, {}
+def read_ndc(path, orange, rx=None):
+    """-> prod (product NDC -> (group key, application)), units ((key, application) -> dict),
+    listed (group key -> single-substance names as the directory spells them)."""
+    prod, units, listed = {}, {}, defaultdict(set)
+    ing = {}
     with open(path, encoding="cp1252", errors="replace", newline="") as f:
         for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
             if r["PRODUCTTYPENAME"] != "HUMAN PRESCRIPTION DRUG" or r["NDC_EXCLUDE_FLAG"] != "N":
                 continue
-            subs = [clean(s).upper() for s in (r["SUBSTANCENAME"] or "").split(";") if s.strip()]
-            if not subs:
+            raw_subs = [clean(s).upper() for s in (r["SUBSTANCENAME"] or "").split(";") if s.strip()]
+            if not raw_subs:
                 continue
+            for s in raw_subs:
+                if s not in ing:
+                    ing[s] = ingredient_key(s, rx)
+            subs = [ing[s] for s in raw_subs]
             st = strengths(r["ACTIVE_NUMERATOR_STRENGTH"] or "", r["ACTIVE_INGRED_UNIT"] or "")
             pairs = sorted(zip(subs, st + [""] * len(subs)))
-            key = (" + ".join(p[0] for p in pairs), " + ".join(p[1] for p in pairs),
-                   form_family(r["DOSAGEFORMNAME"]), route_family(r["ROUTENAME"] or ""))
+            route = route_family(r["ROUTENAME"] or "")
+            form = form_family(r["DOSAGEFORMNAME"])
+            if route == "PARENTERAL" and form in ("SOLUTION", "EMULSION", "SUSPENSION"):
+                form = "INJ " + form  # "SOLUTION; INTRAVENOUS" is the same family as "INJECTION, SOLUTION"
+            key = (" + ".join(p[0] for p in pairs), " + ".join(p[1] for p in pairs), form, route)
+            if len(raw_subs) == 1:
+                listed[key].add(raw_subs[0])
             cat = r["MARKETINGCATEGORYNAME"]
             digits = re.sub(r"\D", "", r["APPLICATIONNUMBER"] or "").lstrip("0")
             labeler = clean(r["LABELERNAME"])
@@ -215,7 +269,7 @@ def read_ndc(path, orange):
         names[u["hkey"]][u["holder"]] += 1
     for u in units.values():
         u["holder"] = sorted(names[u["hkey"]].items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
-    return prod, units
+    return prod, units, listed
 
 
 def ndc_variants(ndc):
@@ -325,6 +379,20 @@ class RxNav:
         inside = sorted(k for k, v in ins.items() if v and v in name.lower())
         return (inside or sorted(ins))[0]
 
+    def ingredient_name(self, name):
+        """Substance name -> RxNorm ingredient name, or None (the same lookup as ingredient())."""
+        body = self.get("rxclass/class/byDrugName.json?drugName=" + urllib.parse.quote(name.lower(), safe="") + "&relaSource=ATC")
+        items = ((body or {}).get("rxclassDrugInfoList") or {}).get("rxclassDrugInfo") or []
+        ins = {}
+        for it in items:
+            c = it.get("minConcept") or {}
+            if c.get("tty") == "IN" and re.fullmatch(r"\d+", str(c.get("rxcui", ""))) and c.get("name"):
+                ins[str(c["rxcui"])] = str(c["name"]).lower()
+        if not ins:
+            return None
+        inside = sorted(k for k, v in ins.items() if v in name.lower())
+        return ins[(inside or sorted(ins))[0]]
+
     def atc_codes(self, name):
         rxcui = self.ingredient(name)
         if not rxcui:
@@ -379,7 +447,8 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
 
     orange = read_orange_book(raw / "drug-orangebook-0001-of-0001.json.zip")
-    prod, units = read_ndc(raw / "ndctext" / "product.txt", orange)
+    rx = RxNav(raw / "rxnav_cache", fetch)
+    prod, units, listed_names = read_ndc(raw / "ndctext" / "product.txt", orange, rx)
     by_group = defaultdict(dict)  # key -> application -> unit
     for (key, app), u in units.items():
         by_group[key][app] = u
@@ -393,12 +462,12 @@ def main():
 
     # ----- state of every listed unit on every snapshot -----
     listed = {}  # snapshot -> (key, app) -> {"states": [...], "rows": [...]}
-    guard = {}  # snapshot -> group keys that have an unmatched Available pack under the same FDA generic name
+    guard = {}  # snapshot -> group keys with an Available pack elsewhere under the same FDA generic name (docstring)
     match = {}
     for s in snaps:
         per = defaultdict(lambda: {"states": [], "rows": []})
         names_of = defaultdict(set)
-        unmatched_available = set()
+        available = defaultdict(set)  # FDA generic name -> strengths of its Available packs (None: not matched)
         hit_rows = 0
         for r in snaps_rows[s]:
             st = pack_state(r)
@@ -409,17 +478,24 @@ def main():
                     per[p]["states"].append(st)
                     per[p]["rows"].append(r)
                     names_of[p[0]].add(r.get("Generic Name", ""))
+                    if st == "A":
+                        available[r.get("Generic Name", "")].add(p[0][1])
                     hit = True
             hit_rows += hit
             if not hit and st == "A":
-                unmatched_available.add(r.get("Generic Name", ""))
+                available[r.get("Generic Name", "")].add(None)
         listed[s] = dict(per)
-        guard[s] = {k for k, ns in names_of.items() if ns & unmatched_available}
+        guard[s] = {k for k, ns in names_of.items()
+                    if any(None in available.get(n, ()) or k[1] in available.get(n, ()) for n in ns)}
         match[s] = (hit_rows, len(snaps_rows[s]))
 
     def short(states):
         """The definition used in the tables: no Available pack, at least one Unavailable or To Be Discontinued."""
         return bool(states) and "A" not in states and (wide or "U" in states or "D" in states)
+
+    def strict_short(states):
+        """Strict tier: every listed pack Unavailable or To Be Discontinued (none Available, none Limited)."""
+        return bool(states) and all(x in "UD" for x in states)
 
     def probe_state(states):
         """The earlier probe's unit states, kept to compare its 'strict' and 'wide' numbers."""
@@ -440,7 +516,7 @@ def main():
         ss = sorted(days)
         run = [ss[0]]
         for s in ss[1:] + [None]:
-            if s is not None and idx[s] == idx[run[-1]] + 1:
+            if s is not None and idx[s] == idx[run[-1]] + 1 and days_between(run[-1], s) <= MAX_GAP:
                 run.append(s)
                 continue
             rows = [r for x in run for r in days[x]["rows"]]
@@ -461,7 +537,7 @@ def main():
     # ----- group states per snapshot (as it_blackouts.py) -----
     exposure = defaultdict(lambda: defaultdict(set))
     hit = defaultdict(lambda: defaultdict(set))
-    day_rows = []
+    day_rows, strict_days = [], []
     probe_hit = {"strict": set(), "tables": set(), "wide": set()}  # groups with a blackout, any number of units
     for s in snaps:
         listed_keys = defaultdict(list)
@@ -487,23 +563,28 @@ def main():
                 continue
             holders = len({apps[a]["hkey"] for a in members})
             hit[s[:4]][bucket(holders)].add(key)
-            day_rows.append({"snapshot": s, "key": key, "members": len(members), "holders": holders, "on_list": len(on),
-                             "permanent": sum(1 for a in on if all(x == "D" for x in states[a]))})
+            row = {"snapshot": s, "key": key, "members": len(members), "holders": holders, "on_list": len(on),
+                   "permanent": sum(1 for a in on if all(x == "D" for x in states[a]))}
+            day_rows.append(row)
+            if all(strict_short(states[a]) for a in members):
+                strict_days.append(row)
 
-    by_key = defaultdict(list)
-    for r in day_rows:
-        by_key[r["key"]].append(r)
-    runs = []
-    for key, rows in by_key.items():
-        rows.sort(key=lambda r: r["snapshot"])
-        run = [rows[0]]
-        for r in rows[1:]:
-            if idx[r["snapshot"]] == idx[run[-1]["snapshot"]] + 1:
-                run.append(r)
-            else:
-                runs.append(run)
-                run = [r]
-        runs.append(run)
+    def runs_of(rows_in):
+        by_key = defaultdict(list)
+        for r in rows_in:
+            by_key[r["key"]].append(r)
+        out_runs = []
+        for key, rows in by_key.items():
+            rows.sort(key=lambda r: r["snapshot"])
+            run = [rows[0]]
+            for r in rows[1:]:
+                if idx[r["snapshot"]] == idx[run[-1]["snapshot"]] + 1 and days_between(run[-1]["snapshot"], r["snapshot"]) <= MAX_GAP:
+                    run.append(r)
+                else:
+                    out_runs.append(run)
+                    run = [r]
+            out_runs.append(run)
+        return out_runs
 
     # ----- which units and groups go in the tables -----
     # Units marketed at some point of the period, plus any unit that FDA listed as short.
@@ -511,15 +592,23 @@ def main():
     keep_groups = {ua[0] for ua in keep}
 
     # ----- ATC from RxNav -----
-    rx = RxNav(raw / "rxnav_cache", fetch)
-    singles = sorted({key[0] for key in keep_groups if " + " not in key[0]})
+    # ATC lookups also try the names as listed (a salt often resolves where the bare ingredient does not).
+    singles = sorted({n for key in keep_groups if " + " not in key[0] for n in listed_names.get(key, ())} |
+                     {key[0] for key in keep_groups if " + " not in key[0]})
     atc_of, t0 = {}, time.time()
     with ThreadPoolExecutor(RXNAV_THREADS) as pool:
         for i, (name, found) in enumerate(zip(singles, pool.map(rx.atc_codes, singles))):
             atc_of[name] = found
             if rx.calls and i % 250 == 0:
                 print(f"  RxNav: {i}/{len(singles)} substances, {rx.calls} requests, {time.time() - t0:.0f}s", flush=True)
-    group_atc = {key: pick_atc(atc_of.get(key[0], []), key[3]) for key in keep_groups}
+
+    def codes_for(key):
+        for name in [key[0]] + sorted(listed_names.get(key, ())):
+            if atc_of.get(name):
+                return atc_of[name]
+        return []
+
+    group_atc = {key: pick_atc(codes_for(key), key[3]) for key in keep_groups}
 
     def reference(key):
         return " ".join(x for x in (key[0], key[1], key[2], key[3]) if x)
@@ -558,22 +647,30 @@ def main():
           sorted([uid(ua), codes[ua[0]], first_snap if units[ua]["start"] == "1900-01-01" else units[ua]["start"],
                   last_snap if units[ua]["end"] == "9999-12-31" else units[ua]["end"], "ndc_directory"] for ua in keep))
 
-    episodes = []
-    for run in runs:
-        first, last = run[0], run[-1]
-        key = first["key"]
-        nxt = snaps[idx[last["snapshot"]] + 1] if idx[last["snapshot"]] + 1 < len(snaps) else ""
-        episodes.append({
-            "group": codes[key], "substance": key[0], "atc": group_atc.get(key, ""), "reference": reference(key),
-            "members": max(r["members"] for r in run), "holders": max(r["holders"] for r in run),
-            "first_snapshot": first["snapshot"], "last_snapshot": last["snapshot"], "ended_by": nxt,
-            "snapshots": len(run), "days": days_between(first["snapshot"], last["snapshot"]) + 1,
-            "rows_flag_si": 0, "rows_flag_no": 0, "approx_list": 0,  # FDA has no "equivalent exists" flag
-            "composition": ("all_permanent" if first["permanent"] == first["on_list"]
-                            else "some_permanent" if first["permanent"] else "all_temporary"),
-        })
-    episodes.sort(key=lambda r: (-r["days"], r["group"], r["first_snapshot"]))
-    write("blackouts.csv", list(episodes[0]), [list(r.values()) for r in episodes])
+    def episodes_of(runs):
+        eps = []
+        for run in runs:
+            first, last = run[0], run[-1]
+            key = first["key"]
+            nxt = snaps[idx[last["snapshot"]] + 1] if idx[last["snapshot"]] + 1 < len(snaps) else ""
+            eps.append({
+                "group": codes[key], "substance": key[0], "atc": group_atc.get(key, ""), "reference": reference(key),
+                "members": max(r["members"] for r in run), "holders": max(r["holders"] for r in run),
+                "first_snapshot": first["snapshot"], "last_snapshot": last["snapshot"], "ended_by": nxt,
+                "snapshots": len(run), "days": days_between(first["snapshot"], last["snapshot"]) + 1,
+                "rows_flag_si": 0, "rows_flag_no": 0, "approx_list": 0,  # FDA has no "equivalent exists" flag
+                "composition": ("all_permanent" if all(r["permanent"] == r["on_list"] for r in run)
+                                else "some_permanent" if any(r["permanent"] for r in run) else "all_temporary"),
+            })
+        eps.sort(key=lambda r: (-r["days"], r["group"], r["first_snapshot"]))
+        return eps
+
+    episodes = episodes_of(runs_of(day_rows))
+    strict_eps = episodes_of(runs_of(strict_days))
+    header = ["group", "substance", "atc", "reference", "members", "holders", "first_snapshot", "last_snapshot", "ended_by",
+              "snapshots", "days", "rows_flag_si", "rows_flag_no", "approx_list", "composition"]
+    write("blackouts.csv", header, [[r[k] for k in header] for r in episodes])
+    write("blackouts_strict.csv", header, [[r[k] for k in header] for r in strict_eps])
 
     # ----- summary -----
     size = sum(p.stat().st_size for p in out.glob("*.csv"))
@@ -587,7 +684,11 @@ def main():
           f"output {size / 1e6:.1f} MB")
     print(f"RxNav: {len(singles)} substances, {sum(1 for v in atc_of.values() if v)} with an ATC code, "
           f"{rx.calls} requests now, {rx.failed} failed")
+    rl = [r for r in strict_eps if r["composition"] != "all_permanent"]
+    print(f"strict: blackout episodes {len(strict_eps)} ({len(rl)} excluding market exits) in {len({r['group'] for r in rl})} groups; "
+          f"2+ holders {sum(1 for r in rl if r['holders'] >= 2)}; >=90 days {sum(1 for r in rl if r['days'] >= 90)}")
     real = [r for r in episodes if r["composition"] != "all_permanent"]
+    print(f"2+ holders: {sum(1 for r in real if r['holders'] >= 2)} episodes in {len({r['group'] for r in real if r['holders'] >= 2})} groups")
     print(f"blackout episodes {len(episodes)} ({len(real)} excluding market exits) in {len({r['group'] for r in real})} groups; "
           f">=30 days: {sum(1 for r in real if r['days'] >= 30)}, >=90 days: {sum(1 for r in real if r['days'] >= 90)}; "
           f"composition {dict(Counter(r['composition'] for r in episodes))}")

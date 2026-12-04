@@ -11,7 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 US = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "us"
 IT = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "data" / "it"
-FILES = ["snapshots.csv", "packs.csv", "shortages.csv", "groups.csv", "memberships.csv", "blackouts.csv"]
+FILES = ["snapshots.csv", "packs.csv", "shortages.csv", "groups.csv", "memberships.csv", "blackouts.csv", "blackouts_strict.csv"]
+MAX_GAP = 35
 
 
 def read(folder, name):
@@ -31,7 +32,7 @@ def is_date(s):
 
 
 def test_same_files_and_columns_as_italy():
-    assert sorted(p.name for p in US.glob("*.csv")) == sorted(FILES), "data/us must hold exactly the six tables"
+    assert sorted(p.name for p in US.glob("*.csv")) == sorted(FILES), "data/us must hold exactly the seven tables"
     for name in FILES:
         assert read(US, name)[0] == read(IT, name)[0], f"{name}: columns differ from Italy"
         assert read(US, name)[1], f"{name} is empty"
@@ -100,8 +101,47 @@ def test_blackouts():
         assert 2 <= int(r["members"]) <= members[r["group"]], "a blackout needs a multi-source group"
         assert 1 <= int(r["holders"]) <= int(r["members"])
     real = [r["reference"] for r in rows if r["composition"] != "all_permanent"]
-    assert any(x.startswith("PROPRANOLOL HYDROCHLORIDE 1 mg/mL INJ SOLUTION") for x in real), "propranolol injection"
-    assert any(x.startswith("DOPAMINE HYDROCHLORIDE 40 mg/mL INJ SOLUTION") for x in real), "dopamine 40 mg/mL"
+    assert any(x.startswith("PROPRANOLOL 1 mg/mL INJ SOLUTION") for x in real), "propranolol injection"
+    assert any(x.startswith("DOPAMINE 40 mg/mL INJ SOLUTION") for x in real), "dopamine 40 mg/mL"
+
+
+def test_ingredient_grouping():
+    """Review A4: salts and hydrates of one ingredient, and SOLUTION given parenterally, fall in one group."""
+    sys.path.insert(0, str(ROOT / "pipeline"))
+    saved = sys.argv
+    sys.argv = ["x"]  # us_tables reads its flags from sys.argv at import
+    try:
+        import us_tables as U
+    finally:
+        sys.argv = saved
+    for name, want in [("CLINDAMYCIN PHOSPHATE", "CLINDAMYCIN"), ("EPINEPHRINE BITARTRATE", "EPINEPHRINE"),
+                       ("DEXTROSE, UNSPECIFIED FORM", "DEXTROSE"), ("HEPARIN SODIUM", "HEPARIN"),
+                       ("SODIUM CHLORIDE", "SODIUM CHLORIDE"), ("POTASSIUM CHLORIDE", "POTASSIUM CHLORIDE"),
+                       ("TESTOSTERONE CYPIONATE", "TESTOSTERONE CYPIONATE")]:
+        assert U.strip_salt(name) == want, (name, U.strip_salt(name))
+    assert U.ingredient_key("DEXTROSE MONOHYDRATE", None) == "DEXTROSE"
+    refs = [r["reference"] for r in read(US, "groups.csv")[1]]
+    assert not any(r.startswith(("DEXTROSE MONOHYDRATE ", "CLINDAMYCIN PHOSPHATE ")) for r in refs), "salt names left in groups"
+    assert not any(r.endswith("/mL SOLUTION PARENTERAL") for r in refs), "parenteral SOLUTION not folded into INJ SOLUTION"
+
+
+def test_no_episode_spans_an_archive_gap():
+    """Review A6: consecutive snapshots more than MAX_GAP days apart never join one episode."""
+    snaps = [r["snapshot"] for r in read(US, "snapshots.csv")[1]]
+    for name in ("blackouts.csv", "blackouts_strict.csv", "shortages.csv"):
+        for r in read(US, name)[1]:
+            run = [s for s in snaps if r["first_snapshot"] <= s <= r["last_snapshot"]]
+            gaps = [(date.fromisoformat(b) - date.fromisoformat(a)).days for a, b in zip(run, run[1:])]
+            assert max(gaps, default=0) <= MAX_GAP, (name, r)
+
+
+def test_strict_tier_inside_listed_tier():
+    """Every strict-tier day is a listed-tier day."""
+    listed = {}
+    for r in read(US, "blackouts.csv")[1]:
+        listed.setdefault(r["group"], []).append((r["first_snapshot"], r["last_snapshot"]))
+    for r in read(US, "blackouts_strict.csv")[1]:
+        assert any(a <= r["first_snapshot"] and r["last_snapshot"] <= z for a, z in listed.get(r["group"], [])), r
 
 
 def test_blackouts_follow_from_shortages():
