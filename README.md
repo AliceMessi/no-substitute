@@ -11,7 +11,7 @@
 
 The same Cypher, run on the US FDA list, finds **26 group blackouts**, 20 of them in groups held by two or more companies. In both countries, groups with many interchangeable packs (and so many holders) almost never go dark.
 
-**[Try it in your browser](https://no-substitute-hoken-tech.infocryptorepublic.workers.dev)**: no install and no server. Relate runs as WebAssembly in a web worker and keeps the graph in your browser's private storage (OPFS).
+**[Watch the 2-minute demo](https://youtu.be/oYES7fAQVNM)** · **[Try it in your browser](https://no-substitute-hoken-tech.infocryptorepublic.workers.dev)**: no install and no server. Relate runs as WebAssembly in a web worker and keeps the graph in your browser's private storage (OPFS).
 
 ![Check a medicine: the whole heparin calcium group is on the shortage list while the list says an equivalent exists](docs/img/check.png)
 
