@@ -53,19 +53,21 @@ export function loadSeed(exec, seed, onProgress = () => {}) {
     t.groups.filter((r) => r.atc.trim()).map((r) => ({ group: r.group, atc: r.atc.trim().toUpperCase() })), "group atc");
   run(`UNWIND $rows AS r
        MATCH (p:Pack {country: $c, aic: r.aic}), (g:Group {country: $c, code: r.group})
-       MERGE (p)-[m:MEMBER_OF]->(g) SET m.from = date(r.from), m.to = date(r.to)`, t.memberships, "memberships");
+       CREATE (p)-[:MEMBER_OF {from: date(r.from), to: date(r.to), source: r.source}]->(g)`, t.memberships, "memberships");
   run(`UNWIND $rows AS r
        MATCH (p:Pack {country: $c, aic: r.aic})
        CREATE (p)-[:HAD_SHORTAGE]->(:Shortage {first: date(r.first_snapshot), last: date(r.last_snapshot),
          snapshots: toInteger(r.snapshots), declaredStart: CASE r.declared_start WHEN '' THEN null ELSE date(r.declared_start) END,
          reason: r.reason, flag: r.equivalent_flag, importAdvice: r.import_advice = '1'})`, t.shortages, "shortages");
-  run(`UNWIND $rows AS r
+  for (const [rel, label, table] of [["HAD_BLACKOUT", "Blackout", "blackouts"], ["HAD_STRICT_BLACKOUT", "StrictBlackout", "blackouts_strict"]]) {
+    run(`UNWIND $rows AS r
        MATCH (g:Group {country: $c, code: r.group})
-       CREATE (g)-[:HAD_BLACKOUT]->(:Blackout {first: date(r.first_snapshot), last: date(r.last_snapshot),
+       CREATE (g)-[:${rel}]->(:${label} {first: date(r.first_snapshot), last: date(r.last_snapshot),
          endedBy: CASE r.ended_by WHEN '' THEN null ELSE date(r.ended_by) END, days: toInteger(r.days),
          snapshots: toInteger(r.snapshots), composition: r.composition, members: toInteger(r.members),
          holders: toInteger(r.holders), flagSi: toInteger(r.rows_flag_si), flagNo: toInteger(r.rows_flag_no),
-         approxList: r.approx_list = '1'})`, t.blackouts, "blackouts");
+         approxList: r.approx_list = '1'})`, t[table], table);
+  }
   run("UNWIND $rows AS r CREATE (:Snapshot {country: $c, date: date(r.snapshot)})", t.snapshots, "snapshots");
 }
 

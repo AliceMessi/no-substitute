@@ -9,7 +9,7 @@ import json
 import sys
 from pathlib import Path
 
-FILES = ["packs", "groups", "memberships", "shortages", "blackouts", "snapshots"]
+FILES = ["packs", "groups", "memberships", "shortages", "blackouts", "blackouts_strict", "snapshots"]
 DROP = {"shortages": {"advice"}}  # long free text: kept in the CLI store, trimmed for the browser
 
 

@@ -6,10 +6,15 @@ Usage: python -I pipeline/load_relate.py <tables_dir> <store.rl> <COUNTRY> [<tab
 Graph (every Pack, Group, Shortage owner and Snapshot carries country = "IT" or "US"):
   (:Pack {aic, name, form, class, country})-[:HELD_BY]->(:Holder {name})
   (:Pack)-[:IN_ATC]->(:ATC {code, level})-[:PARENT]->(:ATC)
-  (:Pack)-[:MEMBER_OF {from, to}]->(:Group {code, reference, country})
+  (:Pack)-[:MEMBER_OF {from, to, source}]->(:Group {code, reference, country})
+      one relationship per interval in which the pack is in the group (valid on D when from <= D <= to);
+      source "transparency_backfill" = before the first list we have, read from that first list
   (:Group)-[:OF_SUBSTANCE]->(:Substance {name}), (:Group)-[:IN_ATC]->(:ATC)
   (:Pack)-[:HAD_SHORTAGE]->(:Shortage {first, last, snapshots, declaredStart, reason, flag, importAdvice, advice})
   (:Group)-[:HAD_BLACKOUT]->(:Blackout {first, last, endedBy, days, snapshots, composition, flagSi, flagNo})
+      every interchangeable pack on the shortage list (listed tier)
+  (:Group)-[:HAD_STRICT_BLACKOUT]->(:StrictBlackout {same properties})
+      strict tier: and none of them only rationed / limited (blackouts_strict.csv)
   (:Snapshot {date, country})  -- publication dates, to read "consecutive"
 """
 import csv
@@ -102,7 +107,7 @@ def main():
             [{"group": r["group"], "atc": r["atc"].strip().upper()} for r in groups if r["atc"].strip()], "group atc", country)
         run(db, """UNWIND $rows AS r
                    MATCH (p:Pack {country: $c, aic: r.aic}), (g:Group {country: $c, code: r.group})
-                   MERGE (p)-[m:MEMBER_OF]->(g) SET m.from = date(r.from), m.to = date(r.to)""",
+                   CREATE (p)-[:MEMBER_OF {from: date(r.from), to: date(r.to), source: r.source}]->(g)""",
             read("memberships.csv"), "memberships", country)
 
         run(db, """UNWIND $rows AS r
@@ -112,14 +117,16 @@ def main():
                      reason: r.reason, flag: r.equivalent_flag, importAdvice: r.import_advice = '1', advice: r.advice})""",
             read("shortages.csv"), "shortages", country)
 
-        run(db, """UNWIND $rows AS r
-                   MATCH (g:Group {country: $c, code: r.group})
-                   CREATE (g)-[:HAD_BLACKOUT]->(:Blackout {first: date(r.first_snapshot), last: date(r.last_snapshot),
+        for rel, label, name in (("HAD_BLACKOUT", "Blackout", "blackouts.csv"),
+                                 ("HAD_STRICT_BLACKOUT", "StrictBlackout", "blackouts_strict.csv")):
+            run(db, f"""UNWIND $rows AS r
+                   MATCH (g:Group {{country: $c, code: r.group}})
+                   CREATE (g)-[:{rel}]->(:{label} {{first: date(r.first_snapshot), last: date(r.last_snapshot),
                      endedBy: CASE r.ended_by WHEN '' THEN null ELSE date(r.ended_by) END, days: toInteger(r.days),
                      snapshots: toInteger(r.snapshots), composition: r.composition, members: toInteger(r.members),
                      holders: toInteger(r.holders), flagSi: toInteger(r.rows_flag_si), flagNo: toInteger(r.rows_flag_no),
-                     approxList: r.approx_list = '1'})""",
-            read("blackouts.csv"), "blackouts", country)
+                     approxList: r.approx_list = '1'}})""",
+                read(name), name[:-4], country)
         run(db, "UNWIND $rows AS r CREATE (:Snapshot {country: $c, date: date(r.snapshot)})", read("snapshots.csv"), "snapshots", country)
 
     for row in db.execute("MATCH (n) RETURN labels(n)[0] AS label, count(*) AS n ORDER BY label"):
