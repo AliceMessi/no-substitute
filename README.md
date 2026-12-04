@@ -37,7 +37,7 @@ The same check helps a **prescriber** deciding whether to rewrite a prescription
 2. **Open "Blackout atlas"** for all 109 episodes, with the strict-tier stretch inside each.
 3. **Open "Group size and suppliers".** Italy and the US side by side, from the same query, and the packs × holders table.
 4. **Open "Cypher" and run anything read-only.** Switch to the United States and the presets follow.
-5. **Optional, the agent path:** `relate serve -d data/shortages.rl --mcp stdio --read-only` (in `.mcp.json`; the CLI is Relate 1.3.0). Ask Claude Code *"On 2023-06-06, was any pack interchangeable with heparin calcium AIC 024939148 off Italy's shortage list?"*.
+5. **Optional, the agent path:** the single-file store `data/shortages.rl` is in the repo, so after cloning run `relate serve -d data/shortages.rl --mcp stdio --read-only` (in `.mcp.json`; the CLI is Relate 1.3.0). Ask Claude Code *"On 2023-06-06, was any pack interchangeable with heparin calcium AIC 024939148 off Italy's shortage list?"*.
 
 ## What we measured
 
