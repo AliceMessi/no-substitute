@@ -17,9 +17,17 @@ window opens, so the forecast cannot be edited after the fact.
 
 Score reads the AIFA lists saved in <live_dir> (elenco_YYYYMMDD.csv, the dated
 copies of AIFA's live list) with dates in [from, to] and reports hits.
+
+The forecast of 2026-11-28 was frozen under the first rule for "short": every
+row on the list, including shortages announced for a later start date. The
+pipeline now counts a row only once its shortage has started
+(pipeline/it_rules.py). Score reports the registered rule first (that is the
+pre-registered result) and the current rule second, for comparison. The frozen
+file is never rewritten.
 """
 import bisect
 import csv
+import datetime as dt
 import hashlib
 import io
 import json
@@ -75,32 +83,46 @@ def freeze(work, out):
     print("sha256", hashlib.sha256(data).hexdigest())
 
 
-def read_live(path):
+def read_live(path, list_date=None):
+    """AICs on a saved AIFA list. With list_date, only shortages started on or before it (current rule)."""
     text = Path(path).read_bytes().decode("cp1252", errors="replace")
     rows = list(csv.reader(io.StringIO(text), delimiter=";"))
     hi = next(i for i, r in enumerate(rows) if any(c.strip().lower() == "codice aic" for c in r))
-    ai = [c.strip().lower() for c in rows[hi]].index("codice aic")
-    return {re.sub(r"\D", "", r[ai]).zfill(9)[-9:] for r in rows[hi + 1:] if len(r) > ai and r[ai].strip()}
+    head = [c.strip().lower() for c in rows[hi]]
+    ai, si = head.index("codice aic"), head.index("data inizio")
+    out = set()
+    for r in rows[hi + 1:]:
+        if len(r) <= ai or not r[ai].strip():
+            continue
+        if list_date and len(r) > si:
+            m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", r[si])
+            if m and dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1))).isoformat() > list_date:
+                continue
+        out.add(re.sub(r"\D", "", r[ai]).zfill(9)[-9:])
+    return out
 
 
 def score(forecast, live_dir, start, end):
     doc = json.loads(Path(forecast).read_text(encoding="utf-8"))
-    lists = {}
+    paths = {}
     for p in sorted(Path(live_dir).glob("elenco_*.csv")):
-        d = re.search(r"(\d{4})(\d{2})(\d{2})", p.name).groups()
-        iso = "-".join(d)
+        iso = "-".join(re.search(r"(\d{4})(\d{2})(\d{2})", p.name).groups())
         if start <= iso <= end:
-            lists[iso] = read_live(p)
-    if not lists:
+            paths[iso] = p
+    if not paths:
         raise SystemExit("no AIFA lists in the window yet")
-    dark = lambda g: [d for d, s in lists.items() if set(g["packs"]) <= s]
-    persist = sum(1 for g in doc["persist"] if len(dark(g)) == len(lists))
-    new_hits = [g["group"] for g in doc["new"] if dark(g)]
-    base_hits = [g["group"] for g in doc["baseline_new"] if dark(g)]
-    print(f"lists in window: {sorted(lists)}")
-    print(f"persist: {persist}/{len(doc['persist'])} still dark on every list")
-    print(f"new (graph rule): {len(new_hits)}/{len(doc['new'])} went fully dark: {new_hits}")
-    print(f"new (baseline: fewest holders): {len(base_hits)}/{len(doc['baseline_new'])}: {base_hits}")
+    print(f"lists in window: {sorted(paths)}")
+    for label, current in (("registered rule (every row on the list)", False),
+                           ("current rule (started shortages only)", True)):
+        lists = {d: read_live(p, d if current else None) for d, p in paths.items()}
+        dark = lambda g: [d for d, s in lists.items() if set(g["packs"]) <= s]
+        persist = sum(1 for g in doc["persist"] if len(dark(g)) == len(lists))
+        new_hits = [g["group"] for g in doc["new"] if dark(g)]
+        base_hits = [g["group"] for g in doc["baseline_new"] if dark(g)]
+        print(f"{label}:")
+        print(f"  persist: {persist}/{len(doc['persist'])} still dark on every list")
+        print(f"  new (graph rule): {len(new_hits)}/{len(doc['new'])} went fully dark: {new_hits}")
+        print(f"  new (baseline: fewest holders): {len(base_hits)}/{len(doc['baseline_new'])}: {base_hits}")
 
 
 if __name__ == "__main__":

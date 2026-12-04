@@ -4,24 +4,32 @@ groups will black out (every interchangeable pack short at once) during the year
 Usage: python -I eval/holdout.py work/ data/it/ eval/holdout_it.json
 
 For every group-year we take the transparency list in force on the first
-snapshot of the year and compute, from data before that day only:
+snapshot of the year and compute, from the state on that day only:
   packs        number of interchangeable packs in the group
   holders      number of distinct companies holding them
   short_frac   share of those packs already on the shortage list that day
+               (started shortages only, as in the pipeline: pipeline/it_rules.py)
 Target: a blackout episode (not a market exit) overlapping the year.
 
-Three scoring rules, fixed before looking at the test years (no fitting):
+Three fixed scoring rules; no parameter is fitted on any year:
   size     fewer packs = riskier                      (baseline: "small groups are fragile")
   holders  fewer holders = riskier                    (supplier concentration)
   graph    short_frac first, then fewer holders       (graph state at a date)
-Metrics: ROC AUC and precision among the 25 highest-risk groups, per year.
-Years 2021-2023 are reported as "development", 2024-2025 as "hold-out".
+Metrics: ROC AUC and precision among the 25 highest-risk groups, per year, on
+all groups and on "new only" groups (not already in blackout on day one: the
+honest prediction task, and the main result).
+Years 2022-2023 are reported as "development", 2024-2025 as "hold-out". 2021 is
+skipped: its first snapshot predates the first equivalence list we have.
 """
 import bisect
 import csv
 import json
 import sys
 from collections import defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))
+from it_rules import started  # noqa: E402
 
 TOP_K = 25
 
@@ -55,7 +63,10 @@ def main():
     work, tables, out = sys.argv[1], sys.argv[2], sys.argv[3]
     snaps = defaultdict(set)
     for r in csv.DictReader(open(f"{work}/it_snapshots.csv", encoding="utf-8")):
-        snaps[r["snapshot"]].add(r["aic"])
+        if started(r):
+            snaps[r["snapshot"]].add(r["aic"])
+        else:
+            snaps[r["snapshot"]]  # the snapshot exists even if every row on it is a future shortage
     snap_dates = sorted(snaps)
     lists = defaultdict(lambda: defaultdict(list))
     for r in csv.DictReader(open(f"{work}/it_groups.csv", encoding="utf-8")):

@@ -1,29 +1,29 @@
 {
-  "method": "Hold-out test: can the graph state on 1 January predict which equivalence\ngroups will black out (every interchangeable pack short at once) during the year?\n\nUsage: python -I eval/holdout.py work/ data/it/ eval/holdout_it.json\n\nFor every group-year we take the transparency list in force on the first\nsnapshot of the year and compute, from data before that day only:\n  packs        number of interchangeable packs in the group\n  holders      number of distinct companies holding them\n  short_frac   share of those packs already on the shortage list that day\nTarget: a blackout episode (not a market exit) overlapping the year.\n\nThree scoring rules, fixed before looking at the test years (no fitting):\n  size     fewer packs = riskier                      (baseline: \"small groups are fragile\")\n  holders  fewer holders = riskier                    (supplier concentration)\n  graph    short_frac first, then fewer holders       (graph state at a date)\nMetrics: ROC AUC and precision among the 25 highest-risk groups, per year.\nYears 2021-2023 are reported as \"development\", 2024-2025 as \"hold-out\".",
+  "method": "Hold-out test: can the graph state on 1 January predict which equivalence\ngroups will black out (every interchangeable pack short at once) during the year?\n\nUsage: python -I eval/holdout.py work/ data/it/ eval/holdout_it.json\n\nFor every group-year we take the transparency list in force on the first\nsnapshot of the year and compute, from the state on that day only:\n  packs        number of interchangeable packs in the group\n  holders      number of distinct companies holding them\n  short_frac   share of those packs already on the shortage list that day\n               (started shortages only, as in the pipeline: pipeline/it_rules.py)\nTarget: a blackout episode (not a market exit) overlapping the year.\n\nThree fixed scoring rules; no parameter is fitted on any year:\n  size     fewer packs = riskier                      (baseline: \"small groups are fragile\")\n  holders  fewer holders = riskier                    (supplier concentration)\n  graph    short_frac first, then fewer holders       (graph state at a date)\nMetrics: ROC AUC and precision among the 25 highest-risk groups, per year, on\nall groups and on \"new only\" groups (not already in blackout on day one: the\nhonest prediction task, and the main result).\nYears 2022-2023 are reported as \"development\", 2024-2025 as \"hold-out\". 2021 is\nskipped: its first snapshot predates the first equivalence list we have.",
   "years": {
     "2022": {
       "first_snapshot": "2022-01-04",
       "list": "2021-10-19",
       "groups": 729,
-      "positives": 8,
-      "new_positives": 7,
+      "positives": 6,
+      "new_positives": 5,
       "size": {
-        "auc": 0.734,
+        "auc": 0.743,
         "precision@25": 0.0,
         "auc_new_only": 0.706,
         "precision@25_new_only": 0.0
       },
       "holders": {
-        "auc": 0.717,
+        "auc": 0.728,
         "precision@25": 0.0,
-        "auc_new_only": 0.688,
+        "auc_new_only": 0.689,
         "precision@25_new_only": 0.0
       },
       "graph": {
-        "auc": 0.91,
-        "precision@25": 0.2,
-        "auc_new_only": 0.898,
-        "precision@25_new_only": 0.16
+        "auc": 0.911,
+        "precision@25": 0.16,
+        "auc_new_only": 0.893,
+        "precision@25_new_only": 0.12
       },
       "split": "development"
     },
@@ -31,24 +31,24 @@
       "first_snapshot": "2023-01-03",
       "list": "2022-08-03",
       "groups": 853,
-      "positives": 31,
-      "new_positives": 27,
+      "positives": 26,
+      "new_positives": 24,
       "size": {
-        "auc": 0.772,
+        "auc": 0.781,
         "precision@25": 0.04,
-        "auc_new_only": 0.771,
+        "auc_new_only": 0.775,
         "precision@25_new_only": 0.04
       },
       "holders": {
-        "auc": 0.757,
+        "auc": 0.767,
         "precision@25": 0.04,
-        "auc_new_only": 0.757,
+        "auc_new_only": 0.762,
         "precision@25_new_only": 0.04
       },
       "graph": {
-        "auc": 0.818,
-        "precision@25": 0.36,
-        "auc_new_only": 0.791,
+        "auc": 0.789,
+        "precision@25": 0.28,
+        "auc_new_only": 0.771,
         "precision@25_new_only": 0.2
       },
       "split": "development"
@@ -57,25 +57,25 @@
       "first_snapshot": "2024-01-02",
       "list": "2024-01-02",
       "groups": 940,
-      "positives": 28,
-      "new_positives": 16,
+      "positives": 25,
+      "new_positives": 14,
       "size": {
-        "auc": 0.791,
-        "precision@25": 0.04,
-        "auc_new_only": 0.803,
-        "precision@25_new_only": 0.04
+        "auc": 0.793,
+        "precision@25": 0.0,
+        "auc_new_only": 0.817,
+        "precision@25_new_only": 0.0
       },
       "holders": {
-        "auc": 0.786,
-        "precision@25": 0.04,
-        "auc_new_only": 0.802,
-        "precision@25_new_only": 0.04
+        "auc": 0.783,
+        "precision@25": 0.0,
+        "auc_new_only": 0.807,
+        "precision@25_new_only": 0.0
       },
       "graph": {
-        "auc": 0.908,
-        "precision@25": 0.64,
-        "auc_new_only": 0.839,
-        "precision@25_new_only": 0.16
+        "auc": 0.912,
+        "precision@25": 0.56,
+        "auc_new_only": 0.843,
+        "precision@25_new_only": 0.12
       },
       "split": "hold-out"
     },
@@ -83,25 +83,25 @@
       "first_snapshot": "2025-01-03",
       "list": "2025-01-02",
       "groups": 972,
-      "positives": 30,
-      "new_positives": 18,
+      "positives": 27,
+      "new_positives": 17,
       "size": {
         "auc": 0.783,
         "precision@25": 0.08,
-        "auc_new_only": 0.717,
-        "precision@25_new_only": 0.04
+        "auc_new_only": 0.72,
+        "precision@25_new_only": 0.08
       },
       "holders": {
-        "auc": 0.772,
+        "auc": 0.773,
         "precision@25": 0.08,
-        "auc_new_only": 0.707,
-        "precision@25_new_only": 0.04
+        "auc_new_only": 0.711,
+        "precision@25_new_only": 0.08
       },
       "graph": {
-        "auc": 0.847,
-        "precision@25": 0.6,
-        "auc_new_only": 0.745,
-        "precision@25_new_only": 0.16
+        "auc": 0.817,
+        "precision@25": 0.48,
+        "auc_new_only": 0.709,
+        "precision@25_new_only": 0.12
       },
       "split": "hold-out"
     }
