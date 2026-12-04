@@ -119,6 +119,9 @@ It lists:
 
 ## How it uses Relate
 
+**Mode: single file**, `data/shortages.rl` (in the repo, Relate 1.3.0). **Why:** one portable file holds the whole graph for Italy and the US. The Python pipeline builds it with `relate-db`, the tests read it to recompute every README number, and `relate serve -d data/shortages.rl --mcp stdio --read-only` gives an agent the same graph right after `git clone`, with nothing to rebuild. The browser app runs the same engine in WebAssembly and keeps its copy in the browser's private storage (OPFS); in a private window it falls back to memory.
+
+
 | Relate feature | What it does here | Where |
 |---|---|---|
 | **WebAssembly + OPFS** | The whole app; the graph is stored once in the browser's private file system and reopened instantly on later visits | `web/src/worker.js` |
