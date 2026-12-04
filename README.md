@@ -15,6 +15,22 @@ The same Cypher, run on the US FDA list, finds **26 group blackouts**, 20 of the
 
 ![Check a medicine: the whole heparin calcium group is on the shortage list while the list says an equivalent exists](docs/img/check.png)
 
+## Who it is for
+
+**A hospital pharmacist on 6 June 2023.** A ward asks for heparin calcium. The AIFA row for Ecasolv says it is short, with *"Equivalente: Sì"*: an equivalent exists. Today the pharmacist checks the other packs one by one, on a list of thousands of rows that does not say which packs are interchangeable. No Substitute answers in one look: every pack of the group was on the list that day, and had been since March 2022 (the group stayed dark for 834 days, until June 2024). The pharmacist can stop looking for an identical pack and call the prescriber about the alternatives.
+
+The same check helps a **prescriber** deciding whether to rewrite a prescription, and a **carer** whose relative takes carbamazepine MR, which was dark on 1 Dec 2026. Anti-epileptics are not switched without the neurologist, so the app is for knowing the situation, not for choosing ([what the app never says](docs/SAFETY.md)).
+
+## For judges: where each criterion is answered
+
+| Criterion (weight) | Where to look |
+|---|---|
+| Relate and connected context (30) | [How it uses Relate](#how-it-uses-relate): WASM + OPFS app, dated membership intervals, `EXISTS` subqueries, ATC traversal, CLI and MCP; `queries/*.cypher` shared by the browser, tests and CLI |
+| Functionality (25) | The [live app](https://no-substitute-hoken-tech.infocryptorepublic.workers.dev), with Italy and the US. Tests: 53 README numbers recomputed from the store, 1,508 app-vs-graph checks with 0 disagreements, WASM == CLI parity |
+| Usefulness (20) | [Who it is for](#who-it-is-for) and the measured finding: 109 blackouts, 97.4% "Equivalente: Sì" |
+| Documentation (15) | This README, [docs/DATA.md](docs/DATA.md), [docs/SAFETY.md](docs/SAFETY.md), [Definitions and limits](#definitions-and-limits) |
+| Creativity (10) | Reading a shortage list as a time series of a graph; a hold-out and a forecast frozen before the deadline |
+
 ## For judges: 60 seconds
 
 1. **Open the [heparin calcium case on 6 Jun 2023](https://no-substitute-hoken-tech.infocryptorepublic.workers.dev/#c=IT&tab=check&aic=024939148&date=2023-06-06).** The first visit loads the Italian graph in about 8 s; later visits are instant. All three packs of group 77B are on the list, none of them only rationed, and the row for Ecasolv still says *"Equivalente: Sì"*. Below: the four rungs of alternatives and the timeline of every pack in the group. Move the date slider.
