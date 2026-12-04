@@ -8,7 +8,7 @@
       "unknown": 30,
       "correct_on_blackouts": 0,
       "blackout_questions": 15,
-      "cost_usd": 0.0645
+      "cost_usd": 0.0821
     },
     "B_official_row": {
       "correct": 0,
@@ -16,7 +16,7 @@
       "unknown": 30,
       "correct_on_blackouts": 0,
       "blackout_questions": 15,
-      "cost_usd": 0.0645
+      "cost_usd": 0.0799
     },
     "C_graph_mcp": {
       "correct": 30,
@@ -24,7 +24,7 @@
       "unknown": 0,
       "correct_on_blackouts": 15,
       "blackout_questions": 15,
-      "cost_usd": 0.1437
+      "cost_usd": 0.1759
     }
   }
 }
