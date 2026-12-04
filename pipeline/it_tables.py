@@ -10,9 +10,11 @@ as of the list date only.
 Writes:
   packs.csv         aic, name, holder, substance, atc, form, class
   shortages.csv     one row per pack shortage episode (consecutive snapshots on the list)
-  memberships.csv   aic, group, from, to, source (transparency lists over time, or class list)
+  memberships.csv   aic, group, from, to, source: one row per interval in which the pack is in the group
+                    on the list in force (see membership_intervals); class-list rows are known on one date only
   groups.csv        group, substance, atc, reference
-  blackouts.csv     group blackout episodes (from it_episodes.csv)
+  blackouts.csv     group blackout episodes, listed tier (from it_episodes.csv)
+  blackouts_strict.csv  strict tier: no pack even rationed (from it_episodes_strict.csv)
   snapshots.csv     the publication dates we have (needed to read "consecutive")
 """
 import csv
@@ -20,15 +22,47 @@ import io
 import re
 import sys
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from it_rules import MAX_GAP, started  # noqa: E402
 
 IMPORT_RE = re.compile(r"importazion|importat|confezioni estere|analogo autorizzato all.estero", re.I)
 
 
-# Two snapshots further apart than this never count as consecutive: an episode
-# is not stretched across a hole in the archive (e.g. Jan-Aug 2026).
-MAX_GAP = 35
+def membership_intervals(dates_of, list_dates, first_snapshot, open_end):
+    """(aic, group) -> list of [from, to, source] intervals, read as "the list in force".
+
+    A list is in force from its date to the day before the next list. A pack is in
+    a group from the first list that has it to the day before the first list that
+    drops it (no slack). While it is still on the newest list, `to` is open_end.
+    Before the first list we have (Oct 2021) the pipeline uses that first list
+    (it_rules.list_for), so its memberships are extended back to the first
+    snapshot in a separate interval marked source = "transparency_backfill".
+    """
+    pos = {d: i for i, d in enumerate(list_dates)}
+    out = {}
+    for key, ds in dates_of.items():
+        ii = sorted({pos[d] for d in ds})
+        runs, run = [], [ii[0]]
+        for i in ii[1:]:
+            if i == run[-1] + 1:
+                run.append(i)
+            else:
+                runs.append(run)
+                run = [i]
+        runs.append(run)
+        rows = []
+        for run in runs:
+            start = list_dates[run[0]]
+            nxt = run[-1] + 1
+            end = (date.fromisoformat(list_dates[nxt]) - timedelta(days=1)).isoformat() if nxt < len(list_dates) else open_end
+            if run[0] == 0 and first_snapshot < start:
+                rows.append([first_snapshot, (date.fromisoformat(start) - timedelta(days=1)).isoformat(), "transparency_backfill"])
+            rows.append([start, end, "transparency"])
+        out[key] = rows
+    return out
 
 
 def read_class_lists(folder):
@@ -63,16 +97,20 @@ def main():
 
     packs = {}
     on_list = defaultdict(dict)  # aic -> snapshot -> row
+    all_snaps = set()
     for r in csv.DictReader(open(work / "it_snapshots.csv", encoding="utf-8")):
-        on_list[r["aic"]][r["snapshot"]] = r
+        all_snaps.add(r["snapshot"])
         packs[r["aic"]] = dict(r)  # last seen wins (newest data)
-    snaps = sorted({s for d in on_list.values() for s in d})
+        if started(r):  # announced shortages that have not started yet are not shortages (it_rules.started)
+            on_list[r["aic"]][r["snapshot"]] = r
+    snaps = sorted(all_snaps)
     idx = {s: i for i, s in enumerate(snaps)}
 
-    groups, members = {}, defaultdict(list)
+    groups, members, list_dates = {}, defaultdict(list), set()
     for r in csv.DictReader(open(work / "it_groups.csv", encoding="utf-8")):
         groups[r["group"]] = {"substance": r["substance"], "atc": r["atc"], "reference": r["reference"]}
         members[(r["aic"], r["group"])].append(r["list_date"])
+        list_dates.add(r["list_date"])
         if r["aic"] not in packs:
             packs[r["aic"]] = {"name": r["product"], "holder": r["holder"], "substance": r["substance"],
                                "atc": r["atc"], "form": r["pack"], "class": ""}
@@ -140,11 +178,17 @@ def main():
                 if s is not None:
                     run = [s]
 
+    list_dates = sorted(list_dates)
+    open_end = max(snaps[-1], list_dates[-1])
+    intervals = membership_intervals(members, list_dates, snaps[0], open_end)
+    n_rows = 0
     with open(out / "memberships.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["aic", "group", "from", "to", "source"])
-        for (aic, g), ds in sorted(members.items()):
-            w.writerow([aic, g, min(ds), max(ds), "transparency"])
+        for (aic, g), rows in sorted(intervals.items()):
+            for fr, to, source in rows:
+                w.writerow([aic, g, fr, to, source])
+                n_rows += 1
         seen = set(members)
         for r in class_members:
             key = (r["aic"], r["group"])
@@ -152,6 +196,7 @@ def main():
                 continue
             seen.add(key)
             w.writerow([r["aic"], r["group"], r["as_of"], r["as_of"], f"class_{r['class']}"])
+            n_rows += 1
             if r["group"] not in groups:
                 groups[r["group"]] = {"substance": r["substance"], "atc": packs[r["aic"]].get("atc", ""), "reference": ""}
 
@@ -161,14 +206,17 @@ def main():
         for g, r in sorted(groups.items()):
             w.writerow([g, r["substance"], (r["atc"] or "").strip().upper(), r["reference"]])
 
-    src = list(csv.DictReader(open(work / "it_episodes.csv", encoding="utf-8")))
-    with open(out / "blackouts.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(src[0]))
-        w.writeheader()
-        w.writerows(src)
+    for name, target in (("it_episodes.csv", "blackouts.csv"), ("it_episodes_strict.csv", "blackouts_strict.csv")):
+        reader = csv.DictReader(open(work / name, encoding="utf-8"))
+        src = list(reader)
+        with open(out / target, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=reader.fieldnames)
+            w.writeheader()
+            w.writerows(src)
+        print(f"{target}: {len(src)} episodes")
 
     print(f"snapshots {len(snaps)}, packs {len(packs)}, shortage episodes {n_ep}, groups {len(groups)}, "
-          f"memberships {len(members) + len(seen) - len(members)}, blackouts {len(src)}")
+          f"membership intervals {n_rows}")
 
 
 if __name__ == "__main__":
